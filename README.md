@@ -16,3 +16,14 @@
 - [3 — What is shared_buffers in PostgreSQL?](postgresql/003-shared-buffers.md)
 
 [Full PostgreSQL question index](postgresql/README.md)
+
+## Microservices design patterns
+
+[Chapter index](microservices/README.md) · [Complete handbook](microservices/Complete-Handbook.md)
+
+| Study guide | Coverage |
+| --- | --- |
+| [Core patterns (01–10)](microservices/01-API-Gateway.md) | API gateways, data ownership, resilience, discovery, event sourcing, CQRS, sagas, migration and sidecars |
+| [Deployment (11–15)](microservices/11-Multiple-Service-Instances-per-Host.md) | Shared and dedicated hosts, containers, serverless deployment and blue-green releases |
+| [Scaling (16–18)](microservices/16-Horizontal-Scaling.md) | Horizontal, vertical and automatic scaling |
+| [Service mesh (19)](microservices/19-Service-Mesh.md) | Traffic routing, mutual TLS, observability and operational trade-offs |
