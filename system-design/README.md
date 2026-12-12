@@ -104,6 +104,19 @@ A rollout overlaps a zone failure. Some workers cannot start, others cannot reac
 
 **Practice files** · [Address capacity planner](02-networking-fundamentals/addressing.py) · [DNS cutover model](02-networking-fundamentals/dns_cutover.py)
 
+## Interview lab 08 · A gateway timeout after commit
+
+A buyer receives a 504, the service reports a successful order and a vendor recommends HTTP/3. Decide how to recover the order and which connection deserves attention.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Forward and reverse proxies](02-networking-fundamentals/proxies.md) | Identify each intermediary’s role and where TLS terminates |
+| 15 min | Reconstruct two identical 504 responses | A deadline budget and retry policy that preserve one business outcome |
+| 15 min | [HTTP, HTTPS and TLS](02-networking-fundamentals/http-tls.md) | Compare cold setup, reuse, replay risk and stream ordering |
+| 10 min | Simulate a lost image chunk | Explain when faster delivery improves the buyer’s experience |
+
+**Practice files** · [Proxy deadlines](02-networking-fundamentals/proxy_deadlines.py) · [Stream delivery](02-networking-fundamentals/stream_delivery.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -114,7 +127,7 @@ A rollout overlaps a zone failure. Some workers cannot start, others cannot reac
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. All nine core concepts are covered. Next in networking are forward and reverse proxies, followed by HTTP and HTTPS.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. All nine core concepts are covered. Next in networking are TCP versus UDP and load balancing.
 
 ## Related guides
 

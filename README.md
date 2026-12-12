@@ -6,19 +6,18 @@ Practice explaining how Java applications behave under load, how databases handl
 
 ## [Principal architect system design handbook](system-design/README.md)
 
-A flash sale puts 180 reservation attempts per second on a stock record that can handle 125. Would you approve the launch? Work through [the capacity model](system-design/01-core-concepts/README.md), then [defend the database choice](system-design/04-database-fundamentals/README.md) when two buyers compete for the last unit.
+Follow one retailer through a flash sale. Each interview lab pairs an architecture decision with a failure scenario and runnable exercises.
 
-Next, the checkout writer fails for 45 seconds. [Calculate the availability impact](system-design/01-core-concepts/availability.md) and [recover an uncertain commit](system-design/04-database-fundamentals/acid.md) without reserving stock twice.
-
-After recovery, [reconcile missing and duplicate allocations](system-design/01-core-concepts/reliability.md) and [find shared dependencies across three zones](system-design/01-core-concepts/spof.md).
-
-A larger product card slows down browsing. [Find the bottleneck](system-design/01-core-concepts/latency.md), then [review a cache expansion](system-design/01-core-concepts/consistent-hashing.md) before it overloads the database.
-
-Two regions lose contact with one unit left. [Decide which sales can proceed](system-design/01-core-concepts/cap-pacelc.md) and [choose a safe replacement writer](system-design/01-core-concepts/failover.md).
-
-A slow recommendation widget blocks checkout. [Protect the reservation path](system-design/01-core-concepts/fault-tolerance.md) and [trace the missing 480 ms](system-design/02-networking-fundamentals/README.md) across the client and gateway.
-
-A zone fails during deployment. [Size the surviving subnets and NAT gateways](system-design/02-networking-fundamentals/ip-addressing.md), then [trace traffic that stays in the old region after a DNS change](system-design/02-networking-fundamentals/dns.md).
+| Interview scenario | First discussion | Follow-up |
+| --- | --- | --- |
+| Two buyers compete for the last unit | [Scalability](system-design/01-core-concepts/README.md) | [Database selection](system-design/04-database-fundamentals/README.md) |
+| The writer fails for 45 seconds | [Availability](system-design/01-core-concepts/availability.md) | [ACID transactions](system-design/04-database-fundamentals/acid.md) |
+| Confirmed orders go missing | [Reliability](system-design/01-core-concepts/reliability.md) | [Single points of failure](system-design/01-core-concepts/spof.md) |
+| A richer product card slows browsing | [Latency and throughput](system-design/01-core-concepts/latency.md) | [Consistent hashing](system-design/01-core-concepts/consistent-hashing.md) |
+| Two regions lose contact | [CAP and PACELC](system-design/01-core-concepts/cap-pacelc.md) | [Failover](system-design/01-core-concepts/failover.md) |
+| A slow widget blocks checkout | [Fault tolerance](system-design/01-core-concepts/fault-tolerance.md) | [OSI model](system-design/02-networking-fundamentals/README.md) |
+| A zone fails during deployment | [IP addressing and NAT](system-design/02-networking-fundamentals/ip-addressing.md) | [DNS cutover](system-design/02-networking-fundamentals/dns.md) |
+| A buyer gets a 504 after checkout | [Forward and reverse proxies](system-design/02-networking-fundamentals/proxies.md) | [HTTP and TLS](system-design/02-networking-fundamentals/http-tls.md) |
 
 [Explore the 17-section roadmap](system-design/ROADMAP.md) · [Run the SQL exercise](system-design/04-database-fundamentals/reservation.sql)
 

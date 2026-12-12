@@ -1,6 +1,6 @@
 # The OSI model in a checkout latency investigation
 
-[Handbook](../README.md) · Networking fundamentals 01 · [← Fault tolerance](../01-core-concepts/fault-tolerance.md) · [Timing experiment](timings.py) · [IP addressing →](ip-addressing.md) · [DNS](dns.md)
+[Handbook](../README.md) · Networking fundamentals 01 · [← Fault tolerance](../01-core-concepts/fault-tolerance.md) · [Timing experiment](timings.py) · [IP addressing →](ip-addressing.md) · [DNS](dns.md) · [Proxies](proxies.md) · [HTTP and TLS](http-tls.md)
 
 **Interviewer** — The checkout client reports a 500 ms recommendation call. The recommendation service reports 20 ms. Both teams insist their dashboards are correct. Where did the other 480 ms go?
 

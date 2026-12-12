@@ -1,6 +1,6 @@
 # DNS cutovers when clients keep using the old region
 
-[Handbook](../README.md) · [← IP addressing](ip-addressing.md) · [Cutover experiment](dns_cutover.py)
+[Handbook](../README.md) · [← IP addressing](ip-addressing.md) · [Cutover experiment](dns_cutover.py) · [Proxies →](proxies.md)
 
 **Interviewer** — We changed the checkout endpoint at noon. The DNS record has a 60-second TTL. At 12:01:15, the old region is still handling orders. The team wants to shut it down because the authoritative answer is correct. Would you approve?
 
