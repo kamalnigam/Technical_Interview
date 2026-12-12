@@ -1,6 +1,6 @@
 # SQL versus NoSQL when two returns compete for three units
 
-[Handbook](../README.md) · [← ACID transactions](acid.md) · [Returns API](../03-api-fundamentals/api-design.md) · [Storage exercise](return_models.py)
+[Handbook](../README.md) · [← ACID transactions](acid.md) · [Returns API](../03-api-fundamentals/api-design.md) · [Storage exercise](return_models.py) · [Scaling →](scaling.md)
 
 **Interviewer** — The retailer sells three units on order line L. A customer requests a return for two through the app. Support independently submits two more. Both requests pass API validation. The order history service also needs flexible product attributes and high read throughput. Do you choose SQL or NoSQL?
 

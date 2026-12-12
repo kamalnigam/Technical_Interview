@@ -24,6 +24,7 @@ Follow one retailer through a flash sale. Each interview lab pairs an architectu
 | A dashboard disconnects and the warehouse receives a duplicate event | [WebSockets](system-design/03-api-fundamentals/websockets.md) | [Webhooks](system-design/03-api-fundamentals/webhooks.md) |
 | A payment reply disappears and retries consume the partner quota | [Idempotency](system-design/03-api-fundamentals/idempotency.md) | [Rate limiting](system-design/03-api-fundamentals/rate-limiting.md) |
 | A buyer and an agent submit conflicting returns | [API design](system-design/03-api-fundamentals/api-design.md) | [SQL vs NoSQL](system-design/04-database-fundamentals/sql-vs-nosql.md) |
+| A slow support dashboard competes with checkout | [Database scaling](system-design/04-database-fundamentals/scaling.md) | [Database indexes](system-design/04-database-fundamentals/indexes.md) |
 
 [Explore the 17-section roadmap](system-design/ROADMAP.md) · [Run the SQL exercise](system-design/04-database-fundamentals/reservation.sql)
 

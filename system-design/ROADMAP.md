@@ -2,7 +2,7 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**28 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**30 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading, viewing or analysis.
 
@@ -55,8 +55,8 @@ An order is committed but absent from the confirmation screen. How do you guaran
 - [x] [Database types and the last unit of inventory](04-database-fundamentals/README.md)
 - [x] [ACID transactions and uncertain commits](04-database-fundamentals/acid.md)
 - [x] [SQL vs NoSQL for competing returns](04-database-fundamentals/sql-vs-nosql.md)
-- [ ] Database Scaling
-- [ ] Database Indexes
+- [x] [Database scaling](04-database-fundamentals/scaling.md)
+- [x] [Database indexes](04-database-fundamentals/indexes.md)
 - [ ] Database Partitioning
 - [ ] Database Sharding
 - [ ] Database Replication

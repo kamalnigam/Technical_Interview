@@ -195,6 +195,19 @@ A customer changes the return method while an agent edits an older draft. Two se
 
 **Practice files** · [Return contract](03-api-fundamentals/return_contract.py) · [Competing storage models](04-database-fundamentals/return_models.py)
 
+## Interview lab 15 · Can an index replace two readers?
+
+Support requests three more replicas before a sale. Checkout shares the writer, and traffic is expected to double.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Database scaling](04-database-fundamentals/scaling.md) | Classify reads by freshness and calculate the writer budget |
+| 10 min | Lose a reader at peak and then lose the entire read tier | Size the surviving tier and bound fallback traffic |
+| 15 min | [Database indexes](04-database-fundamentals/indexes.md) | Explain when the scan stops and why heap fetches change |
+| 15 min | Double traffic and add a write penalty | Defend an index choice, writer capacity and rollback criteria |
+
+**Practice files** · [Capacity calculator](04-database-fundamentals/scaling.py) · [PostgreSQL plans](04-database-fundamentals/index_lab.sql)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -205,7 +218,7 @@ A customer changes the return method while an agent edits an older draft. Two se
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. Core concepts, networking fundamentals and API fundamentals are complete. The next database topics are scaling and indexes.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. Core concepts, networking fundamentals and API fundamentals are complete. The next database topics are partitioning and sharding.
 
 ## Related guides
 
