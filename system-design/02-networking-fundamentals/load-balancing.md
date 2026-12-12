@@ -1,6 +1,6 @@
 # Load balancing when equal traffic creates unequal queues
 
-[Handbook](../README.md) · [← TCP versus UDP](tcp-udp.md) · [Routing experiment](balancing.py)
+[Handbook](../README.md) · [← TCP versus UDP](tcp-udp.md) · [Routing experiment](balancing.py) · [Checksums →](checksums.md)
 
 **Interviewer** — Four checkout backends each receive 25% of requests. All pass health checks. Fleet capacity is 1,600 requests/s, demand is only 1,000/s, but customers wait seconds. Would you add instances, change the algorithm or remove a backend?
 

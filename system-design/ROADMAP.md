@@ -2,7 +2,7 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**18 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**20 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading, viewing or analysis.
 
@@ -33,13 +33,13 @@ Trace a slow request from DNS lookup to the application. Which timings would dis
 - [x] [HTTP, HTTPS, TLS, HTTP/2 and HTTP/3](02-networking-fundamentals/http-tls.md)
 - [x] [TCP versus UDP for live tracking](02-networking-fundamentals/tcp-udp.md)
 - [x] [Load balancing and uneven queues](02-networking-fundamentals/load-balancing.md)
-- [ ] Checksums
+- [x] [Checksums and data integrity](02-networking-fundamentals/checksums.md)
 
 ## 03 · API Fundamentals
 
 A caller retries after a timeout. How will the API prevent a duplicate operation and let the caller recover the result?
 
-- [ ] APIs
+- [x] [APIs and delivery confirmation contracts](03-api-fundamentals/README.md)
 - [ ] API Gateway
 - [ ] REST vs GraphQL
 - [ ] WebSockets

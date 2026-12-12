@@ -130,6 +130,19 @@ A courier map freezes despite fresh location updates reaching the device. Checko
 
 **Practice files** · [Location freshness](02-networking-fundamentals/freshness.py) · [Backend routing](02-networking-fundamentals/balancing.py)
 
+## Interview lab 10 · Proof of delivery and a lost response
+
+A courier uploads a photo, then loses the response to a delivery confirmation. Establish which bytes arrived and how many business effects occurred.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Checksums and data integrity](02-networking-fundamentals/checksums.md) | Identify what each integrity check covers |
+| 10 min | Reorder uploaded parts | Explain why the length and Internet checksum still agree |
+| 15 min | [API fundamentals](03-api-fundamentals/README.md) | Define durable acceptance, status lookup and terminal outcomes |
+| 15 min | Retry with matching and conflicting keys | Enforce one confirmation per delivery and estimate polling load |
+
+**Practice files** · [Integrity exercise](02-networking-fundamentals/integrity.py) · [SQLite confirmation exercise](03-api-fundamentals/confirmations.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -140,7 +153,7 @@ A courier map freezes despite fresh location updates reaching the device. Checko
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. All nine core concepts are covered. Checksums complete the networking sequence. API fundamentals follow.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. All nine core concepts and all eight networking topics are covered. Next in API fundamentals are API gateways and REST versus GraphQL.
 
 ## Related guides
 
