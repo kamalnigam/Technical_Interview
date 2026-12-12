@@ -8,6 +8,8 @@ Practice explaining how Java applications behave under load, how databases handl
 
 A flash sale puts 180 reservation attempts per second on a stock record that can handle 125. Would you approve the launch? Work through [the capacity model](system-design/01-core-concepts/README.md), then [defend the database choice](system-design/04-database-fundamentals/README.md) when two buyers compete for the last unit.
 
+Next, the checkout writer fails for 45 seconds. [Calculate the availability impact](system-design/01-core-concepts/availability.md) and [recover an uncertain commit](system-design/04-database-fundamentals/acid.md) without reserving stock twice.
+
 [Explore the 17-section roadmap](system-design/ROADMAP.md) · [Run the SQL exercise](system-design/04-database-fundamentals/reservation.sql)
 
 ## Choose a practice question

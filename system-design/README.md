@@ -25,6 +25,20 @@
 
 A useful final challenge is to halve the budget. Ask which guarantee the candidate would preserve, which feature they would defer and what evidence would change their mind.
 
+## Interview lab 02 · Checkout during failover
+
+A buyer loses the commit reply just before another server takes over. The database team reports recovery in 45 seconds. Decide whether to reopen checkout.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Availability and error budgets](01-core-concepts/availability.md) | Define a good reservation and price the incident in missed decisions |
+| 10 min | Lose the synchronous standby, then isolate the original writer | A promotion rule, fencing evidence and a traffic restoration plan |
+| 15 min | [ACID transactions and ambiguous commits](04-database-fundamentals/acid.md) | Trace what the buyer, writer, standby and payment provider know |
+| 10 min | Inject an outbox failure and replay a committed request | Show why a function result can differ from the committed outcome |
+| 5 min | Defend the recommendation | State the customer promise that would change the decision |
+
+**Practice files** · [Availability calculator](01-core-concepts/availability.py) · [SQL setup](04-database-fundamentals/reservation.sql) · [Failure exercise](04-database-fundamentals/acid-lab.sql)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -35,7 +49,7 @@ A useful final challenge is to halve the budget. Ask which guarantee the candida
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. The next paired exercise will examine **availability and ACID transactions** through a writer failure during checkout.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. Next in core concepts are reliability and single points of failure.
 
 ## Related guides
 
