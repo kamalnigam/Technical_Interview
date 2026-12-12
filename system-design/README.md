@@ -273,6 +273,19 @@ A public return policy must change within one minute. Meanwhile a consumer crash
 
 **Practice files** · [Edge cache replay](05-caching-fundamentals/cdn_lab.py) · [SQLite consumer replay](06-asynchronous-communication/pubsub_lab.py)
 
+## Interview lab 21 · The refund backlog
+
+The provider returns after ten minutes offline. Operations expects recovery in six minutes, but the publisher has more confirmations than finance has settlements.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Message queues](06-asynchronous-communication/queues.md) | Calculate recovery with continued intake and partial failures |
+| 10 min | Empty the ready queue while delayed retries remain | Separate customer delay from backlog drain |
+| 15 min | [Message brokers](06-asynchronous-communication/brokers.md) | Trace an unroutable command and two lost acknowledgments |
+| 15 min | Reconcile settlement evidence | Defend replay criteria, broker topology and storage headroom |
+
+**Practice files** · [Queue recovery](06-asynchronous-communication/queue_lab.py) · [Broker failure cases](06-asynchronous-communication/broker_lab.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -283,7 +296,7 @@ A public return policy must change within one minute. Meanwhile a consumer crash
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. Core concepts, networking, APIs, databases and caching fundamentals are complete. The next asynchronous communication topics are message queues and message brokers.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. Core concepts, networking, APIs, databases and caching fundamentals are complete. Change data capture completes the asynchronous communication section next, followed by heartbeats in distributed systems.
 
 ## Related guides
 
