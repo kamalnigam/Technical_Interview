@@ -1,6 +1,6 @@
 # Single points of failure in a three-zone checkout
 
-[Handbook](../README.md) · [← Reliability](reliability.md) · [Failure model](failure_sets.py)
+[Handbook](../README.md) · [← Reliability](reliability.md) · [Failure model](failure_sets.py) · [Latency and throughput →](latency.md)
 
 **Interviewer** — We run in three zones. Every application instance is replaceable, every database has replicas, and the gateway can route around unhealthy endpoints. Can I tell the board we tolerate any single failure?
 

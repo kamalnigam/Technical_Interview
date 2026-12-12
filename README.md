@@ -12,6 +12,8 @@ Next, the checkout writer fails for 45 seconds. [Calculate the availability impa
 
 After recovery, [reconcile missing and duplicate allocations](system-design/01-core-concepts/reliability.md) and [find shared dependencies across three zones](system-design/01-core-concepts/spof.md).
 
+A larger product card slows down browsing. [Find the bottleneck](system-design/01-core-concepts/latency.md), then [review a cache expansion](system-design/01-core-concepts/consistent-hashing.md) before it overloads the database.
+
 [Explore the 17-section roadmap](system-design/ROADMAP.md) · [Run the SQL exercise](system-design/04-database-fundamentals/reservation.sql)
 
 ## Choose a practice question

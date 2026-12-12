@@ -52,6 +52,19 @@ The broker reports zero lag, but some buyers have no warehouse allocation. The p
 
 **Practice files** · [Reconciliation exercise](01-core-concepts/reconciliation.py) · [Failure combinations](01-core-concepts/failure_sets.py)
 
+## Interview lab 04 · Slow pages and a ninth cache node
+
+Product cards grow from 8 KiB to 12 KiB during a sale. The team wants to add cache capacity. Decide which problem that solves and how to change routing safely.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Latency, throughput and bandwidth](01-core-concepts/latency.md) | Bound the response rate and identify the critical path |
+| 10 min | Compare two arrival schedules with the same average load | Explain why the median hides a deadline breach |
+| 15 min | [Consistent hashing](01-core-concepts/consistent-hashing.md) | Compare modulo placement with virtual nodes over 100,000 keys |
+| 15 min | Move a hot product to the new node | Set a refill budget, rollout gates and rollback conditions |
+
+**Practice files** · [FIFO queue experiment](01-core-concepts/latency.py) · [Cache placement experiment](01-core-concepts/placement.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -62,7 +75,7 @@ The broker reports zero lag, but some buyers have no warehouse allocation. The p
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. Next in core concepts are latency, throughput and bandwidth, followed by consistent hashing.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. Next in core concepts are the CAP theorem and failover.
 
 ## Related guides
 
