@@ -221,6 +221,19 @@ The team wants to retire two years of history month by month. A merchant now gen
 
 **Practice files** · [Partition plans](04-database-fundamentals/partition_lab.sql) · [Shard migration](04-database-fundamentals/shard_move.py)
 
+## Interview lab 17 · Can you trust a missing receipt?
+
+A successful submission disappears from the confirmation page. The writer then fails and an archive filter reports that the request ID is absent.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Database replication](04-database-fundamentals/replication.md) | Identify which standby can recover the commit and which can serve it |
+| 15 min | Fail the writer during a retry | Defend a promotion decision and a recovery budget |
+| 10 min | [Bloom filters](04-database-fundamentals/bloom-filters.md) | Estimate memory, error rate and reads saved for a billion receipts |
+| 15 min | Double the key count and delay a receipt update | Distinguish saturation from stale coverage and preserve the unique claim |
+
+**Practice files** · [Replica positions](04-database-fundamentals/replica_lab.py) · [Bloom filter experiment](04-database-fundamentals/bloom_lab.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -231,7 +244,7 @@ The team wants to retire two years of history month by month. A merchant now gen
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. Core concepts, networking fundamentals and API fundamentals are complete. The next database topics are replication and Bloom filters.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. Core concepts, networking, APIs and database fundamentals are complete. Next up are Caching 101 and Caching Strategies.
 
 ## Related guides
 

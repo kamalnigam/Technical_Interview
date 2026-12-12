@@ -1,6 +1,6 @@
 # Database sharding without approving a return twice
 
-[Handbook](../README.md) · [← Partitioning](partitioning.md) · [Shard migration exercise](shard_move.py)
+[Handbook](../README.md) · [← Partitioning](partitioning.md) · [Shard migration exercise](shard_move.py) · [Replication →](replication.md)
 
 **Interviewer** — Our largest merchant generates 40% of all submissions. The writer is running out of capacity. We can move merchants between clusters, but that merchant alone exceeds the safe throughput of one cluster. How do you split its writes and still guarantee that three purchased units cannot produce four approved returns?
 

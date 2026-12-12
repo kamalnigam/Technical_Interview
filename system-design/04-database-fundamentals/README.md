@@ -1,6 +1,6 @@
 # Database types and the last unit of inventory
 
-[Handbook](../README.md) · Database fundamentals 01 · [Scalability case](../01-core-concepts/README.md) · [SQL lab](reservation.sql) · [ACID transactions](acid.md) · [SQL vs NoSQL](sql-vs-nosql.md) · [Scaling](scaling.md) · [Indexes](indexes.md) · [Partitioning](partitioning.md) · [Sharding](sharding.md)
+[Handbook](../README.md) · Database fundamentals 01 · [Scalability case](../01-core-concepts/README.md) · [SQL lab](reservation.sql) · [ACID transactions](acid.md) · [SQL vs NoSQL](sql-vs-nosql.md) · [Scaling](scaling.md) · [Indexes](indexes.md) · [Partitioning](partitioning.md) · [Sharding](sharding.md) · [Replication](replication.md) · [Bloom filters](bloom-filters.md)
 
 **Interviewer** — You have a product catalogue, search, inventory, order history, recommendations and a dashboard. The team wants a different database for each. You have one quarter and six engineers. What do you authorize?
 
