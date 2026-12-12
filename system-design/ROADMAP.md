@@ -2,7 +2,7 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**34 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**36 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading, viewing or analysis.
 
@@ -66,8 +66,8 @@ An order is committed but absent from the confirmation screen. How do you guaran
 
 A popular key expires during a sale. How do you protect the database and decide how stale a response may be?
 
-- [ ] Caching 101
-- [ ] Caching Strategies
+- [x] [Caching 101](05-caching-fundamentals/README.md)
+- [x] [Caching strategies](05-caching-fundamentals/strategies.md)
 - [ ] Cache Eviction Policies
 - [ ] Distributed Caching
 - [ ] Content Delivery Network (CDN)

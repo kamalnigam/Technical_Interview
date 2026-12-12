@@ -234,6 +234,19 @@ A successful submission disappears from the confirmation page. The writer then f
 
 **Practice files** · [Replica positions](04-database-fundamentals/replica_lab.py) · [Bloom filter experiment](04-database-fundamentals/bloom_lab.py)
 
+## Interview lab 18 · A draft reappears after approval
+
+A returns dashboard handles 24,000 reads per second with room for only 1,800 database reads. One order becomes popular just as its approval commits.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Caching 101](05-caching-fundamentals/README.md) | Calculate the minimum usable hit rate and refresh budget |
+| 10 min | Expire one hot key across 40 processes | Compare source demand under three coordination policies |
+| 15 min | [Caching strategies](05-caching-fundamentals/strategies.md) | Reproduce the stale fill and defend a publication rule |
+| 15 min | Restart the cache while a replica lags | Preserve confirmation freshness when the cache loses its version history |
+
+**Practice files** · [Capacity and expiry](05-caching-fundamentals/cache_capacity.py) · [Concurrent fill exercise](05-caching-fundamentals/cache_race.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -244,7 +257,7 @@ A successful submission disappears from the confirmation page. The writer then f
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. Core concepts, networking, APIs and database fundamentals are complete. Next up are Caching 101 and Caching Strategies.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. Core concepts, networking, APIs and database fundamentals are complete. The next caching topics are eviction policies and distributed caching.
 
 ## Related guides
 

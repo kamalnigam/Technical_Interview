@@ -1,6 +1,6 @@
 # Bloom filters for a billion return receipts
 
-[Handbook](../README.md) · [← Replication](replication.md) · [Bloom filter lab](bloom_lab.py) · [Roadmap](../ROADMAP.md)
+[Handbook](../README.md) · [← Replication](replication.md) · [Bloom filter lab](bloom_lab.py) · [Roadmap](../ROADMAP.md) · [Caching 101 →](../05-caching-fundamentals/README.md)
 
 **Interviewer** — We keep a billion return receipts. Most lookups for incoming request IDs miss. A team proposes a Bloom filter so we can skip the database check and issue refunds immediately. Would you approve?
 
