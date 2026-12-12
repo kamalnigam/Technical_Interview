@@ -1,6 +1,6 @@
 # PostgreSQL Interview Preparation
 
-Progress: **4 / 100** expanded answers. The original question bank remains unchanged: [01_PostgreSQL_QA.md](01_PostgreSQL_QA.md).
+Progress: **5 / 100** expanded answers. The original question bank remains unchanged: [01_PostgreSQL_QA.md](01_PostgreSQL_QA.md).
 
 ## Guided PostgreSQL internals series
 
@@ -22,7 +22,7 @@ Progress: **5 concepts captured**
 | 001 | [What is MVCC in PostgreSQL?](001-mvcc.md) | Completed |
 | 002 | [Explain WAL in PostgreSQL.](002-wal.md) | Completed |
 | 003 | [What is shared_buffers?](003-shared-buffers.md) | Completed |
-| 004 | What are tablespaces? | Pending |
+| 004 | [What are tablespaces?](004-tablespaces.md) | Completed |
 | 005 | Explain TOAST. | Pending |
 | 006 | [VACUUM vs VACUUM FULL?](006-vacuum.md) | Completed |
 | 007 | What is transaction ID wraparound? | Pending |
