@@ -2,7 +2,7 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**42 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**44 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading, viewing or analysis.
 
@@ -79,13 +79,13 @@ A consumer crashes after writing to a database but before acknowledging a messag
 - [x] [Pub/Sub](06-asynchronous-communication/README.md)
 - [x] [Message queues](06-asynchronous-communication/queues.md)
 - [x] [Message brokers](06-asynchronous-communication/brokers.md)
-- [ ] Change Data Capture (CDC)
+- [x] [Change data capture (CDC)](06-asynchronous-communication/cdc.md)
 
 ## 07 · Distributed Systems and Microservices
 
 A lease expires while a worker is paused. What stops that worker from overwriting a newer result?
 
-- [ ] Heartbeats
+- [x] [Heartbeats](07-distributed-systems-and-microservices/README.md)
 - [ ] Service Discovery
 - [ ] Consensus Algorithms
 - [ ] Distributed Locking

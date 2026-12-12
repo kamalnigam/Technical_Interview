@@ -1,6 +1,6 @@
 # Publish/subscribe when the consumer crashes before acknowledgment
 
-[Handbook](../README.md) · [← Content delivery networks](../05-caching-fundamentals/cdn.md) · [SQLite replay lab](pubsub_lab.py) · [Message queues](queues.md) · [Message brokers](brokers.md)
+[Handbook](../README.md) · [← Content delivery networks](../05-caching-fundamentals/cdn.md) · [SQLite replay lab](pubsub_lab.py) · [Message queues](queues.md) · [Message brokers](brokers.md) · [CDC](cdc.md)
 
 **Interviewer** — A return is approved. The dashboard must show it, audit must preserve the decision and the customer should receive one notification. The dashboard worker commits its database update, crashes and never acknowledges the message. Can we safely deliver it again?
 

@@ -286,6 +286,19 @@ The provider returns after ten minutes offline. Operations expects recovery in s
 
 **Practice files** · [Queue recovery](06-asynchronous-communication/queue_lab.py) · [Broker failure cases](06-asynchronous-communication/broker_lab.py)
 
+## Interview lab 22 · A stalled rebuild and two workers
+
+A refund dashboard needs a fresh copy of 400 million orders. During catch-up, the original worker stops responding and returns after its replacement takes over.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Change data capture](06-asynchronous-communication/cdc.md) | Pair a snapshot with a change stream and size log retention |
+| 15 min | Interrupt a transaction and lose an acknowledgment | Demonstrate recovery across partial writes, deletes and replay |
+| 10 min | [Heartbeats](07-distributed-systems-and-microservices/README.md) | Compare a paused worker with a crashed worker and budget detection time |
+| 15 min | Resume the old worker before its replacement writes | Defend the ownership check at the destination |
+
+**Practice files** · [SQLite projection recovery](06-asynchronous-communication/cdc_lab.py) · [Heartbeat and ownership simulation](07-distributed-systems-and-microservices/heartbeat_lab.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -296,7 +309,7 @@ The provider returns after ten minutes offline. Operations expects recovery in s
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. Core concepts, networking, APIs, databases and caching fundamentals are complete. Change data capture completes the asynchronous communication section next, followed by heartbeats in distributed systems.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. The first six sections through asynchronous communication are complete. The next distributed systems topics are service discovery and consensus algorithms.
 
 ## Related guides
 

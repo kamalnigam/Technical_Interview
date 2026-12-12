@@ -1,6 +1,6 @@
 # Message brokers when a confirmed refund command goes missing
 
-[Handbook](../README.md) · [← Message queues](queues.md) · [Failure exercise](broker_lab.py) · [Roadmap](../ROADMAP.md)
+[Handbook](../README.md) · [← Message queues](queues.md) · [Failure exercise](broker_lab.py) · [Change data capture →](cdc.md)
 
 **Interviewer** — The refund service shows 10,000 publisher confirmations. Operations finds only 9,998 refund jobs at the provider. One engineer suspects broker data loss. Another recommends moving everything to Kafka. Where do you start?
 

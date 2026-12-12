@@ -31,6 +31,7 @@ Follow one retailer through a flash sale. Each interview lab pairs an architectu
 | A report displaces hot orders before a cache node fails | [Cache eviction policies](system-design/05-caching-fundamentals/eviction.md) | [Distributed caching](system-design/05-caching-fundamentals/distributed.md) |
 | A policy changes worldwide while a subscriber restarts | [CDN design](system-design/05-caching-fundamentals/cdn.md) | [Pub/Sub](system-design/06-asynchronous-communication/README.md) |
 | Refunds back up and publisher confirmations exceed settlements | [Message queues](system-design/06-asynchronous-communication/queues.md) | [Message brokers](system-design/06-asynchronous-communication/brokers.md) |
+| A dashboard rebuild stalls and the old worker returns | [Change data capture](system-design/06-asynchronous-communication/cdc.md) | [Heartbeats](system-design/07-distributed-systems-and-microservices/README.md) |
 
 [Explore the 17-section roadmap](system-design/ROADMAP.md) · [Run the SQL exercise](system-design/04-database-fundamentals/reservation.sql)
 
