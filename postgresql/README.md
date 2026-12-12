@@ -2,6 +2,20 @@
 
 Progress: **3 / 100** expanded answers. The original question bank remains unchanged: [01_PostgreSQL_QA.md](01_PostgreSQL_QA.md).
 
+## Guided PostgreSQL internals series
+
+This sequence is the concept-by-concept architecture track. The original filenames for MVCC, WAL and shared_buffers are retained; the table below presents the learning order.
+
+Progress: **4 concepts captured**
+
+| Concept | Topic | Status |
+|---:|---|---|
+| 1 | [Process and shared-memory architecture](000-process-architecture.md) | Completed |
+| 2 | [Shared buffers](003-shared-buffers.md) | Completed |
+| 3 | [Write-Ahead Logging](002-wal.md) | Completed |
+| 4 | [MVCC](001-mvcc.md) | Completed |
+
+
 | No. | Question | Status |
 |---:|---|---|
 | 001 | [What is MVCC in PostgreSQL?](001-mvcc.md) | Completed |
