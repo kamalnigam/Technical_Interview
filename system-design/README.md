@@ -208,6 +208,19 @@ Support requests three more replicas before a sale. Checkout shares the writer, 
 
 **Practice files** · [Capacity calculator](04-database-fundamentals/scaling.py) · [PostgreSQL plans](04-database-fundamentals/index_lab.sql)
 
+## Interview lab 16 · One merchant outgrows a single writer
+
+The team wants to retire two years of history month by month. A merchant now generates 40% of all submissions and a client retries during a move.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Database partitioning](04-database-fundamentals/partitioning.md) | Pick a retention key and explain which queries can skip children |
+| 10 min | Reuse an event ID on another date | Preserve deduplication across monthly boundaries |
+| 15 min | [Database sharding](04-database-fundamentals/sharding.md) | Size the busiest group and keep the order balance local |
+| 15 min | Lose a response during a move and reverse the move | Prove the original decision survives both switches |
+
+**Practice files** · [Partition plans](04-database-fundamentals/partition_lab.sql) · [Shard migration](04-database-fundamentals/shard_move.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -218,7 +231,7 @@ Support requests three more replicas before a sale. Checkout shares the writer, 
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. Core concepts, networking fundamentals and API fundamentals are complete. The next database topics are partitioning and sharding.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. Core concepts, networking fundamentals and API fundamentals are complete. The next database topics are replication and Bloom filters.
 
 ## Related guides
 

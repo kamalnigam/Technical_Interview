@@ -1,6 +1,6 @@
 # Database indexes for a busy returns queue
 
-[Handbook](../README.md) · [← Database scaling](scaling.md) · [PostgreSQL lab](index_lab.sql)
+[Handbook](../README.md) · [← Database scaling](scaling.md) · [PostgreSQL lab](index_lab.sql) · [Partitioning →](partitioning.md)
 
 **Interviewer** — Support needs the newest 20 draft returns for one tenant. We already index the primary key. Why does a 20-row page slow checkout, and which index would you pay to maintain?
 
