@@ -156,6 +156,19 @@ Verification slows down while the courier, support and operations teams request 
 
 **Practice files** · [Gateway capacity](03-api-fundamentals/gateway_capacity.py) · [SQLite query comparison](03-api-fundamentals/query_shapes.py)
 
+## Interview lab 12 · One delivery, two recovery paths
+
+A gateway restart interrupts live tracking while the warehouse partner loses an acknowledgment. Recover the dashboard and the business effect independently.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [WebSocket architecture](03-api-fundamentals/websockets.md) | Size the fleet for 120,000 viewers and a reconnect burst |
+| 15 min | Recover a disconnected session | A gap-free handoff from retained history or a snapshot to live updates |
+| 10 min | [Webhook architecture](03-api-fundamentals/webhooks.md) | Define event identity, signed attempts and durable acceptance |
+| 15 min | Replay a warehouse event after an interrupted transaction | One receipt and a recovery plan for an offline partner |
+
+**Practice files** · [Session recovery](03-api-fundamentals/resume.py) · [Signed webhook inbox](03-api-fundamentals/webhook_inbox.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -166,7 +179,7 @@ Verification slows down while the courier, support and operations teams request 
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. All nine core concepts and all eight networking topics are covered. Next in API fundamentals are WebSockets and webhooks.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. All nine core concepts and all eight networking topics are covered. Next in API fundamentals are idempotency and rate limiting.
 
 ## Related guides
 

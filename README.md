@@ -21,6 +21,7 @@ Follow one retailer through a flash sale. Each interview lab pairs an architectu
 | A courier map freezes and backend queues diverge | [TCP versus UDP](system-design/02-networking-fundamentals/tcp-udp.md) | [Load balancing](system-design/02-networking-fundamentals/load-balancing.md) |
 | A courier retries proof of delivery after losing the reply | [Checksums and integrity](system-design/02-networking-fundamentals/checksums.md) | [API fundamentals](system-design/03-api-fundamentals/README.md) |
 | Status polling surges and delivery dashboards slow down | [API gateway](system-design/03-api-fundamentals/api-gateway.md) | [REST vs GraphQL](system-design/03-api-fundamentals/rest-graphql.md) |
+| A dashboard disconnects and the warehouse receives a duplicate event | [WebSockets](system-design/03-api-fundamentals/websockets.md) | [Webhooks](system-design/03-api-fundamentals/webhooks.md) |
 
 [Explore the 17-section roadmap](system-design/ROADMAP.md) · [Run the SQL exercise](system-design/04-database-fundamentals/reservation.sql)
 

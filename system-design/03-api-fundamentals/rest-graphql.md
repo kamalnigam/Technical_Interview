@@ -1,6 +1,6 @@
 # REST versus GraphQL for a delivery dashboard
 
-[Handbook](../README.md) · [← API gateway](api-gateway.md) · [Query exercise](query_shapes.py)
+[Handbook](../README.md) · [← API gateway](api-gateway.md) · [Query exercise](query_shapes.py) · [WebSockets →](websockets.md)
 
 **Interviewer** — A mobile courier needs a compact list of deliveries. Support wants depot names and proof status. Operations wants a desktop view with additional details. The mobile team says GraphQL will eliminate overfetching and the database team worries about unpredictable queries. What would you adopt?
 
