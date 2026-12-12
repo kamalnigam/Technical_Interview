@@ -169,6 +169,19 @@ A gateway restart interrupts live tracking while the warehouse partner loses an 
 
 **Practice files** · [Session recovery](03-api-fundamentals/resume.py) · [Signed webhook inbox](03-api-fundamentals/webhook_inbox.py)
 
+## Interview lab 13 · Lost payment replies and a shared partner quota
+
+A processor completes a capture but the merchant loses the response. Three gateways and a retry worker share one provider allowance.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Idempotency across payment ledgers](03-api-fundamentals/idempotency.md) | Identify the request, business effect, provider reference and individual attempts |
+| 15 min | Interrupt local finalization after the provider commits | Reconcile one capture, one merchant decision and one outbox record |
+| 10 min | [Rate limiting](03-api-fundamentals/rate-limiting.md) | Compare four algorithms using one boundary burst |
+| 15 min | Enforce a shared quota during a partition | Define grant ownership, admission rules and a recovery procedure |
+
+**Practice files** · [Simulated payment recovery](03-api-fundamentals/capture_recovery.py) · [Rate-limit comparison](03-api-fundamentals/rate_limits.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -179,7 +192,7 @@ A gateway restart interrupts live tracking while the warehouse partner loses an 
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. All nine core concepts and all eight networking topics are covered. Next in API fundamentals are idempotency and rate limiting.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. All nine core concepts and all eight networking topics are covered. API design is the remaining topic in API fundamentals.
 
 ## Related guides
 

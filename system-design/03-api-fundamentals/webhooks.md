@@ -1,6 +1,6 @@
 # Webhooks when the partner commits but the reply is lost
 
-[Handbook](../README.md) · [← WebSockets](websockets.md) · [Signed inbox exercise](webhook_inbox.py)
+[Handbook](../README.md) · [← WebSockets](websockets.md) · [Signed inbox exercise](webhook_inbox.py) · [Idempotency →](idempotency.md)
 
 **Interviewer** — Our retailer sends a delivery confirmation to a warehouse partner. The partner stores it, but the network drops the HTTP response. We retry. Two warehouse receipts appear. The partner says we sent the event twice. Who owns the defect?
 
