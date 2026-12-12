@@ -1,12 +1,12 @@
 # PostgreSQL Interview Preparation
 
-Progress: **3 / 100** expanded answers. The original question bank remains unchanged: [01_PostgreSQL_QA.md](01_PostgreSQL_QA.md).
+Progress: **4 / 100** expanded answers. The original question bank remains unchanged: [01_PostgreSQL_QA.md](01_PostgreSQL_QA.md).
 
 ## Guided PostgreSQL internals series
 
 This sequence is the concept-by-concept architecture track. The original filenames for MVCC, WAL and shared_buffers are retained; the table below presents the learning order.
 
-Progress: **4 concepts captured**
+Progress: **5 concepts captured**
 
 | Concept | Topic | Status |
 |---:|---|---|
@@ -14,6 +14,7 @@ Progress: **4 concepts captured**
 | 2 | [Shared buffers](003-shared-buffers.md) | Completed |
 | 3 | [Write-Ahead Logging](002-wal.md) | Completed |
 | 4 | [MVCC](001-mvcc.md) | Completed |
+| 5 | [VACUUM and tuple reclamation](006-vacuum.md) | Completed |
 
 
 | No. | Question | Status |
@@ -23,7 +24,7 @@ Progress: **4 concepts captured**
 | 003 | [What is shared_buffers?](003-shared-buffers.md) | Completed |
 | 004 | What are tablespaces? | Pending |
 | 005 | Explain TOAST. | Pending |
-| 006 | VACUUM vs VACUUM FULL? | Pending |
+| 006 | [VACUUM vs VACUUM FULL?](006-vacuum.md) | Completed |
 | 007 | What is transaction ID wraparound? | Pending |
 | 008 | What is table bloat? | Pending |
 | 009 | How does autovacuum work? | Pending |
