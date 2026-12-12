@@ -260,6 +260,19 @@ Support traffic shifts to a new set of orders after a bulk export. The busiest c
 
 **Practice files** · [Policy replay](05-caching-fundamentals/eviction_lab.py) · [Node loss exercise](05-caching-fundamentals/distributed_lab.py)
 
+## Interview lab 20 · A global policy update and a lost acknowledgment
+
+A public return policy must change within one minute. Meanwhile a consumer crashes after committing a buyer’s approval to the dashboard.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Content delivery networks](05-caching-fundamentals/cdn.md) | Separate public variants from buyer-specific responses |
+| 10 min | Test 40 locations and three languages | Explain the incorrect hit rate and allocate the freshness budget |
+| 15 min | [Publish/subscribe](06-asynchronous-communication/README.md) | Place the outbox, consumer receipt and acknowledgment boundaries |
+| 15 min | Replay an approval and deliver an older draft | Preserve both audit history and the latest visible state |
+
+**Practice files** · [Edge cache replay](05-caching-fundamentals/cdn_lab.py) · [SQLite consumer replay](06-asynchronous-communication/pubsub_lab.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -270,7 +283,7 @@ Support traffic shifts to a new set of orders after a bulk export. The busiest c
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. Core concepts, networking, APIs and database fundamentals are complete. The remaining caching topic is content delivery networks. Asynchronous communication starts with Pub/Sub.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. Core concepts, networking, APIs, databases and caching fundamentals are complete. The next asynchronous communication topics are message queues and message brokers.
 
 ## Related guides
 

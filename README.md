@@ -29,6 +29,7 @@ Follow one retailer through a flash sale. Each interview lab pairs an architectu
 | A confirmed return disappears after a retry | [Database replication](system-design/04-database-fundamentals/replication.md) | [Bloom filters](system-design/04-database-fundamentals/bloom-filters.md) |
 | A cached draft reappears after approval | [Caching 101](system-design/05-caching-fundamentals/README.md) | [Caching strategies](system-design/05-caching-fundamentals/strategies.md) |
 | A report displaces hot orders before a cache node fails | [Cache eviction policies](system-design/05-caching-fundamentals/eviction.md) | [Distributed caching](system-design/05-caching-fundamentals/distributed.md) |
+| A policy changes worldwide while a subscriber restarts | [CDN design](system-design/05-caching-fundamentals/cdn.md) | [Pub/Sub](system-design/06-asynchronous-communication/README.md) |
 
 [Explore the 17-section roadmap](system-design/ROADMAP.md) · [Run the SQL exercise](system-design/04-database-fundamentals/reservation.sql)
 

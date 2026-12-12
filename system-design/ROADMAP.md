@@ -2,7 +2,7 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**38 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**40 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading, viewing or analysis.
 
@@ -70,13 +70,13 @@ A popular key expires during a sale. How do you protect the database and decide 
 - [x] [Caching strategies](05-caching-fundamentals/strategies.md)
 - [x] [Cache eviction policies](05-caching-fundamentals/eviction.md)
 - [x] [Distributed caching](05-caching-fundamentals/distributed.md)
-- [ ] Content Delivery Network (CDN)
+- [x] [Content delivery network (CDN)](05-caching-fundamentals/cdn.md)
 
 ## 06 · Asynchronous Communication
 
 A consumer crashes after writing to a database but before acknowledging a message. How does replay work?
 
-- [ ] Pub/Sub
+- [x] [Pub/Sub](06-asynchronous-communication/README.md)
 - [ ] Message Queues
 - [ ] Message Brokers
 - [ ] Change Data Capture (CDC)

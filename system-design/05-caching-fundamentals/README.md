@@ -1,6 +1,6 @@
 # Caching 101 · How much traffic can the database afford to miss?
 
-[Handbook](../README.md) · [← Bloom filters](../04-database-fundamentals/bloom-filters.md) · [Capacity exercise](cache_capacity.py) · [Caching strategies](strategies.md) · [Eviction policies](eviction.md) · [Distributed caching](distributed.md)
+[Handbook](../README.md) · [← Bloom filters](../04-database-fundamentals/bloom-filters.md) · [Capacity exercise](cache_capacity.py) · [Caching strategies](strategies.md) · [Eviction policies](eviction.md) · [Distributed caching](distributed.md) · [CDN](cdn.md)
 
 **Interviewer** — A returns dashboard polls order summaries 24,000 times a second during a sale. The database team can spare 1,800 reads per second. A pilot cache reports a 96% hit rate. Would you approve the launch?
 

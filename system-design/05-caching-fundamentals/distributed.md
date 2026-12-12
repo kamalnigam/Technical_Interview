@@ -1,6 +1,6 @@
 # Distributed caching when one node carries a sale
 
-[Handbook](../README.md) · [← Eviction policies](eviction.md) · [Node loss lab](distributed_lab.py) · [Roadmap](../ROADMAP.md)
+[Handbook](../README.md) · [← Eviction policies](eviction.md) · [Node loss lab](distributed_lab.py) · [CDN →](cdn.md)
 
 **Interviewer** — Eight cache nodes serve the returns dashboard. Each holds about one eighth of the keys. We lose one node and the database overloads. The team wants to add two more nodes and enable consistent hashing. What do you approve?
 
