@@ -2,7 +2,7 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**16 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**18 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading, viewing or analysis.
 
@@ -31,8 +31,8 @@ Trace a slow request from DNS lookup to the application. Which timings would dis
 - [x] [DNS resolution and regional cutovers](02-networking-fundamentals/dns.md)
 - [x] [Forward and reverse proxies](02-networking-fundamentals/proxies.md)
 - [x] [HTTP, HTTPS, TLS, HTTP/2 and HTTP/3](02-networking-fundamentals/http-tls.md)
-- [ ] TCP vs UDP
-- [ ] Load Balancing
+- [x] [TCP versus UDP for live tracking](02-networking-fundamentals/tcp-udp.md)
+- [x] [Load balancing and uneven queues](02-networking-fundamentals/load-balancing.md)
 - [ ] Checksums
 
 ## 03 · API Fundamentals

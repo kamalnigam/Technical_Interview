@@ -117,6 +117,19 @@ A buyer receives a 504, the service reports a successful order and a vendor reco
 
 **Practice files** · [Proxy deadlines](02-networking-fundamentals/proxy_deadlines.py) · [Stream delivery](02-networking-fundamentals/stream_delivery.py)
 
+## Interview lab 09 · Live tracking and uneven backend load
+
+A courier map freezes despite fresh location updates reaching the device. Checkout latency also rises even though all four backends receive equal traffic. Decide what to measure before changing the transport or routing policy.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [TCP versus UDP](02-networking-fundamentals/tcp-udp.md) | Separate live positions from durable proof of delivery |
+| 10 min | Replay a missing update | Measure displayed age and identify what coarse sampling misses |
+| 15 min | [Load balancing](02-networking-fundamentals/load-balancing.md) | Compare three policies and repeat after the slow backend changes |
+| 15 min | Drain a target and lose a region | Define health signals, remaining capacity and safe retry behavior |
+
+**Practice files** · [Location freshness](02-networking-fundamentals/freshness.py) · [Backend routing](02-networking-fundamentals/balancing.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -127,7 +140,7 @@ A buyer receives a 504, the service reports a successful order and a vendor reco
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. All nine core concepts are covered. Next in networking are TCP versus UDP and load balancing.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. All nine core concepts are covered. Checksums complete the networking sequence. API fundamentals follow.
 
 ## Related guides
 

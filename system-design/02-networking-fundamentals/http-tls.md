@@ -1,6 +1,6 @@
 # HTTP, HTTPS and TLS across a mixed-protocol checkout
 
-[Handbook](../README.md) · [← Forward and reverse proxies](proxies.md) · [Stream delivery exercise](stream_delivery.py)
+[Handbook](../README.md) · [← Forward and reverse proxies](proxies.md) · [Stream delivery exercise](stream_delivery.py) · [TCP versus UDP →](tcp-udp.md)
 
 **Interviewer** — The vendor says HTTP/3 will eliminate checkout timeouts. Mobile clients already use HTTPS, the gateway terminates TLS, and the Java order API uses HTTP/1.1 upstream. Would you approve the migration?
 

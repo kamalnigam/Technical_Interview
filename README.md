@@ -18,6 +18,7 @@ Follow one retailer through a flash sale. Each interview lab pairs an architectu
 | A slow widget blocks checkout | [Fault tolerance](system-design/01-core-concepts/fault-tolerance.md) | [OSI model](system-design/02-networking-fundamentals/README.md) |
 | A zone fails during deployment | [IP addressing and NAT](system-design/02-networking-fundamentals/ip-addressing.md) | [DNS cutover](system-design/02-networking-fundamentals/dns.md) |
 | A buyer gets a 504 after checkout | [Forward and reverse proxies](system-design/02-networking-fundamentals/proxies.md) | [HTTP and TLS](system-design/02-networking-fundamentals/http-tls.md) |
+| A courier map freezes and backend queues diverge | [TCP versus UDP](system-design/02-networking-fundamentals/tcp-udp.md) | [Load balancing](system-design/02-networking-fundamentals/load-balancing.md) |
 
 [Explore the 17-section roadmap](system-design/ROADMAP.md) · [Run the SQL exercise](system-design/04-database-fundamentals/reservation.sql)
 
