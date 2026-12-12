@@ -18,6 +18,8 @@ Two regions lose contact with one unit left. [Decide which sales can proceed](sy
 
 A slow recommendation widget blocks checkout. [Protect the reservation path](system-design/01-core-concepts/fault-tolerance.md) and [trace the missing 480 ms](system-design/02-networking-fundamentals/README.md) across the client and gateway.
 
+A zone fails during deployment. [Size the surviving subnets and NAT gateways](system-design/02-networking-fundamentals/ip-addressing.md), then [trace traffic that stays in the old region after a DNS change](system-design/02-networking-fundamentals/dns.md).
+
 [Explore the 17-section roadmap](system-design/ROADMAP.md) · [Run the SQL exercise](system-design/04-database-fundamentals/reservation.sql)
 
 ## Choose a practice question

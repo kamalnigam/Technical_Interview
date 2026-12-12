@@ -91,6 +91,19 @@ Checkout takes 500 ms to fetch recommendations. The service team reports 20 ms. 
 
 **Practice files** · [Isolation experiment](01-core-concepts/isolation.py) · [Request timing exercise](02-networking-fundamentals/timings.py)
 
+## Interview lab 07 · Zone evacuation and DNS cutover
+
+A rollout overlaps a zone failure. Some workers cannot start, others cannot reach the payment provider, and traffic continues arriving in the old region.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [IP addressing and subnet sizing](02-networking-fundamentals/ip-addressing.md) | An address plan for 3,600 workers across three zones |
+| 10 min | Check outbound connection capacity | A per-destination NAT budget during deployment overlap |
+| 15 min | [DNS cutover](02-networking-fundamentals/dns.md) | A timeline separating resolver expiry, Java caching and pooled connections |
+| 15 min | Defend the migration | A traffic limit, drain criteria and a rollback that preserves write ownership |
+
+**Practice files** · [Address capacity planner](02-networking-fundamentals/addressing.py) · [DNS cutover model](02-networking-fundamentals/dns_cutover.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -101,7 +114,7 @@ Checkout takes 500 ms to fetch recommendations. The service team reports 20 ms. 
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. All nine core concepts are covered. The next networking topics are IP addressing and DNS.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. All nine core concepts are covered. Next in networking are forward and reverse proxies, followed by HTTP and HTTPS.
 
 ## Related guides
 

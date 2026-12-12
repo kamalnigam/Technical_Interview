@@ -2,7 +2,7 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**12 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**14 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading, viewing or analysis.
 
@@ -27,8 +27,8 @@ A service meets its average latency target but misses p99 during failover. Where
 Trace a slow request from DNS lookup to the application. Which timings would distinguish network delay from server saturation?
 
 - [x] [OSI model and request tracing](02-networking-fundamentals/README.md)
-- [ ] IP Addresses
-- [ ] Domain Name System (DNS)
+- [x] [IP addressing, subnet sizing and NAT](02-networking-fundamentals/ip-addressing.md)
+- [x] [DNS resolution and regional cutovers](02-networking-fundamentals/dns.md)
 - [ ] Proxy vs Reverse Proxy
 - [ ] HTTP/HTTPS
 - [ ] TCP vs UDP
