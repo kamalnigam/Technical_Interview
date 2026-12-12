@@ -8,6 +8,45 @@ Multi-Version Concurrency Control maintains multiple physical versions of logica
 
 Heap tuples contain `xmin` (creating XID), `xmax` (deleting/updating/locking transaction information), `ctid` (physical tuple location when exposed as a system column), `cmin` and `cmax` (command IDs). A tuple header can link to a newer version; `xmax` can also represent a MultiXact, and a nonzero value does not alone mean a tuple is invisible.
 
+### What actually happens during UPDATE?
+
+Assume transaction 100 inserted account 1 with a balance of 10000 and committed. Transaction 200 runs the following statement.
+
+```sql
+UPDATE accounts SET balance = 8000 WHERE id = 1;
+```
+
+The heap stores a new version. In this example both versions fit on block 0. The old tuple header changes too.
+
+```text
+Heap block 0 (typically 8 KiB)
++--------------------------------------------+
+| Page header                                |
+| Line pointer 1 -> V1                       |
+| Line pointer 2 -> V2                       |
+| Free space                                 |
+| V2  xmin=200  xmax=0    balance=8000       |
+| V1  xmin=100  xmax=200  balance=10000      |
++--------------------------------------------+
+```
+
+### Hidden tuple metadata
+
+| Field | Role in this update |
+|---|---|
+| xmin | Identifies the creator of each version, 100 for V1 and 200 for V2. |
+| xmax | On V1, transaction 200 attempted to replace it. Check flags and transaction status before concluding it succeeded. |
+| ctid | SQL reports each version's own location, (0,1) for V1 and (0,2) for V2. The internal header field t_ctid of V1 can point forward to V2. |
+| cmin and cmax | Identify the creating and deleting commands within a transaction. PostgreSQL can encode both in a combined command ID. |
+| t_infomask and t_infomask2 | Internal flags help interpret the header, including lock state and cached transaction outcomes. These are not ordinary SQL system columns. |
+
+```sql
+SELECT xmin, xmax, ctid, cmin, cmax, id, balance
+FROM accounts WHERE id = 1;
+```
+
+An ordinary SELECT applies visibility checks before returning rows. Even when both versions occupy the same shared buffer, a reader sees only the version its snapshot permits. A later update may place the new version on another block. Use the primary key for application identity.
+
 Illustrative committed updates by transactions 100, 200 and 300, assuming no cleanup:
 
 | Version | Account | Balance | xmin | xmax |
@@ -34,6 +73,27 @@ SELECT pg_current_snapshot();
 ## Guided internals lesson 4: why a commit can remain invisible
 
 A reconciliation job reads a balance of 10000. A payment commits, and a fresh query on the same primary returns 8000. The job still reads 10000. Both reads can be correct, even when both backends access the same shared buffer.
+
+### The visibility algorithm
+
+For an ordinary heap read, PostgreSQL evaluates each candidate tuple against the reader's snapshot. This decision tree covers versions created and changed by other top-level transactions. Each decision describes a logical condition. The implementation can short-circuit checks.
+
+```mermaid
+flowchart TD
+    A[Candidate heap tuple] --> B{Did its creator commit before the snapshot?}
+    B -->|No| H[Invisible]
+    B -->|Yes| C{Does xmax represent a delete or replacement?}
+    C -->|No, invalid or lock only| V[Visible]
+    C -->|Yes| D{Did that transaction commit before the snapshot?}
+    D -->|Yes| H
+    D -->|No, aborted or outside snapshot| V
+```
+
+A transaction's outcome and its membership in a snapshot answer different questions. PostgreSQL can use tuple hint bits to avoid repeated transaction status lookups in `pg_xact`. Even a known committed creator can be too recent for a particular reader.
+
+For the reader's own changes, command IDs help determine what earlier commands made visible. A lock-only `xmax` leaves the version readable. A MultiXact may represent several lockers and an updater, so the visibility check must identify the updating member where applicable. Frozen creator information also has a special path.
+
+Follow [HeapTupleSatisfiesMVCC in PostgreSQL 18](https://github.com/postgres/postgres/blob/REL_18_STABLE/src/backend/access/heap/heapam_visibility.c) alongside the [heap tuple layout](https://www.postgresql.org/docs/18/storage-page-layout.html) and [tuple header flags](https://github.com/postgres/postgres/blob/REL_18_STABLE/src/include/access/htup_details.h).
 
 ### Trace the visibility decision
 
@@ -115,6 +175,27 @@ SELECT balance FROM accounts WHERE id = 1; -- 8000
 
 Under READ COMMITTED the second SELECT in Session 1 would instead see 8000, because each statement takes a new snapshot. A rolled-back update leaves the new tuple invisible; the old version remains valid.
 
+### What happens during ROLLBACK?
+
+After the two-session lab, the balance is 8000. Try a second payment and roll it back.
+
+```sql
+BEGIN;
+UPDATE accounts SET balance = 6000 WHERE id = 1;
+SELECT xmin, xmax, ctid, balance FROM accounts WHERE id = 1; -- 6000
+ROLLBACK;
+SELECT xmin, xmax, ctid, balance FROM accounts WHERE id = 1; -- 8000
+```
+
+Assume the failed payment used XID 300. Before physical cleanup, both versions can still be present.
+
+| Version | What the visibility check finds | Result for a fresh reader |
+|---|---|---|
+| 8000 | Its creator committed. Its updater 300 aborted. | Visible |
+| 6000 | Its creator 300 aborted. | Invisible |
+
+For this heap update, aborting the transaction makes the earlier version usable without copying its old balance back. Crash recovery can likewise replay changes from an incomplete transaction. Without a valid commit, those changes remain invisible to ordinary readers. Pruning or VACUUM can reclaim the failed version later.
+
 ## Isolation levels
 
 | Level | Snapshot | Dirty reads | Non-repeatable reads | Serialization anomalies |
@@ -136,6 +217,26 @@ PostgreSQL treats READ UNCOMMITTED as READ COMMITTED. REPEATABLE READ prevents p
 | Old snapshots retain tuple versions | Old snapshots retain undo history |
 
 Advantages: nonblocking ordinary reads, consistent snapshots, high concurrency. Costs: storage overhead, index and heap bloat, cleanup overhead, transaction ID wraparound management. Regular VACUUM generally makes space reusable within the relation rather than returning it to the OS. HOT updates can avoid new ordinary index entries when applicable (indexed values unchanged and enough room on the page).
+
+### What does MVCC cost?
+
+At 10,000 updates per second, a one-hour report overlaps 36 million updates. At 500 bytes of new tuple payload each, that generates 18 GB of payload before headers, alignment, index maintenance and WAL.
+
+This estimates version generation. Actual retained space depends on the cleanup horizon, existing free space, update patterns and how quickly eligible versions are reclaimed. A long-lived snapshot can delay cleanup even when the reporting backend consumes little CPU. More heap pages can then compete for cache space and increase I/O on the OLTP path.
+
+Check the oldest advertised snapshot horizons first. A larger XID age means more transaction IDs have elapsed. Compare that with wall-clock age because transaction rates vary.
+
+```sql
+SELECT pid, usename, state, backend_xmin,
+       age(backend_xmin) AS xid_age,
+       now() - xact_start AS transaction_age,
+       wait_event_type, wait_event, query
+FROM pg_stat_activity
+WHERE backend_xmin IS NOT NULL
+ORDER BY xid_age DESC;
+```
+
+A long transaction alone does not establish snapshot retention. Correlate the results with dead tuple trends, relation growth, vacuum progress and storage reads. Check replication slots and standby feedback if client snapshots do not explain the horizon.
 
 ## Production troubleshooting scenario
 
@@ -183,6 +284,17 @@ Dead-tuple counts are estimates; confirm actual bloat and workload characteristi
 | Why do long transactions cause bloat? | Old snapshots can prevent cleanup. |
 | Does MVCC guarantee serializability? | No, use SERIALIZABLE for that guarantee. |
 | Is MVCC optimistic locking? | No; application optimistic locking detects conflicting writes, e.g. using a version column. |
+
+## Connecting the four internals lessons
+
+| Subsystem | Question to ask during an incident |
+|---|---|
+| [Process architecture](000-process-architecture.md) | Which backend holds the snapshot, and what is it waiting for? |
+| [Shared buffers](003-shared-buffers.md) | Which physical pages contain the versions the workload accesses? |
+| [WAL](002-wal.md) | Which changes and commit records survive a crash? |
+| MVCC | Which version can this reader see, and could another reader still need the older one? |
+
+**Physical existence, durability, visibility and reclaimability are distinct properties.** After a durable payment commit, the old balance can still exist on disk, remain visible to a report, be invisible to a new reader and be unsafe to reclaim.
 
 **Architect takeaway:** MVCC shapes storage, concurrency, operational maintenance and transaction design, not just isolation.
 
