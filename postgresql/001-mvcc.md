@@ -31,6 +31,56 @@ A snapshot is not a copy of the database. Its visibility information includes tr
 SELECT pg_current_snapshot();
 ```
 
+## Guided internals lesson 4: why a commit can remain invisible
+
+A reconciliation job reads a balance of 10000. A payment commits, and a fresh query on the same primary returns 8000. The job still reads 10000. Both reads can be correct, even when both backends access the same shared buffer.
+
+### Trace the visibility decision
+
+Assume ordinary heap updates by other top-level transactions, with no row-only locks, subtransactions or cleanup. Transaction 100 inserted the original row and committed.
+
+1. Transaction 200 updates the balance to 8000 and remains open.
+2. Transaction 201 updates an unrelated row and commits.
+3. A REPEATABLE READ report takes its first query snapshot. An illustrative value of `pg_current_snapshot()` is `200:202:200`.
+4. Transaction 200 commits. The report reads the account again. A new reader takes a fresh snapshot.
+
+The snapshot format is `xmin:xmax:xip_list`. These fields describe the reader's view. The similarly named tuple fields identify transactions acting on a specific row version.
+
+| XID in this example | What the report knows |
+|---|---|
+| Below 200 | Already finished. Check whether it committed or aborted. |
+| 200 | Listed as in progress when the snapshot was taken. Its later commit stays outside this snapshot. |
+| 201 | Below 202 and absent from the active list. Its changes qualify because it committed. |
+| 202 or higher | Outside this snapshot. |
+
+A single XID cutoff cannot include 201 while excluding 200. PostgreSQL assigns XIDs before commit, and transactions can finish in a different order.
+
+| Heap version | Tuple xmin | Tuple xmax | Report after 200 commits | Fresh reader after 200 commits |
+|---|---:|---:|---|---|
+| 10000 | 100 | 200 | Visible. The replacement is outside the snapshot. | Hidden. The replacement committed. |
+| 8000 | 200 | 0 | Hidden. Its creator is outside the snapshot. | Visible. Its creator committed. |
+
+The same XID has two jobs here. It retires the old version and creates the new one. If 200 aborts instead, the old version remains valid and the new version never becomes visible to other transactions. PostgreSQL can leave the physical cleanup for later.
+
+### Inspect the snapshot without creating a table
+
+```sql
+SELECT xid, pg_visible_in_snapshot(xid, '200:202:200'::pg_snapshot)
+            AS completed_before_snapshot
+FROM (VALUES ('100'::xid8), ('200'::xid8),
+             ('201'::xid8), ('202'::xid8)) AS t(xid);
+```
+
+Expected results in XID order are true, false, true, false. This function tests completion relative to a snapshot. An aborted XID can also return true. Determining tuple visibility additionally requires transaction outcome and tuple metadata.
+
+### Design decision for a reconciliation service
+
+Suppose a report runs two queries, one computing a ledger total and one reading a stored balance. A payment updates both atomically between queries. At READ COMMITTED, the report can combine a pre-payment total with a post-payment balance and raise a false alarm.
+
+Use one ordinary SELECT when both values can be computed together. For multiple queries requiring one view, use a short REPEATABLE READ, READ ONLY transaction on the same connection. Its first data query establishes the snapshot. Finish database reads and release the snapshot before slow formatting or network delivery. A retained snapshot can delay reclamation of obsolete versions even while the reporting session is idle.
+
+See [PostgreSQL 18 snapshot functions](https://www.postgresql.org/docs/18/functions-info.html#FUNCTIONS-PG-SNAPSHOT), [system columns](https://www.postgresql.org/docs/18/ddl-system-columns.html) and [transaction isolation](https://www.postgresql.org/docs/18/transaction-iso.html).
+
 ## Hands-on example: two sessions
 
 Setup:
