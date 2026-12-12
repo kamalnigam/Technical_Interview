@@ -182,6 +182,19 @@ A processor completes a capture but the merchant loses the response. Three gatew
 
 **Practice files** · [Simulated payment recovery](03-api-fundamentals/capture_recovery.py) · [Rate-limit comparison](03-api-fundamentals/rate_limits.py)
 
+## Interview lab 14 · Two returns against three purchased units
+
+A customer changes the return method while an agent edits an older draft. Two separate submissions then compete for the same order-line balance.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [API design](03-api-fundamentals/api-design.md) | Separate version checks, replay identity and the business constraint |
+| 10 min | Insert a new draft between list requests | Explain where a cursor helps and when a snapshot is required |
+| 15 min | [SQL vs NoSQL](04-database-fundamentals/sql-vs-nosql.md) | Defend the atomic write boundary in each model |
+| 15 min | Reconcile duplicate requests and out-of-order snapshots | A migration plan preserving both decisions and available units |
+
+**Practice files** · [Return contract](03-api-fundamentals/return_contract.py) · [Competing storage models](04-database-fundamentals/return_models.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -192,7 +205,7 @@ A processor completes a capture but the merchant loses the response. Three gatew
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. All nine core concepts and all eight networking topics are covered. API design is the remaining topic in API fundamentals.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. Core concepts, networking fundamentals and API fundamentals are complete. The next database topics are scaling and indexes.
 
 ## Related guides
 

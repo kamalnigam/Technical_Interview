@@ -1,6 +1,6 @@
 # Rate limiting when three gateways share one quota
 
-[Handbook](../README.md) · [← Idempotency](idempotency.md) · [Limiter experiment](rate_limits.py)
+[Handbook](../README.md) · [← Idempotency](idempotency.md) · [Limiter experiment](rate_limits.py) · [API design →](api-design.md)
 
 **Interviewer** — A retailer has a partner contract for 1,200 requests per second. Three gateway instances each enforce 1,200/s. A partner reports 1,800 requests in a second while every instance claims compliance. Where is the defect?
 

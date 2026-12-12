@@ -1,6 +1,6 @@
 # ACID transactions when the commit reply disappears
 
-[Handbook](../README.md) · [← Database types](README.md) · [Availability exercise](../01-core-concepts/availability.md) · [SQL lab](acid-lab.sql)
+[Handbook](../README.md) · [← Database types](README.md) · [Availability exercise](../01-core-concepts/availability.md) · [SQL lab](acid-lab.sql) · [SQL vs NoSQL →](sql-vs-nosql.md)
 
 **Interviewer** — A Java service reserves two units, asks PostgreSQL to commit and loses its connection. A standby becomes the writer. The buyer retries. The payment provider has already accepted an authorization. Does ACID prevent a duplicate order?
 
