@@ -1,6 +1,6 @@
 # Failover and recovery when the fastest replica is behind
 
-[Handbook](../README.md) · [← CAP and PACELC](cap-pacelc.md) · [Recovery exercise](recovery.py) · [Availability budget](availability.md)
+[Handbook](../README.md) · [← CAP and PACELC](cap-pacelc.md) · [Recovery exercise](recovery.py) · [Availability budget](availability.md) · [Fault tolerance →](fault-tolerance.md)
 
 **Interviewer** — Our primary stopped responding. Replica C is reachable after five seconds. Replica B is still unreachable. Operations wants to promote C immediately to meet a 30-second recovery target. Would you authorize it?
 

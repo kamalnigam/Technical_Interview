@@ -78,6 +78,19 @@ Two regions each show one remaining unit. After the primary goes silent, the fir
 
 **Practice files** · [History checker](01-core-concepts/history.py) · [Recovery exercise](01-core-concepts/recovery.py)
 
+## Interview lab 06 · A slow dependency and a healthy backend
+
+Checkout takes 500 ms to fetch recommendations. The service team reports 20 ms. Protect the transaction first, then explain what the dashboards missed.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Fault tolerance](01-core-concepts/fault-tolerance.md) | Define which work can be skipped and which business guarantees must hold |
+| 15 min | Compare four concurrency and timeout policies | Count rejected requests, late responses and omitted widgets |
+| 15 min | [OSI model and request tracing](02-networking-fundamentals/README.md) | Account for 480 ms outside the backend handler |
+| 10 min | Diagnose five equally slow requests | Select the next measurement for each delay |
+
+**Practice files** · [Isolation experiment](01-core-concepts/isolation.py) · [Request timing exercise](02-networking-fundamentals/timings.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -88,7 +101,7 @@ Two regions each show one remaining unit. After the primary goes silent, the fir
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. Fault tolerance is the remaining core concept. Networking begins with the OSI model.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. All nine core concepts are covered. The next networking topics are IP addressing and DNS.
 
 ## Related guides
 

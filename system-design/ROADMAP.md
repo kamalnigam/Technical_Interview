@@ -2,7 +2,7 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**10 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**12 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading, viewing or analysis.
 
@@ -20,13 +20,13 @@ A service meets its average latency target but misses p99 during failover. Where
 - [x] [Consistent hashing](01-core-concepts/consistent-hashing.md)
 - [x] [CAP theorem and PACELC](01-core-concepts/cap-pacelc.md)
 - [x] [Failover and recovery](01-core-concepts/failover.md)
-- [ ] Fault Tolerance
+- [x] [Fault tolerance during a dependency slowdown](01-core-concepts/fault-tolerance.md)
 
 ## 02 · Networking Fundamentals
 
 Trace a slow request from DNS lookup to the application. Which timings would distinguish network delay from server saturation?
 
-- [ ] OSI Model
+- [x] [OSI model and request tracing](02-networking-fundamentals/README.md)
 - [ ] IP Addresses
 - [ ] Domain Name System (DNS)
 - [ ] Proxy vs Reverse Proxy

@@ -1,6 +1,6 @@
 # Scalability under contention
 
-[Handbook](../README.md) · Core concepts 01 · [Availability](availability.md) · [Reliability](reliability.md) · [Single points of failure](spof.md) · [Latency](latency.md) · [Consistent hashing](consistent-hashing.md) · [CAP and PACELC](cap-pacelc.md) · [Failover](failover.md) · [Database selection →](../04-database-fundamentals/README.md)
+[Handbook](../README.md) · Core concepts 01 · [Availability](availability.md) · [Reliability](reliability.md) · [Single points of failure](spof.md) · [Latency](latency.md) · [Consistent hashing](consistent-hashing.md) · [CAP and PACELC](cap-pacelc.md) · [Failover](failover.md) · [Fault tolerance](fault-tolerance.md) · [Database selection →](../04-database-fundamentals/README.md)
 
 **Interview prompt** — A retailer expects 12,000 requests per second at launch. A single product drives 15% of reservation traffic. The platform team proposes doubling the Java fleet. Would you approve the launch?
 
