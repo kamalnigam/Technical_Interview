@@ -1,0 +1,244 @@
+# Principal architect study roadmap
+
+[Handbook](README.md) · [Repository](../README.md)
+
+**2 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+
+The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading, viewing or analysis.
+
+**How to use this list** — Pick a section, answer its opening challenge aloud and record one assumption that would reverse your decision. Revisit the design with a failure, a stricter latency objective or half the operating budget.
+
+## 01 · Core Concepts
+
+A service meets its average latency target but misses p99 during failover. Where is the bottleneck and what capacity should be reserved?
+
+- [x] [Scalability under contention](01-core-concepts/README.md)
+- [ ] Availability
+- [ ] Reliability
+- [ ] Single points of failure
+- [ ] Latency vs Throughput vs Bandwidth
+- [ ] Consistent Hashing
+- [ ] CAP Theorem
+- [ ] Failover
+- [ ] Fault Tolerance
+
+## 02 · Networking Fundamentals
+
+Trace a slow request from DNS lookup to the application. Which timings would distinguish network delay from server saturation?
+
+- [ ] OSI Model
+- [ ] IP Addresses
+- [ ] Domain Name System (DNS)
+- [ ] Proxy vs Reverse Proxy
+- [ ] HTTP/HTTPS
+- [ ] TCP vs UDP
+- [ ] Load Balancing
+- [ ] Checksums
+
+## 03 · API Fundamentals
+
+A caller retries after a timeout. How will the API prevent a duplicate operation and let the caller recover the result?
+
+- [ ] APIs
+- [ ] API Gateway
+- [ ] REST vs GraphQL
+- [ ] WebSockets
+- [ ] Webhooks
+- [ ] Idempotency
+- [ ] Rate limiting
+- [ ] API Design
+
+## 04 · Database Fundamentals
+
+An order is committed but absent from the confirmation screen. How do you guarantee read-your-writes while retaining replica capacity?
+
+- [x] [Database types and the last unit of inventory](04-database-fundamentals/README.md)
+- [ ] ACID Transactions
+- [ ] SQL vs NoSQL
+- [ ] Database Scaling
+- [ ] Database Indexes
+- [ ] Database Partitioning
+- [ ] Database Sharding
+- [ ] Database Replication
+- [ ] Bloom Filters
+
+## 05 · Caching Fundamentals
+
+A popular key expires during a sale. How do you protect the database and decide how stale a response may be?
+
+- [ ] Caching 101
+- [ ] Caching Strategies
+- [ ] Cache Eviction Policies
+- [ ] Distributed Caching
+- [ ] Content Delivery Network (CDN)
+
+## 06 · Asynchronous Communication
+
+A consumer crashes after writing to a database but before acknowledging a message. How does replay work?
+
+- [ ] Pub/Sub
+- [ ] Message Queues
+- [ ] Message Brokers
+- [ ] Change Data Capture (CDC)
+
+## 07 · Distributed Systems and Microservices
+
+A lease expires while a worker is paused. What stops that worker from overwriting a newer result?
+
+- [ ] Heartbeats
+- [ ] Service Discovery
+- [ ] Consensus Algorithms
+- [ ] Distributed Locking
+- [ ] Gossip Protocol
+- [ ] Circuit Breaker
+- [ ] Disaster Recovery
+- [ ] Distributed Tracing
+
+## 08 · Architectural Patterns
+
+Which boundaries justify independent deployments, and what would you keep together?
+
+- [ ] Client-Server Architecture
+- [ ] Microservices Architecture
+- [ ] Serverless Architecture
+- [ ] Event-Driven Architecture
+- [ ] Peer-to-Peer (P2P) Architecture
+
+## 09 · System Design Trade-offs
+
+Revisit a previous decision after a change in cost, latency or availability targets. State the threshold that flips the choice.
+
+- [ ] Fifteen architecture decisions to defend
+- [ ] Vertical vs Horizontal Scaling
+- [ ] Concurrency vs Parallelism
+- [ ] Long Polling vs WebSockets
+- [ ] Batch vs Stream Processing
+- [ ] Stateful vs Stateless Design
+- [ ] Strong vs Eventual Consistency
+- [ ] Read-Through vs Write-Through Cache
+- [ ] Push vs Pull Architecture
+- [ ] REST vs RPC
+- [ ] Synchronous vs. asynchronous communications
+- [ ] Latency vs Throughput
+
+## 10 · Interview Framework
+
+Build a timed 45-minute walkthrough, a worked answer, an interviewer challenge and a scoring rubric.
+
+- [ ] How to Answer a System Design Interview Problem
+
+## 11 · System Design Interview Problems
+
+Each prompt gets its own original design, capacity model, diagram, critical failure, follow-up and decision review. Product names describe interview scenarios.
+
+
+### Easy
+
+- [ ] Short links · A redirect goes viral minutes after its owner revokes it. Bound stale redirects.
+- [ ] Search suggestions · Remove a prohibited suggestion globally while serving keystrokes from local memory.
+- [ ] Load balancer · Drain a host carrying long-lived connections without interrupting new requests.
+- [ ] CDN · Protect the origin when a trending video expires across edge locations.
+- [ ] Parking garage · Two offline entrances each believe the last space is free.
+- [ ] Vending machine · Power fails after charging a customer but before the product drops.
+- [ ] Distributed key-value store · Move a range during sustained writes without losing deletes.
+- [ ] Distributed cache · One node disappears just as a popular key expires.
+- [ ] Authentication · Bound session revocation delay during a regional outage.
+- [ ] UPI-style transfers · The payer sees a timeout and the recipient sees a credit.
+
+### Medium
+
+- [ ] WhatsApp-style chat · A user reconnects on two devices after a week offline.
+- [ ] Spotify-style audio · Reconcile offline playback events after a subscription change.
+- [ ] Instagram-style photos · Remove a private image from cached feeds and thumbnails.
+- [ ] Notifications · A provider accepts a send but its acknowledgment never arrives.
+- [ ] Job scheduler · A worker pauses beyond its lease while another starts the same job.
+- [ ] Tinder-style matching · Two users swipe concurrently. Emit exactly one match record.
+- [ ] Facebook-style feeds · Propagate a privacy change through existing personalized feeds.
+- [ ] Twitter-style timelines · A celebrity post overwhelms fan-out workers.
+- [ ] Reddit-style communities · Keep voting responsive while rankings lag on a breaking story.
+- [ ] Netflix-style streaming · A regional release exceeds expected playback starts by ten times.
+- [ ] YouTube-style video · Resume a failed transcode without publishing partial renditions.
+- [ ] Web search · Remove a deleted page from independently refreshed search shards.
+- [ ] Amazon-style commerce · Preserve the promised basket price during a promotion change.
+- [ ] TikTok-style video · Limit wasted prefetch while keeping the next swipe smooth.
+- [ ] Shopify-style commerce · Keep a major tenant’s launch from starving smaller stores.
+- [ ] Airbnb-style rentals · Prevent overlapping stays across date boundaries and cancellations.
+- [ ] Rate limiter · Enforce a global quota when regions lose contact.
+- [ ] Kafka-style messaging · Change partition count while preserving ordering for a customer.
+- [ ] Flight reservations · A seat hold expires while authorization is in progress.
+- [ ] Online editor · Recover unsaved work after the execution environment restarts.
+- [ ] Metrics and logs · A new high-cardinality label consumes the ingestion budget.
+- [ ] Payments · Reconcile an ambiguous processor outcome before retrying.
+- [ ] Wallet · Prove balances after a transfer reversal and a duplicate callback.
+
+### Hard
+
+- [ ] Yelp-style discovery · Rank nearby venues without missing results across cell boundaries.
+- [ ] Uber-style dispatch · Resolve competing drivers and passengers under stale location updates.
+- [ ] DoorDash-style delivery · Reassign a delayed order while preserving accurate customer estimates.
+- [ ] Google Docs-style editing · Merge concurrent offline edits and explain undo semantics.
+- [ ] Maps and routing · Reflect a road closure without rebuilding the entire routing graph.
+- [ ] Zoom-style meetings · Maintain audio quality when a participant’s uplink collapses.
+- [ ] Dropbox-style file sync · Reconcile a directory rename with an offline edit.
+- [ ] BookMyShow-style ticketing · Keep seat ownership unambiguous during a waiting-room surge.
+- [ ] Distributed crawler · Respect per-host budgets while recovering abandoned work.
+- [ ] Deployment platform · Stop a rollout when early error signals are statistically weak.
+- [ ] S3-style storage · Preserve read correctness while repairing missing fragments.
+- [ ] Distributed locks · Prevent a former lease owner from writing after recovery.
+
+## 12 · Courses
+
+Map each course to prerequisites and an independent exercise.
+
+- [ ] System Design Fundamentals
+- [ ] System Design Interviews
+
+## 13 · Newsletters
+
+Suggest a reading routine and a way to evaluate technical claims.
+
+- [ ] AlgoMaster Newsletter
+
+## 14 · Books
+
+Map reading themes to architecture decisions and practice questions.
+
+- [ ] Designing Data-Intensive Applications
+
+## 15 · YouTube Channels
+
+Give a viewing objective and an original exercise for each channel after review.
+
+- [ ] Tech Dummies Narendra L
+- [ ] Gaurav Sen
+- [ ] codeKarle
+- [ ] ByteByteGo
+- [ ] System Design Interview
+- [ ] sudoCODE
+- [ ] Success in Tech
+
+## 16 · Engineering Articles
+
+Analyse the reported constraints and decisions. Separate published evidence from alternative designs.
+
+- [ ] How Discord stores trillions of messages
+- [ ] Building In-Video Search at Netflix
+- [ ] How Canva scaled Media uploads from Zero to 50 Million per Day
+- [ ] How Airbnb avoids double payments in a Distributed Payments System
+- [ ] Stripe’s payments APIs - The first 10 years
+- [ ] Real time messaging at Slack
+
+## 17 · Distributed Systems Papers
+
+Explain the problem, assumptions, mechanism, limitations and modern relevance. Close with a principal-level challenge.
+
+- [ ] Paxos: The Part-Time Parliament
+- [ ] MapReduce: Simplified Data Processing on Large Clusters
+- [ ] The Google File System
+- [ ] Dynamo: Amazon’s Highly Available Key-value Store
+- [ ] Kafka: a Distributed Messaging System for Log Processing
+- [ ] Spanner: Google’s Globally-Distributed Database
+- [ ] Bigtable: A Distributed Storage System for Structured Data
+- [ ] ZooKeeper: Wait-free coordination for Internet-scale systems
+- [ ] The Log-Structured Merge-Tree (LSM-Tree)
+- [ ] The Chubby lock service for loosely-coupled distributed systems

@@ -4,6 +4,12 @@ Practice explaining how Java applications behave under load, how databases handl
 
 [Core Java](#core-java) · [Databases](#databases-and-persistence) · [PostgreSQL](#postgresql) · [Messaging](#messaging-and-event-driven-systems) · [System design](#system-design-and-architecture) · [Microservices](#microservices-design-patterns) · [AWS](#aws)
 
+## [Principal architect system design handbook](system-design/README.md)
+
+A flash sale puts 180 reservation attempts per second on a stock record that can handle 125. Would you approve the launch? Work through [the capacity model](system-design/01-core-concepts/README.md), then [defend the database choice](system-design/04-database-fundamentals/README.md) when two buyers compete for the last unit.
+
+[Explore the 17-section roadmap](system-design/ROADMAP.md) · [Run the SQL exercise](system-design/04-database-fundamentals/reservation.sql)
+
 ## Choose a practice question
 
 Try answering aloud before opening the guides. State your assumptions, explain one trade-off, and name a metric you would check in production.
