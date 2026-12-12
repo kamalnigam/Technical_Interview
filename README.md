@@ -14,6 +14,8 @@ After recovery, [reconcile missing and duplicate allocations](system-design/01-c
 
 A larger product card slows down browsing. [Find the bottleneck](system-design/01-core-concepts/latency.md), then [review a cache expansion](system-design/01-core-concepts/consistent-hashing.md) before it overloads the database.
 
+Two regions lose contact with one unit left. [Decide which sales can proceed](system-design/01-core-concepts/cap-pacelc.md) and [choose a safe replacement writer](system-design/01-core-concepts/failover.md).
+
 [Explore the 17-section roadmap](system-design/ROADMAP.md) · [Run the SQL exercise](system-design/04-database-fundamentals/reservation.sql)
 
 ## Choose a practice question

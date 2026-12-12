@@ -65,6 +65,19 @@ Product cards grow from 8 KiB to 12 KiB during a sale. The team wants to add cac
 
 **Practice files** · [FIFO queue experiment](01-core-concepts/latency.py) · [Cache placement experiment](01-core-concepts/placement.py)
 
+## Interview lab 05 · Regional isolation and writer recovery
+
+Two regions each show one remaining unit. After the primary goes silent, the first reachable replica is missing part of the acknowledged history. Decide what the retailer can promise before and after promotion.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [CAP and PACELC](01-core-concepts/cap-pacelc.md) | Two histories that look identical to an isolated reader but require different answers |
+| 10 min | Review overlapping reads and reservations | A legal ordering or proof that none exists |
+| 15 min | [Failover and recovery](01-core-concepts/failover.md) | Select a candidate and identify the evidence needed to accept new writes |
+| 15 min | Defend the recovery decision | Quantify the missed recovery target and propose a safe failback |
+
+**Practice files** · [History checker](01-core-concepts/history.py) · [Recovery exercise](01-core-concepts/recovery.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -75,7 +88,7 @@ Product cards grow from 8 KiB to 12 KiB during a sale. The team wants to add cac
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. Next in core concepts are the CAP theorem and failover.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. Fault tolerance is the remaining core concept. Networking begins with the OSI model.
 
 ## Related guides
 

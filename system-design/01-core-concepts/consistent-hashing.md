@@ -1,6 +1,6 @@
 # Consistent hashing when a ninth cache node joins
 
-[Handbook](../README.md) · [← Latency and throughput](latency.md) · [Placement experiment](placement.py)
+[Handbook](../README.md) · [← Latency and throughput](latency.md) · [Placement experiment](placement.py) · [CAP and PACELC →](cap-pacelc.md)
 
 **Interviewer** — The egress issue is fixed. Our product cache now needs more memory. We can add a ninth node without restarting the existing eight. Would you let the platform autoscale this pool during the sale?
 

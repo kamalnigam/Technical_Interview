@@ -2,7 +2,7 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**8 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**10 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading, viewing or analysis.
 
@@ -18,8 +18,8 @@ A service meets its average latency target but misses p99 during failover. Where
 - [x] [Single points of failure](01-core-concepts/spof.md)
 - [x] [Latency, throughput and bandwidth](01-core-concepts/latency.md)
 - [x] [Consistent hashing](01-core-concepts/consistent-hashing.md)
-- [ ] CAP Theorem
-- [ ] Failover
+- [x] [CAP theorem and PACELC](01-core-concepts/cap-pacelc.md)
+- [x] [Failover and recovery](01-core-concepts/failover.md)
 - [ ] Fault Tolerance
 
 ## 02 · Networking Fundamentals
