@@ -1,6 +1,6 @@
 # API fundamentals through a delivery confirmation contract
 
-[Handbook](../README.md) · [← Checksums and data integrity](../02-networking-fundamentals/checksums.md) · [SQLite contract exercise](confirmations.py)
+[Handbook](../README.md) · [← Checksums and data integrity](../02-networking-fundamentals/checksums.md) · [SQLite contract exercise](confirmations.py) · [API gateway →](api-gateway.md) · [REST vs GraphQL](rest-graphql.md)
 
 **Interviewer** — A courier uploads a photo and taps “Delivered.” Verification can take minutes. The phone loses the response, retries twice and then switches networks. What should the API promise, and how will support determine what happened?
 

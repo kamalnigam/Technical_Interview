@@ -143,6 +143,19 @@ A courier uploads a photo, then loses the response to a delivery confirmation. E
 
 **Practice files** · [Integrity exercise](02-networking-fundamentals/integrity.py) · [SQLite confirmation exercise](03-api-fundamentals/confirmations.py)
 
+## Interview lab 11 · A polling surge and a delivery dashboard
+
+Verification slows down while the courier, support and operations teams request different views of the same deliveries. Decide where to limit traffic and how to serve each screen.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [API gateway architecture](03-api-fundamentals/api-gateway.md) | Separate gateway responsibilities from domain decisions |
+| 10 min | Recalculate capacity after a zone loss | A polling interval and admission budget for the status store |
+| 15 min | [REST vs GraphQL](03-api-fundamentals/rest-graphql.md) | Two comparable contracts with a defined partial-failure policy |
+| 15 min | Compare four query plans | A recommendation based on backend work, correctness and client evolution |
+
+**Practice files** · [Gateway capacity](03-api-fundamentals/gateway_capacity.py) · [SQLite query comparison](03-api-fundamentals/query_shapes.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -153,7 +166,7 @@ A courier uploads a photo, then loses the response to a delivery confirmation. E
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. All nine core concepts and all eight networking topics are covered. Next in API fundamentals are API gateways and REST versus GraphQL.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. All nine core concepts and all eight networking topics are covered. Next in API fundamentals are WebSockets and webhooks.
 
 ## Related guides
 
