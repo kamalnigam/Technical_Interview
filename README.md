@@ -1,16 +1,19 @@
-# Technical Interview Preparation
+# Java Backend Interview Preparation
 
-A collection of interview questions and answers for Java backend roles. Use the topic index to review a concept, practice explaining a trade-off, or prepare for a system design interview.
+Practice explaining how Java applications behave under load, how databases handle concurrent updates, and how distributed systems recover from failures. The guides pair interview questions with worked answers, diagrams, and design examples.
 
-## Table of contents
+[Core Java](#core-java) · [Databases](#databases-and-persistence) · [PostgreSQL](#postgresql) · [Messaging](#messaging-and-event-driven-systems) · [System design](#system-design-and-architecture) · [Microservices](#microservices-design-patterns) · [AWS](#aws)
 
-- [Core Java](#core-java)
-- [Databases and persistence](#databases-and-persistence)
-  - [PostgreSQL](#postgresql)
-- [Messaging and event-driven systems](#messaging-and-event-driven-systems)
-- [System design and architecture](#system-design-and-architecture)
-  - [Microservices design patterns](#microservices-design-patterns)
-- [AWS](#aws)
+## Choose a practice question
+
+Try answering aloud before opening the guides. State your assumptions, explain one trade-off, and name a metric you would check in production.
+
+| Interview round | Practice question | Suggested reading |
+| --- | --- | --- |
+| Java | A request queue keeps growing. When would adding threads make things worse? | [Concurrency](Java-Concurrency.md) → [JVM memory](Java-Memory.md) |
+| Databases | How can a long-running read slow down a PostgreSQL database even when it doesn’t block writes? | [MVCC](postgresql/001-mvcc.md) → [Database performance](DatabasePerformance.md) |
+| System design | A payment succeeds, but the order service times out. How would you prevent a second charge on retry? | [Sagas](microservices/07-Saga.md) → [Kafka](Kafka.md) |
+| Cloud architecture | How can an application in a private subnet read from S3 without storing access keys? | [AWS networking](AWSNetworking.md) → [IAM](AWS%20IAM.md) |
 
 ## Core Java
 
@@ -30,9 +33,9 @@ A collection of interview questions and answers for Java backend roles. Use the 
 | --- | --- |
 | [SQL and JPA for Java developers](JavaSQL.md) | SQL joins, JDBC, entity mapping, and transactions |
 | [MySQL](MySQL%20.md) | Server architecture, indexes, and transactions |
-| [Advanced MySQL](MySQLExpert%20.md) | InnoDB internals, including the change buffer |
+| [Advanced MySQL](MySQLExpert%20.md) | InnoDB internals, replication, high availability, and data migration |
 | [PostgreSQL](PostgreSQL.md) | Multiversion concurrency control (MVCC) and write-ahead logging (WAL) |
-| [Advanced PostgreSQL](PostgreSQLExpert.md) | Advanced data types and database internals. The [second copy](PostgreSQL_Ad.md) contains the same questions. |
+| [Advanced PostgreSQL](PostgreSQLExpert.md) | Stored procedures, change data capture, query optimization, and partitioning |
 | [NoSQL](NoSQL.md) | MongoDB, Redis, Cassandra, Elasticsearch, and DynamoDB |
 | [MongoDB](MongoDB.md) | Document modeling, aggregation, replication, and sharding |
 | [Database performance](DatabasePerformance.md) | Latency, throughput, and query optimization across SQL and NoSQL databases |
@@ -46,13 +49,13 @@ A collection of interview questions and answers for Java backend roles. Use the 
 | [Principal architect Q&A](postgresql/01_PostgreSQL_QA_Principal_Architect.md) | Architecture-focused answers to the original 100 questions, using PostgreSQL 18 |
 | [PostgreSQL study notes](postgresql/PostgresAllinOne.md) | Extended explanations, including MVCC |
 
-#### Individual questions
+#### Expanded answers
 
-- [1 — What is MVCC in PostgreSQL?](postgresql/001-mvcc.md)
-- [2 — Explain WAL in PostgreSQL](postgresql/002-wal.md)
-- [3 — What is shared_buffers in PostgreSQL?](postgresql/003-shared-buffers.md)
+- [How does PostgreSQL implement MVCC?](postgresql/001-mvcc.md)
+- [How does write-ahead logging support recovery?](postgresql/002-wal.md)
+- [What does `shared_buffers` control?](postgresql/003-shared-buffers.md)
 
-[Full PostgreSQL question index](postgresql/README.md)
+[Browse the PostgreSQL question index](postgresql/README.md)
 
 ## Messaging and event-driven systems
 
@@ -67,7 +70,7 @@ A collection of interview questions and answers for Java backend roles. Use the 
 
 ### Microservices design patterns
 
-[Chapter index](microservices/README.md) · [Complete handbook](microservices/Complete-Handbook.md)
+Browse the [19 chapters](microservices/README.md) individually or read the [complete handbook](microservices/Complete-Handbook.md). Each link below opens the first chapter in that group.
 
 | Study guide | Coverage |
 | --- | --- |
@@ -82,4 +85,4 @@ A collection of interview questions and answers for Java backend roles. Use the 
 - [AWS networking](AWSNetworking.md) focuses on VPCs, subnets, routing, and network security.
 - [Identity and Access Management (IAM)](AWS%20IAM.md) explains users, roles, policies, and permissions.
 
-[Back to table of contents](#table-of-contents)
+[Back to top](#java-backend-interview-preparation)
