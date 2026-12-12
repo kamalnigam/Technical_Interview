@@ -1,6 +1,6 @@
 # PostgreSQL Interview Preparation
 
-Progress: **5 / 100** expanded answers. The original question bank remains unchanged: [01_PostgreSQL_QA.md](01_PostgreSQL_QA.md).
+Progress: **6 / 100** expanded answers. The original question bank remains unchanged: [01_PostgreSQL_QA.md](01_PostgreSQL_QA.md).
 
 ## Guided PostgreSQL internals series
 
@@ -23,7 +23,7 @@ Progress: **5 concepts captured**
 | 002 | [Explain WAL in PostgreSQL.](002-wal.md) | Completed |
 | 003 | [What is shared_buffers?](003-shared-buffers.md) | Completed |
 | 004 | [What are tablespaces?](004-tablespaces.md) | Completed |
-| 005 | Explain TOAST. | Pending |
+| 005 | [Explain TOAST.](005-toast.md) | Completed |
 | 006 | [VACUUM vs VACUUM FULL?](006-vacuum.md) | Completed |
 | 007 | What is transaction ID wraparound? | Pending |
 | 008 | What is table bloat? | Pending |
