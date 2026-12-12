@@ -247,6 +247,19 @@ A returns dashboard handles 24,000 reads per second with room for only 1,800 dat
 
 **Practice files** · [Capacity and expiry](05-caching-fundamentals/cache_capacity.py) · [Concurrent fill exercise](05-caching-fundamentals/cache_race.py)
 
+## Interview lab 19 · A report and a failed cache node
+
+Support traffic shifts to a new set of orders after a bulk export. The busiest cache owner disappears before the fleet stabilizes.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Cache eviction policies](05-caching-fundamentals/eviction.md) | Trace which entries survive a one-time scan |
+| 10 min | Replace the entire popular set | Explain frequency aging and the cost of admission history |
+| 15 min | [Distributed caching](05-caching-fundamentals/distributed.md) | Compare key movement with traffic movement and size the busiest survivor |
+| 15 min | Lose both copies of a partition | Calculate fallback demand and define who can wait |
+
+**Practice files** · [Policy replay](05-caching-fundamentals/eviction_lab.py) · [Node loss exercise](05-caching-fundamentals/distributed_lab.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -257,7 +270,7 @@ A returns dashboard handles 24,000 reads per second with room for only 1,800 dat
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. Core concepts, networking, APIs and database fundamentals are complete. The next caching topics are eviction policies and distributed caching.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. Core concepts, networking, APIs and database fundamentals are complete. The remaining caching topic is content delivery networks. Asynchronous communication starts with Pub/Sub.
 
 ## Related guides
 

@@ -1,6 +1,6 @@
 # Caching strategies when a draft reappears after approval
 
-[Handbook](../README.md) · [← Caching 101](README.md) · [Race exercise](cache_race.py) · [Roadmap](../ROADMAP.md)
+[Handbook](../README.md) · [← Caching 101](README.md) · [Race exercise](cache_race.py) · [Eviction policies →](eviction.md)
 
 **Interviewer** — We update the database, commit and delete the cache key. A support agent still sees “draft” after approving a return. The deletion succeeded. Would switching to write-through solve it?
 
