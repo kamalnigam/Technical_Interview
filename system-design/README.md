@@ -39,6 +39,19 @@ A buyer loses the commit reply just before another server takes over. The databa
 
 **Practice files** · [Availability calculator](01-core-concepts/availability.py) · [SQL setup](04-database-fundamentals/reservation.sql) · [Failure exercise](04-database-fundamentals/acid-lab.sql)
 
+## Interview lab 03 · Can we close the incident?
+
+The broker reports zero lag, but some buyers have no warehouse allocation. The platform team believes three zones eliminate single points of failure. Review both claims.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 15 min | [Reliability after confirmation](01-core-concepts/reliability.md) | Score five releases and distinguish a repeated delivery from a second allocation |
+| 10 min | Recover eight minutes of backlog | A repair rate that protects fresh traffic and a stop condition |
+| 15 min | [Single points of failure](01-core-concepts/spof.md) | Identify the smallest failure combinations for warm workers, credential renewal and reduced capacity |
+| 10 min | Present the launch decision | Separate assumptions, measured evidence and unresolved risks |
+
+**Practice files** · [Reconciliation exercise](01-core-concepts/reconciliation.py) · [Failure combinations](01-core-concepts/failure_sets.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -49,7 +62,7 @@ A buyer loses the commit reply just before another server takes over. The databa
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. Next in core concepts are reliability and single points of failure.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. Next in core concepts are latency, throughput and bandwidth, followed by consistent hashing.
 
 ## Related guides
 

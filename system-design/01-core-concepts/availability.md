@@ -1,6 +1,6 @@
 # Availability when checkout loses its writer
 
-[Handbook](../README.md) · [← Scalability](README.md) · [ACID transactions →](../04-database-fundamentals/acid.md) · [Budget calculator](availability.py)
+[Handbook](../README.md) · [← Scalability](README.md) · [ACID transactions →](../04-database-fundamentals/acid.md) · [Budget calculator](availability.py) · [Reliability](reliability.md)
 
 **Interview challenge** — The database team reports a successful 45-second failover. The storefront served every page. The checkout team says the monthly availability objective is already lost. Who is right?
 

@@ -10,6 +10,8 @@ A flash sale puts 180 reservation attempts per second on a stock record that can
 
 Next, the checkout writer fails for 45 seconds. [Calculate the availability impact](system-design/01-core-concepts/availability.md) and [recover an uncertain commit](system-design/04-database-fundamentals/acid.md) without reserving stock twice.
 
+After recovery, [reconcile missing and duplicate allocations](system-design/01-core-concepts/reliability.md) and [find shared dependencies across three zones](system-design/01-core-concepts/spof.md).
+
 [Explore the 17-section roadmap](system-design/ROADMAP.md) · [Run the SQL exercise](system-design/04-database-fundamentals/reservation.sql)
 
 ## Choose a practice question
