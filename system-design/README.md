@@ -429,6 +429,19 @@ A buyer sees an older order after switching replicas. A retry follows a database
 
 **Practice files** · [Replica timeline](09-system-design-trade-offs/consistency_lab.py) · [SQLite cache policies](09-system-design-trade-offs/cache_policy_lab.py)
 
+## Interview lab 33 · A slow merchant and a lost response
+
+A merchant can accept only 100 movements/s during a 600/s burst. Support retries a refund through a second interface after the first response disappears.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Push vs pull architecture](09-system-design-trade-offs/push-pull.md) | Calculate backlog and drain time under a receiver outage |
+| 15 min | Lose the final notification and replay a page | Recover all movements without duplicating effects |
+| 10 min | [REST vs RPC](09-system-design-trade-offs/rest-rpc.md) | Map transport and business outcomes across adapters |
+| 15 min | Drop the response and switch interfaces | Prove one reservation survives both retry directions |
+
+**Practice files** · [Delivery model](09-system-design-trade-offs/delivery_lab.py) · [Loopback HTTP and SQLite exercise](09-system-design-trade-offs/interface_lab.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -439,7 +452,7 @@ A buyer sees an older order after switching replicas. A retry follows a database
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first eight sections through architectural patterns are complete. The next trade-offs are push versus pull architecture and REST versus RPC.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first eight sections through architectural patterns are complete. The next trade-offs are synchronous versus asynchronous communication and latency versus throughput.
 
 ## Related guides
 

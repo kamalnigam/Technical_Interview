@@ -2,7 +2,7 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**64 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**66 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading or analysis.
 
@@ -116,8 +116,8 @@ Revisit a previous decision after a change in cost, latency or availability targ
 - [x] [Stateful vs stateless design](09-system-design-trade-offs/state.md)
 - [x] [Strong vs eventual consistency](09-system-design-trade-offs/consistency.md)
 - [x] [Read-through vs write-through cache](09-system-design-trade-offs/cache-policies.md)
-- [ ] Push vs Pull Architecture
-- [ ] REST vs RPC
+- [x] [Push vs pull architecture](09-system-design-trade-offs/push-pull.md)
+- [x] [REST vs RPC](09-system-design-trade-offs/rest-rpc.md)
 - [ ] Synchronous vs. asynchronous communications
 - [ ] Latency vs Throughput
 

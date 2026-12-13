@@ -1,6 +1,6 @@
 # Read-through vs write-through caching when the database commits first
 
-[Handbook](../README.md) · [← Strong vs eventual consistency](consistency.md) · [SQLite cache exercise](cache_policy_lab.py) · [Roadmap](../ROADMAP.md)
+[Handbook](../README.md) · [← Strong vs eventual consistency](consistency.md) · [SQLite cache exercise](cache_policy_lab.py) · [Push vs pull →](push-pull.md)
 
 **Interviewer** — The returns team wants read-through caching to simplify application code. Support wants write-through so an updated order appears immediately. The database commits v42, the cache update times out and a second instance still serves v41. Which team chose the wrong pattern?
 
