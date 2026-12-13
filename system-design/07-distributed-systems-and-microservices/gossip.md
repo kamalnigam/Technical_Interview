@@ -1,6 +1,6 @@
 # Gossip protocols when half the fleet cannot see the other half
 
-[Handbook](../README.md) · [← Distributed locking](locking.md) · [Dissemination lab](gossip_lab.py) · [Roadmap](../ROADMAP.md)
+[Handbook](../README.md) · [← Distributed locking](locking.md) · [Dissemination lab](gossip_lab.py) · [Circuit breaker →](circuit-breaker.md)
 
 **Interviewer** — We run 256 refund workers. A network fault separates them into two groups of 128. Both groups are processing requests and both report that the other group has failed. Can we rely on gossip to remove unhealthy nodes, replace the missing workers and keep refunds moving?
 

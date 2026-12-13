@@ -325,6 +325,19 @@ The original refund worker returns after a takeover. Two groups of 128 workers d
 
 **Practice files** · [SQLite lease exercise](07-distributed-systems-and-microservices/locking_lab.py) · [Gossip simulation](07-distributed-systems-and-microservices/gossip_lab.py)
 
+## Interview lab 25 · The backup says pending, the provider says paid
+
+A provider slows down during a sale. While jobs wait to retry, the primary region becomes unreachable.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Circuit breaker](07-distributed-systems-and-microservices/circuit-breaker.md) | Calculate concurrency pressure and separate route failures from business refusals |
+| 10 min | Replay a twenty-second provider outage | Explain probe timing, failed attempts and deferred work |
+| 15 min | [Disaster recovery](07-distributed-systems-and-microservices/disaster-recovery.md) | Defend the recovery point and the critical path for a fifteen-minute objective |
+| 15 min | Restore four refund obligations from incomplete state | Reconcile settlements and isolate ambiguous outcomes before dispatch |
+
+**Practice files** · [Breaker simulation](07-distributed-systems-and-microservices/breaker_lab.py) · [SQLite restore and reconciliation](07-distributed-systems-and-microservices/recovery_lab.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -335,7 +348,7 @@ The original refund worker returns after a takeover. Two groups of 128 workers d
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. The first six sections through asynchronous communication are complete. The next distributed systems topics are circuit breakers and disaster recovery.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. The first six sections through asynchronous communication are complete. Distributed tracing is the remaining topic in distributed systems. The architectural patterns section begins with client-server architecture.
 
 ## Related guides
 
