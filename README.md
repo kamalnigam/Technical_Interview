@@ -43,6 +43,7 @@ Follow one retailer through a flash sale. Each interview lab pairs an architectu
 | Yesterday’s refund changes after a late correction and a restart | [Batch vs stream processing](system-design/09-system-design-trade-offs/processing.md) | [Stateful vs stateless design](system-design/09-system-design-trade-offs/state.md) |
 | A settled refund appears to move backward | [Strong vs eventual consistency](system-design/09-system-design-trade-offs/consistency.md) | [Read-through vs write-through cache](system-design/09-system-design-trade-offs/cache-policies.md) |
 | A merchant falls behind and retries through a second interface | [Push vs pull architecture](system-design/09-system-design-trade-offs/push-pull.md) | [REST vs RPC](system-design/09-system-design-trade-offs/rest-rpc.md) |
+| A fast refund acknowledgment hides a slow ledger | [Synchronous vs asynchronous communication](system-design/09-system-design-trade-offs/communication.md) | [Latency vs throughput](system-design/09-system-design-trade-offs/throughput.md) |
 
 [Explore the 15-section roadmap](system-design/ROADMAP.md) · [Run the SQL exercise](system-design/04-database-fundamentals/reservation.sql)
 

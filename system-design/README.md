@@ -442,6 +442,19 @@ A merchant can accept only 100 movements/s during a 600/s burst. Support retries
 
 **Practice files** · [Delivery model](09-system-design-trade-offs/delivery_lab.py) · [Loopback HTTP and SQLite exercise](09-system-design-trade-offs/interface_lab.py)
 
+## Interview lab 34 · A fast acknowledgment and a slow ledger
+
+Buyers expect an answer in 300 ms. A separate ledger writer must commit 99% of records within 50 ms.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Synchronous vs asynchronous communication](09-system-design-trade-offs/communication.md) | Define the acceptance boundary and the settlement objective |
+| 15 min | Compare three reply policies for 4,000 jobs | Explain pending responses, timeouts and unchanged settlement latency |
+| 10 min | [Latency vs throughput](09-system-design-trade-offs/throughput.md) | Derive feasible batch sizes for the writer |
+| 15 min | Raise arrivals to 900/s and split traffic across writers | Check the deadline, queue growth and partition assumptions |
+
+**Practice files** · [Response policies](09-system-design-trade-offs/communication_lab.py) · [Batch timing](09-system-design-trade-offs/batching_lab.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -452,7 +465,7 @@ A merchant can accept only 100 movements/s during a 600/s burst. Support retries
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first eight sections through architectural patterns are complete. The next trade-offs are synchronous versus asynchronous communication and latency versus throughput.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. Next is the interview framework, with a timed 45-minute walkthrough and a scoring rubric.
 
 ## Related guides
 

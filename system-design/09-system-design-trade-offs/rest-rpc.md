@@ -1,6 +1,6 @@
 # REST vs RPC when a merchant retries through a different interface
 
-[Handbook](../README.md) · [← Push vs pull](push-pull.md) · [Loopback HTTP lab](interface_lab.py) · [Roadmap](../ROADMAP.md)
+[Handbook](../README.md) · [← Push vs pull](push-pull.md) · [Loopback HTTP lab](interface_lab.py) · [Synchronous vs asynchronous →](communication.md)
 
 **Interviewer** — Merchants use a public HTTP API. Internal callers want generated gRPC clients. A merchant submits a 2,000-cent refund, the connection drops and support retries through an internal method. Can both interfaces coexist without reserving another 2,000 cents? Would converting the public API to RPC solve this?
 
