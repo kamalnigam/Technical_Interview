@@ -1,6 +1,6 @@
 # Consensus algorithms when two workers claim the same refund partition
 
-[Handbook](../README.md) · [← Service discovery](discovery.md) · [Quorum exercise](consensus_lab.py) · [Roadmap](../ROADMAP.md)
+[Handbook](../README.md) · [← Service discovery](discovery.md) · [Quorum exercise](consensus_lab.py) · [Distributed locking →](locking.md)
 
 **Interviewer** — Five coordination servers manage the refund workers. A network fault separates A and B from C, D and E. A was the leader and still answers requests. C claims it can elect a replacement. Which side can move partition 17, and what keeps the original worker from issuing another refund?
 

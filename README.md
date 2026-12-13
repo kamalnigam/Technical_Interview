@@ -33,6 +33,7 @@ Follow one retailer through a flash sale. Each interview lab pairs an architectu
 | Refunds back up and publisher confirmations exceed settlements | [Message queues](system-design/06-asynchronous-communication/queues.md) | [Message brokers](system-design/06-asynchronous-communication/brokers.md) |
 | A dashboard rebuild stalls and the old worker returns | [Change data capture](system-design/06-asynchronous-communication/cdc.md) | [Heartbeats](system-design/07-distributed-systems-and-microservices/README.md) |
 | Retired workers still receive traffic during a network split | [Service discovery](system-design/07-distributed-systems-and-microservices/discovery.md) | [Consensus algorithms](system-design/07-distributed-systems-and-microservices/consensus.md) |
+| A refund lease expires while half the fleet loses connectivity | [Distributed locking](system-design/07-distributed-systems-and-microservices/locking.md) | [Gossip protocol](system-design/07-distributed-systems-and-microservices/gossip.md) |
 
 [Explore the 17-section roadmap](system-design/ROADMAP.md) · [Run the SQL exercise](system-design/04-database-fundamentals/reservation.sql)
 

@@ -312,6 +312,19 @@ The refund service retires an instance while its coordination cluster splits. A 
 
 **Practice files** · [Drain timeline](07-distributed-systems-and-microservices/discovery_lab.py) · [Quorum combinations](07-distributed-systems-and-microservices/consensus_lab.py)
 
+## Interview lab 24 · A lease expires during a network split
+
+The original refund worker returns after a takeover. Two groups of 128 workers disagree about who is reachable.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Distributed locking](07-distributed-systems-and-microservices/locking.md) | Separate the refund ID, grant generation and record revision |
+| 15 min | Delay an unlock until the same worker acquires a new grant | Prove the new claim and the settled state survive |
+| 10 min | [Gossip protocol](07-distributed-systems-and-microservices/gossip.md) | Compare propagation time and attempted sends under loss |
+| 15 min | Heal a network split and replay old suspicions | Define rejoin, routing and ownership checks |
+
+**Practice files** · [SQLite lease exercise](07-distributed-systems-and-microservices/locking_lab.py) · [Gossip simulation](07-distributed-systems-and-microservices/gossip_lab.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -322,7 +335,7 @@ The refund service retires an instance while its coordination cluster splits. A 
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. The first six sections through asynchronous communication are complete. The next distributed systems topics are distributed locking and gossip protocols.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. The first six sections through asynchronous communication are complete. The next distributed systems topics are circuit breakers and disaster recovery.
 
 ## Related guides
 
