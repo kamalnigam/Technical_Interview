@@ -390,6 +390,19 @@ A returns API must sustain 12,000 requests/s after losing a zone. The database a
 
 **Practice files** · [Question picker](09-system-design-trade-offs/practice.py) · [Fleet calculator](09-system-design-trade-offs/scaling_lab.py)
 
+## Interview lab 30 · Waiting workers and reconnecting buyers
+
+A four-core refund worker has a backlog while a deployment disconnects 60,000 buyers. Separate the processing limit from the delivery limit.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Concurrency vs parallelism](09-system-design-trade-offs/concurrency.md) | Calculate the CPU, worker and provider ceilings |
+| 15 min | Double concurrency and then increase external wait | Explain the throughput plateau and select admission limits |
+| 10 min | [Long polling vs WebSockets](09-system-design-trade-offs/transports.md) | Choose a transport for quiet buyers and busy agents |
+| 15 min | Replay a timeout boundary and a reconnect wave | Define cursor recovery and size authentication and replay demand |
+
+**Practice files** · [Worker scheduler](09-system-design-trade-offs/concurrency_lab.py) · [Poll timing and reconnects](09-system-design-trade-offs/transport_lab.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -400,7 +413,7 @@ A returns API must sustain 12,000 requests/s after losing a zone. The database a
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first eight sections through architectural patterns are complete. The next trade-offs are concurrency versus parallelism and long polling versus WebSockets.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first eight sections through architectural patterns are complete. The next trade-offs are batch versus stream processing and stateful versus stateless design.
 
 ## Related guides
 

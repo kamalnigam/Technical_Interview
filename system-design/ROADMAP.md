@@ -2,7 +2,7 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**58 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**60 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading or analysis.
 
@@ -110,8 +110,8 @@ Revisit a previous decision after a change in cost, latency or availability targ
 
 - [x] [Fifteen architecture decisions to defend](09-system-design-trade-offs/README.md)
 - [x] [Vertical vs horizontal scaling](09-system-design-trade-offs/scaling.md)
-- [ ] Concurrency vs Parallelism
-- [ ] Long Polling vs WebSockets
+- [x] [Concurrency vs parallelism](09-system-design-trade-offs/concurrency.md)
+- [x] [Long polling vs WebSockets](09-system-design-trade-offs/transports.md)
 - [ ] Batch vs Stream Processing
 - [ ] Stateful vs Stateless Design
 - [ ] Strong vs Eventual Consistency

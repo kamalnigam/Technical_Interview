@@ -1,6 +1,6 @@
 # Vertical vs horizontal scaling when a zone disappears
 
-[Handbook](../README.md) · [← Fifteen decisions](README.md) · [Fleet calculator](scaling_lab.py) · [Roadmap](../ROADMAP.md)
+[Handbook](../README.md) · [← Fifteen decisions](README.md) · [Fleet calculator](scaling_lab.py) · [Concurrency vs parallelism →](concurrency.md)
 
 **Interviewer** — The returns API must sustain 12,000 requests/s after losing any one of three zones. We can upgrade existing instances or buy more small ones. The database team gives us 210 sessions. Which proposal should we approve?
 
