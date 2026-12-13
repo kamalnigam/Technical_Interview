@@ -2,7 +2,7 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**50 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**52 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading, viewing or analysis.
 
@@ -92,13 +92,13 @@ A lease expires while a worker is paused. What stops that worker from overwritin
 - [x] [Gossip protocol](07-distributed-systems-and-microservices/gossip.md)
 - [x] [Circuit breaker](07-distributed-systems-and-microservices/circuit-breaker.md)
 - [x] [Disaster recovery](07-distributed-systems-and-microservices/disaster-recovery.md)
-- [ ] Distributed Tracing
+- [x] [Distributed tracing](07-distributed-systems-and-microservices/tracing.md)
 
 ## 08 · Architectural Patterns
 
 Which boundaries justify independent deployments, and what would you keep together?
 
-- [ ] Client-Server Architecture
+- [x] [Client-server architecture](08-architectural-patterns/README.md)
 - [ ] Microservices Architecture
 - [ ] Serverless Architecture
 - [ ] Event-Driven Architecture

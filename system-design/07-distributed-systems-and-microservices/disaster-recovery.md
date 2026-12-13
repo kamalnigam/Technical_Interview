@@ -1,6 +1,6 @@
 # Disaster recovery when the backup says pending and the provider says paid
 
-[Handbook](../README.md) · [← Circuit breaker](circuit-breaker.md) · [SQLite restore lab](recovery_lab.py) · [Roadmap](../ROADMAP.md)
+[Handbook](../README.md) · [← Circuit breaker](circuit-breaker.md) · [SQLite restore lab](recovery_lab.py) · [Distributed tracing →](tracing.md)
 
 **Interviewer** — A region disappears at noon. The standby is 90 seconds behind, our last verified backup is four hours old and the payment provider continued processing outstanding refunds. The business wants service restored in fifteen minutes with no lost approvals. Can you authorize promotion?
 

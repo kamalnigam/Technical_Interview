@@ -35,6 +35,7 @@ Follow one retailer through a flash sale. Each interview lab pairs an architectu
 | Retired workers still receive traffic during a network split | [Service discovery](system-design/07-distributed-systems-and-microservices/discovery.md) | [Consensus algorithms](system-design/07-distributed-systems-and-microservices/consensus.md) |
 | A refund lease expires while half the fleet loses connectivity | [Distributed locking](system-design/07-distributed-systems-and-microservices/locking.md) | [Gossip protocol](system-design/07-distributed-systems-and-microservices/gossip.md) |
 | Refund calls stall and a region fails during settlement | [Circuit breaker](system-design/07-distributed-systems-and-microservices/circuit-breaker.md) | [Disaster recovery](system-design/07-distributed-systems-and-microservices/disaster-recovery.md) |
+| A client retries after a successful commit and a lost response | [Distributed tracing](system-design/07-distributed-systems-and-microservices/tracing.md) | [Client-server architecture](system-design/08-architectural-patterns/README.md) |
 
 [Explore the 17-section roadmap](system-design/ROADMAP.md) · [Run the SQL exercise](system-design/04-database-fundamentals/reservation.sql)
 

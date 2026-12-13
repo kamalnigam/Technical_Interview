@@ -338,6 +338,19 @@ A provider slows down during a sale. While jobs wait to retry, the primary regio
 
 **Practice files** · [Breaker simulation](07-distributed-systems-and-microservices/breaker_lab.py) · [SQLite restore and reconciliation](07-distributed-systems-and-microservices/recovery_lab.py)
 
+## Interview lab 26 · The server committed, but the buyer saw a timeout
+
+A 500 ms request contains 610 ms of child spans. The client loses the response and retries on another instance.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Distributed tracing](07-distributed-systems-and-microservices/tracing.md) | Reconstruct the critical path and identify uncovered time |
+| 10 min | Keep every slow trace and sample ordinary traffic | Explain why trace proportions differ from service metrics |
+| 15 min | [Client-server architecture](08-architectural-patterns/README.md) | Define durable acceptance, retry identity and status lookup |
+| 15 min | Drop the response after commit and retry on a second instance | Verify the operation identity and remaining balance |
+
+**Practice files** · [Trace timing and sampling](07-distributed-systems-and-microservices/tracing_lab.py) · [HTTP disconnect and retry](08-architectural-patterns/client_server_lab.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -348,7 +361,7 @@ A provider slows down during a sale. While jobs wait to retry, the primary regio
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. The first six sections through asynchronous communication are complete. Distributed tracing is the remaining topic in distributed systems. The architectural patterns section begins with client-server architecture.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. The first seven sections through distributed systems and microservices are complete. The next architectural patterns are microservices and serverless architecture.
 
 ## Related guides
 
