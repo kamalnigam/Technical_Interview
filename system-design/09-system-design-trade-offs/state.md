@@ -1,6 +1,6 @@
 # Stateful vs stateless design when a replacement worker loses 1,200 cents
 
-[Handbook](../README.md) · [← Batch vs stream processing](processing.md) · [Checkpoint exercise](state_lab.py) · [Roadmap](../ROADMAP.md)
+[Handbook](../README.md) · [← Batch vs stream processing](processing.md) · [Checkpoint exercise](state_lab.py) · [Strong vs eventual consistency →](consistency.md)
 
 **Interviewer** — A replacement worker restores a valid snapshot and reads the broker’s last committed position. Both checks pass. The report now shows 1,800 cents instead of 3,000. The team proposes making every worker stateless. Would that prevent the error?
 

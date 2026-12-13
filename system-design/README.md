@@ -416,6 +416,19 @@ Finance published a daily close of 3,200 cents. A correction arrives seven minut
 
 **Practice files** · [Late-data reconciliation](09-system-design-trade-offs/processing_lab.py) · [Checkpoint recovery](09-system-design-trade-offs/state_lab.py)
 
+## Interview lab 32 · A settled refund moves backward
+
+A buyer sees an older order after switching replicas. A retry follows a database commit whose cache update timed out.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Strong vs eventual consistency](09-system-design-trade-offs/consistency.md) | Predict five reads under three contracts |
+| 15 min | Disconnect the writer after the buyer observes settlement | Defend the minimum version and fallback budget |
+| 10 min | [Read-through vs write-through cache](09-system-design-trade-offs/cache-policies.md) | Calculate the break-even reuse fraction |
+| 15 min | Lose a cache acknowledgment and delay a repair | Preserve one business decision and the newer cache entry |
+
+**Practice files** · [Replica timeline](09-system-design-trade-offs/consistency_lab.py) · [SQLite cache policies](09-system-design-trade-offs/cache_policy_lab.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -426,7 +439,7 @@ Finance published a daily close of 3,200 cents. A correction arrives seven minut
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first eight sections through architectural patterns are complete. The next trade-offs are strong versus eventual consistency and read-through versus write-through caching.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first eight sections through architectural patterns are complete. The next trade-offs are push versus pull architecture and REST versus RPC.
 
 ## Related guides
 
