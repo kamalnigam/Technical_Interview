@@ -2,9 +2,9 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**52 of 141 entries published** across a planned 17 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 27 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**52 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
-The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading, viewing or analysis.
+The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading or analysis.
 
 **How to use this list** — Pick a section, answer its opening challenge aloud and record one assumption that would reverse your decision. Revisit the design with a failure, a stricter latency objective or half the operating budget.
 
@@ -193,31 +193,13 @@ Map each course to prerequisites and an independent exercise.
 - [ ] System Design Fundamentals
 - [ ] System Design Interviews
 
-## 13 · Newsletters
-
-Suggest a reading routine and a way to evaluate technical claims.
-
-- [ ] AlgoMaster Newsletter
-
-## 14 · Books
+## 13 · Books
 
 Map reading themes to architecture decisions and practice questions.
 
 - [ ] Designing Data-Intensive Applications
 
-## 15 · YouTube Channels
-
-Give a viewing objective and an original exercise for each channel after review.
-
-- [ ] Tech Dummies Narendra L
-- [ ] Gaurav Sen
-- [ ] codeKarle
-- [ ] ByteByteGo
-- [ ] System Design Interview
-- [ ] sudoCODE
-- [ ] Success in Tech
-
-## 16 · Engineering Articles
+## 14 · Engineering Articles
 
 Analyse the reported constraints and decisions. Separate published evidence from alternative designs.
 
@@ -228,7 +210,7 @@ Analyse the reported constraints and decisions. Separate published evidence from
 - [ ] Stripe’s payments APIs - The first 10 years
 - [ ] Real time messaging at Slack
 
-## 17 · Distributed Systems Papers
+## 15 · Distributed Systems Papers
 
 Explain the problem, assumptions, mechanism, limitations and modern relevance. Close with a principal-level challenge.
 

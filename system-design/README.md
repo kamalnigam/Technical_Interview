@@ -359,9 +359,9 @@ A 500 ms request contains 610 ms of child spans. The client loses the response a
 | 2 | Databases, caching and asynchronous communication | Establish ownership, replay rules and staleness budgets |
 | 3 | Distributed systems, architectural patterns and trade-offs | Defend a deployment boundary under a regional outage |
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
-| 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
+| 5 | Courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. The first seven sections through distributed systems and microservices are complete. The next architectural patterns are microservices and serverless architecture.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first seven sections through distributed systems and microservices are complete. The next architectural patterns are microservices and serverless architecture.
 
 ## Related guides
 
