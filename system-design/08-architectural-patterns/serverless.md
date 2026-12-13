@@ -1,6 +1,6 @@
 # Serverless architecture when the database cannot scale with the functions
 
-[Handbook](../README.md) · [← Microservices](microservices.md) · [Burst exercise](serverless_lab.py) · [Roadmap](../ROADMAP.md)
+[Handbook](../README.md) · [← Microservices](microservices.md) · [Burst exercise](serverless_lab.py) · [Event-driven architecture →](event-driven.md)
 
 **Interviewer** — The returns team wants queue-triggered functions for a seasonal workload. Traffic rises from 400 to 1,200 records/s for one minute. The database team can spare 48 active sessions. Should we let the platform scale freely and pay only for the work we use?
 

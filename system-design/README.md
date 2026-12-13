@@ -364,6 +364,19 @@ Payments needs independent releases. Dispatch traffic triples for one minute whi
 
 **Practice files** · [Two-database handoff](08-architectural-patterns/microservices_lab.py) · [Burst and retry model](08-architectural-patterns/serverless_lab.py)
 
+## Interview lab 28 · What is missing?
+
+A refund projection has seen the latest settlement but missed a release. A distribution center has received nearly every piece of a new training video.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Event-driven architecture](08-architectural-patterns/event-driven.md) | Choose a contract for state, deltas and business effects |
+| 15 min | Replay a duplicated settlement in every arrival order | Preserve balances and prevent historical notifications |
+| 10 min | [Peer-to-peer architecture](08-architectural-patterns/peer-to-peer.md) | Calculate the minimum upload capacity for 100 centers |
+| 15 min | Lose a peer and the origin | Compare extra copies with targeted repair and define completion evidence |
+
+**Practice files** · [Refund replay](08-architectural-patterns/event_lab.py) · [Piece distribution](08-architectural-patterns/p2p_lab.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -374,7 +387,7 @@ Payments needs independent releases. Dispatch traffic triples for one minute whi
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first seven sections through distributed systems and microservices are complete. The next architectural patterns are event-driven and peer-to-peer architecture.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first eight sections through architectural patterns are complete. The section on system design trade-offs begins with fifteen architecture decisions to defend and vertical versus horizontal scaling.
 
 ## Related guides
 

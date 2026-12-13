@@ -1,6 +1,6 @@
 # Client-server architecture when the response never arrives
 
-[Handbook](../README.md) · [← Distributed tracing](../07-distributed-systems-and-microservices/tracing.md) · [HTTP exercise](client_server_lab.py) · [Microservices](microservices.md) · [Serverless](serverless.md)
+[Handbook](../README.md) · [← Distributed tracing](../07-distributed-systems-and-microservices/tracing.md) · [HTTP exercise](client_server_lab.py) · [Microservices](microservices.md) · [Serverless](serverless.md) · [Event-driven](event-driven.md) · [Peer-to-peer](peer-to-peer.md)
 
 **Interviewer** — A buyer taps “Refund 2,000 cents” against an order with 3,000 cents remaining. The app loses connectivity, restarts and retries through a different server. The original server already committed. How do you return the same operation without relying on sticky sessions?
 
