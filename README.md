@@ -40,6 +40,7 @@ Follow one retailer through a flash sale. Each interview lab pairs an architectu
 | Prove a replay or file distribution is complete | [Event-driven architecture](system-design/08-architectural-patterns/event-driven.md) | [Peer-to-peer architecture](system-design/08-architectural-patterns/peer-to-peer.md) |
 | Defend a fleet purchase after a zone failure | [Fifteen architecture decisions](system-design/09-system-design-trade-offs/README.md) | [Vertical vs horizontal scaling](system-design/09-system-design-trade-offs/scaling.md) |
 | Workers wait on I/O while buyers wait for status updates | [Concurrency vs parallelism](system-design/09-system-design-trade-offs/concurrency.md) | [Long polling vs WebSockets](system-design/09-system-design-trade-offs/transports.md) |
+| Yesterday’s refund changes after a late correction and a restart | [Batch vs stream processing](system-design/09-system-design-trade-offs/processing.md) | [Stateful vs stateless design](system-design/09-system-design-trade-offs/state.md) |
 
 [Explore the 15-section roadmap](system-design/ROADMAP.md) · [Run the SQL exercise](system-design/04-database-fundamentals/reservation.sql)
 

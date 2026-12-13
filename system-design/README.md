@@ -403,6 +403,19 @@ A four-core refund worker has a backlog while a deployment disconnects 60,000 bu
 
 **Practice files** · [Worker scheduler](09-system-design-trade-offs/concurrency_lab.py) · [Poll timing and reconnects](09-system-design-trade-offs/transport_lab.py)
 
+## Interview lab 31 · A late correction and a lost checkpoint
+
+Finance published a daily close of 3,200 cents. A correction arrives seven minutes later. After a worker restart the dashboard shows 1,800 cents.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Batch vs stream processing](09-system-design-trade-offs/processing.md) | Separate effective time, ingestion time and publication cutoff |
+| 15 min | Compare four cutoffs and inject a duplicate | Explain which changes require a revised report |
+| 10 min | [Stateful vs stateless design](09-system-design-trade-offs/state.md) | Locate the authority for balances and progress |
+| 15 min | Restore from an older snapshot with a newer cursor | Identify skipped movements and calculate the maximum checkpoint age |
+
+**Practice files** · [Late-data reconciliation](09-system-design-trade-offs/processing_lab.py) · [Checkpoint recovery](09-system-design-trade-offs/state_lab.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -413,7 +426,7 @@ A four-core refund worker has a backlog while a deployment disconnects 60,000 bu
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first eight sections through architectural patterns are complete. The next trade-offs are batch versus stream processing and stateful versus stateless design.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first eight sections through architectural patterns are complete. The next trade-offs are strong versus eventual consistency and read-through versus write-through caching.
 
 ## Related guides
 

@@ -1,6 +1,6 @@
 # Long polling vs WebSockets for a refund status screen
 
-[Handbook](../README.md) · [← Concurrency vs parallelism](concurrency.md) · [Transport exercise](transport_lab.py) · [Roadmap](../ROADMAP.md)
+[Handbook](../README.md) · [← Concurrency vs parallelism](concurrency.md) · [Transport exercise](transport_lab.py) · [Batch vs stream processing →](processing.md)
 
 **Interviewer** — One hundred thousand buyers wait for refunds. Most receive two or three status changes in two minutes. Support agents also watch a shared queue and send frequent updates. Would you standardize both clients on WebSockets?
 

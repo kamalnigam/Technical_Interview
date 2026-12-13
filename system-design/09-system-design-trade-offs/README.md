@@ -1,6 +1,6 @@
 # Fifteen architecture decisions to defend in a design review
 
-[Handbook](../README.md) · [← Peer-to-peer architecture](../08-architectural-patterns/peer-to-peer.md) · [Practice questions](practice.py) · [Vertical vs horizontal scaling](scaling.md) · [Concurrency](concurrency.md) · [Long polling vs WebSockets](transports.md)
+[Handbook](../README.md) · [← Peer-to-peer architecture](../08-architectural-patterns/peer-to-peer.md) · [Practice questions](practice.py) · [Vertical vs horizontal scaling](scaling.md) · [Concurrency](concurrency.md) · [Long polling vs WebSockets](transports.md) · [Batch vs stream](processing.md) · [Stateful vs stateless](state.md)
 
 **Interviewer** — The returns platform has one quarter to prepare for a sale. Support wants a faster dashboard, finance wants every refund reconciled and operations expects one zone to fail during peak. How would you decide which improvements deserve funding?
 
