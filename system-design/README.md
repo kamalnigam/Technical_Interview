@@ -299,6 +299,19 @@ A refund dashboard needs a fresh copy of 400 million orders. During catch-up, th
 
 **Practice files** · [SQLite projection recovery](06-asynchronous-communication/cdc_lab.py) · [Heartbeat and ownership simulation](07-distributed-systems-and-microservices/heartbeat_lab.py)
 
+## Interview lab 23 · A retired endpoint and two leaders
+
+The refund service retires an instance while its coordination cluster splits. A client can still reach the former leader.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Service discovery](07-distributed-systems-and-microservices/discovery.md) | Trace membership, endpoint selection and connection reuse |
+| 10 min | Compare three drain policies | Explain nine timeouts and size the shutdown window |
+| 15 min | [Consensus algorithms](07-distributed-systems-and-microservices/consensus.md) | Defend a five-voter decision using Paxos and Raft |
+| 15 min | Replace two voters and resume the former owner | Check joint majorities and enforce the new generation at the destination |
+
+**Practice files** · [Drain timeline](07-distributed-systems-and-microservices/discovery_lab.py) · [Quorum combinations](07-distributed-systems-and-microservices/consensus_lab.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -309,7 +322,7 @@ A refund dashboard needs a fresh copy of 400 million orders. During catch-up, th
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, newsletters, books, channels, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the entire reference page. The first six sections through asynchronous communication are complete. The next distributed systems topics are service discovery and consensus algorithms.
+The [coverage checklist](ROADMAP.md) tracks the entire reference page. The first six sections through asynchronous communication are complete. The next distributed systems topics are distributed locking and gossip protocols.
 
 ## Related guides
 

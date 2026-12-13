@@ -1,6 +1,6 @@
 # Heartbeats when the old worker comes back
 
-[Handbook](../README.md) · [← Change data capture](../06-asynchronous-communication/cdc.md) · [Timing and ownership lab](heartbeat_lab.py) · [Roadmap](../ROADMAP.md)
+[Handbook](../README.md) · [← Change data capture](../06-asynchronous-communication/cdc.md) · [Timing and ownership lab](heartbeat_lab.py) · [Service discovery](discovery.md) · [Consensus algorithms](consensus.md)
 
 **Interviewer** — A refund projection worker sends a heartbeat every two seconds. After six seconds of silence, its replacement takes over and records a settled refund. The original worker resumes and writes “retry.” Was the timeout too short?
 
