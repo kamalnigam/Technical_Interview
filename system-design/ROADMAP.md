@@ -2,7 +2,7 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**56 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**58 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading or analysis.
 
@@ -108,8 +108,8 @@ Which boundaries justify independent deployments, and what would you keep togeth
 
 Revisit a previous decision after a change in cost, latency or availability targets. State the threshold that flips the choice.
 
-- [ ] Fifteen architecture decisions to defend
-- [ ] Vertical vs Horizontal Scaling
+- [x] [Fifteen architecture decisions to defend](09-system-design-trade-offs/README.md)
+- [x] [Vertical vs horizontal scaling](09-system-design-trade-offs/scaling.md)
 - [ ] Concurrency vs Parallelism
 - [ ] Long Polling vs WebSockets
 - [ ] Batch vs Stream Processing

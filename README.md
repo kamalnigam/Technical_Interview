@@ -38,6 +38,7 @@ Follow one retailer through a flash sale. Each interview lab pairs an architectu
 | A client retries after a successful commit and a lost response | [Distributed tracing](system-design/07-distributed-systems-and-microservices/tracing.md) | [Client-server architecture](system-design/08-architectural-patterns/README.md) |
 | Refund dispatch needs independent releases and bounded scaling | [Microservices architecture](system-design/08-architectural-patterns/microservices.md) | [Serverless architecture](system-design/08-architectural-patterns/serverless.md) |
 | Prove a replay or file distribution is complete | [Event-driven architecture](system-design/08-architectural-patterns/event-driven.md) | [Peer-to-peer architecture](system-design/08-architectural-patterns/peer-to-peer.md) |
+| Defend a fleet purchase after a zone failure | [Fifteen architecture decisions](system-design/09-system-design-trade-offs/README.md) | [Vertical vs horizontal scaling](system-design/09-system-design-trade-offs/scaling.md) |
 
 [Explore the 15-section roadmap](system-design/ROADMAP.md) · [Run the SQL exercise](system-design/04-database-fundamentals/reservation.sql)
 

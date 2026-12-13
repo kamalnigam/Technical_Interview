@@ -377,6 +377,19 @@ A refund projection has seen the latest settlement but missed a release. A distr
 
 **Practice files** · [Refund replay](08-architectural-patterns/event_lab.py) · [Piece distribution](08-architectural-patterns/p2p_lab.py)
 
+## Interview lab 29 · The cheaper fleet changes after failover
+
+A returns API must sustain 12,000 requests/s after losing a zone. The database allows 210 sessions across the fleet.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Fifteen architecture decisions](09-system-design-trade-offs/README.md) | Choose three cases and state what would reverse each decision |
+| 10 min | Change one product promise | Trace its effect on a second architectural choice |
+| 15 min | [Vertical vs horizontal scaling](09-system-design-trade-offs/scaling.md) | Price two fleet sizes under 50/50, 55/45 and 60/40 traffic splits |
+| 15 min | Increase connection hold time and drain one node | Reconcile local pool capacity with the global session limit |
+
+**Practice files** · [Question picker](09-system-design-trade-offs/practice.py) · [Fleet calculator](09-system-design-trade-offs/scaling_lab.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -387,7 +400,7 @@ A refund projection has seen the latest settlement but missed a release. A distr
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first eight sections through architectural patterns are complete. The section on system design trade-offs begins with fifteen architecture decisions to defend and vertical versus horizontal scaling.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first eight sections through architectural patterns are complete. The next trade-offs are concurrency versus parallelism and long polling versus WebSockets.
 
 ## Related guides
 

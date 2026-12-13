@@ -1,6 +1,6 @@
 # Peer-to-peer architecture when the only complete source goes offline
 
-[Handbook](../README.md) · [← Event-driven architecture](event-driven.md) · [Chunk distribution lab](p2p_lab.py) · [Roadmap](../ROADMAP.md)
+[Handbook](../README.md) · [← Event-driven architecture](event-driven.md) · [Chunk distribution lab](p2p_lab.py) · [System design trade-offs →](../09-system-design-trade-offs/README.md)
 
 **Interviewer** — One hundred distribution centers need a 4 GiB training video before the morning shift. The origin can upload 200 Mbit/s. A client-server rollout misses the deadline. Can we let the centers exchange pieces and shut off the original source once it has uploaded one file’s worth of data?
 
