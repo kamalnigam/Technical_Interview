@@ -351,6 +351,19 @@ A 500 ms request contains 610 ms of child spans. The client loses the response a
 
 **Practice files** · [Trace timing and sampling](07-distributed-systems-and-microservices/tracing_lab.py) · [HTTP disconnect and retry](08-architectural-patterns/client_server_lab.py)
 
+## Interview lab 27 · Split refund dispatch and survive a seasonal burst
+
+Payments needs independent releases. Dispatch traffic triples for one minute while the database can spare only 48 active sessions.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Microservices architecture](08-architectural-patterns/microservices.md) | Choose a service boundary that preserves the refundable balance |
+| 15 min | Lose a dispatch acknowledgment and duplicate a decline | Demonstrate one job and one compensation across two stores |
+| 10 min | [Serverless architecture](08-architectural-patterns/serverless.md) | Calculate a concurrency ceiling and expected queue delay |
+| 15 min | Slow the database and retry one failed record | Recalculate recovery time and defend the deployment choice |
+
+**Practice files** · [Two-database handoff](08-architectural-patterns/microservices_lab.py) · [Burst and retry model](08-architectural-patterns/serverless_lab.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -361,7 +374,7 @@ A 500 ms request contains 610 ms of child spans. The client loses the response a
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first seven sections through distributed systems and microservices are complete. The next architectural patterns are microservices and serverless architecture.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first seven sections through distributed systems and microservices are complete. The next architectural patterns are event-driven and peer-to-peer architecture.
 
 ## Related guides
 
