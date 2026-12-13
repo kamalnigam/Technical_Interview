@@ -1,6 +1,6 @@
 # System design for principal architects
 
-[Repository](../README.md) · [Full roadmap and progress](ROADMAP.md)
+[Repository](../README.md) · [Full roadmap and progress](ROADMAP.md) · [45-minute mock interview](10-interview-framework/practice.md)
 
 **Would you sign off on a flash sale if every dashboard were green except one?** The first two chapters examine the same launch from the perspectives of capacity and correctness. Start with the decision you would make in the room. Then change one assumption and defend the revised design.
 
@@ -455,6 +455,19 @@ Buyers expect an answer in 300 ms. A separate ledger writer must commit 99% of r
 
 **Practice files** · [Response policies](09-system-design-trade-offs/communication_lab.py) · [Batch timing](09-system-design-trade-offs/batching_lab.py)
 
+## Interview lab 35 · Publish a nationwide flash-sale price list
+
+Design a release for 400 stores. A buyer’s basket crosses a price change, a store restarts and twenty stores lose connectivity before an emergency reversal.
+
+| Time | Interview exercise | What to produce |
+| --- | --- | --- |
+| 10 min | [Open the candidate brief](10-interview-framework/practice.md) | Clarify the customer promise and size distribution |
+| 15 min | Draw the publish and checkout paths | Define ownership, revision identity and one atomic transition |
+| 14 min | Handle a delayed activation and an offline store | Revise the design under a stricter pricing rule |
+| 6 min | Defend rollout and close | State the decision, cost, risk and evidence required for launch |
+
+**Practice files** · [Timed prompts](10-interview-framework/rehearse.py) · [Scorecard](10-interview-framework/scorecard.md) · [Worked answer](10-interview-framework/README.md) · [SQLite release exercise](10-interview-framework/release_lab.py)
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -465,7 +478,7 @@ Buyers expect an answer in 300 ms. A separate ledger writer must commit 99% of r
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. Next is the interview framework, with a timed 45-minute walkthrough and a scoring rubric.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems, beginning with short links and search suggestions.
 
 ## Related guides
 

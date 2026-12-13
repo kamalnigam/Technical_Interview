@@ -2,7 +2,7 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**68 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**69 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading or analysis.
 
@@ -123,9 +123,9 @@ Revisit a previous decision after a change in cost, latency or availability targ
 
 ## 10 · Interview Framework
 
-Build a timed 45-minute walkthrough, a worked answer, an interviewer challenge and a scoring rubric.
+[Try the 45-minute candidate brief](10-interview-framework/practice.md), then use the [scorecard](10-interview-framework/scorecard.md) before comparing your design with the worked answer.
 
-- [ ] How to Answer a System Design Interview Problem
+- [x] [How to answer a system design interview problem](10-interview-framework/README.md)
 
 ## 11 · System Design Interview Problems
 

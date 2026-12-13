@@ -1,6 +1,6 @@
 # Latency vs throughput when the fastest writer misses the deadline
 
-[Handbook](../README.md) · [← Synchronous vs asynchronous communication](communication.md) · [Batching exercise](batching_lab.py) · [Roadmap](../ROADMAP.md)
+[Handbook](../README.md) · [← Synchronous vs asynchronous communication](communication.md) · [Batching exercise](batching_lab.py) · [Interview framework →](../10-interview-framework/README.md)
 
 **Interviewer** — A refund ledger writer commits one record in 5 ms. With batches of 32 it can sustain nearly 889 records/s. Demand is 500/s and 99% of records must commit within 50 ms. Should we use the largest batch?
 
