@@ -1,6 +1,6 @@
 # Design a distributed cache when the hottest key expires during failover
 
-[Handbook](../README.md) · [← Key-value store](key-value-store.md) · [Problem index](README.md) · [Refill exercise](refill_lab.py)
+[Handbook](../README.md) · [← Key-value store](key-value-store.md) · [Problem index](README.md) · [Refill exercise](refill_lab.py) · [Authentication →](authentication.md)
 
 **Interviewer** — One cache node disappears at noon. The most popular product expires at the same instant. The database team says it can take only 200 extra reads per second. How do you keep checkout alive?
 

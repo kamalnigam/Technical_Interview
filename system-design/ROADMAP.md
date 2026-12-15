@@ -2,7 +2,7 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**77 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**79 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading or analysis.
 
@@ -142,8 +142,8 @@ Revisit a previous decision after a change in cost, latency or availability targ
 - [x] [Vending machine](11-interview-problems/vending-machine.md) · Power fails after charging a customer but before the product drops.
 - [x] [Distributed key-value store](11-interview-problems/key-value-store.md) · Move a range during sustained writes without losing deletes.
 - [x] [Distributed cache](11-interview-problems/distributed-cache.md) · One node disappears just as a popular key expires.
-- [ ] Authentication · Bound session revocation delay during a regional outage.
-- [ ] UPI-style transfers · The payer sees a timeout and the recipient sees a credit.
+- [x] [Authentication](11-interview-problems/authentication.md) · Bound session revocation delay during a regional outage.
+- [x] [UPI-style transfers](11-interview-problems/upi-transfers.md) · The payer sees a timeout and the recipient sees a credit.
 
 ### Medium
 

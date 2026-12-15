@@ -14,6 +14,10 @@ Pick a prompt, start a 45-minute timer and draw the design before opening the an
 | 06 | Sell a drink through an unattended machine. | Power fails between payment and proof of delivery. | [Vending machine](vending-machine.md) · [Recovery exercise](vending_lab.py) |
 | 07 | Move a range while writes continue. | A delayed copy restores a deleted value. | [Distributed key-value store](key-value-store.md) · [Migration exercise](range_lab.py) |
 | 08 | Protect checkout during a traffic surge. | The owner fails as the hottest key expires. | [Distributed cache](distributed-cache.md) · [Refill exercise](refill_lab.py) |
+| 09 | Sign out a lost phone across regions within 60 seconds. | One gateway misses every revocation event. | [Authentication](authentication.md) · [Revocation exercise](revocation_lab.py) |
+| 10 | Send ₹750 between two banks. | The payer times out after the recipient receives a credit. | [UPI-style transfers](upi-transfers.md) · [Reconciliation exercise](transfer_lab.py) |
+
+**Follow-up for problems 09–10.** A regional service cannot reach the authority. Which decisions expire locally, and which outcomes must remain unresolved until new evidence arrives?
 
 **Follow-up for problems 07–08.** Half the clients retain an obsolete routing map. Where must the old owner refuse work, and when can duplicate work be tolerated?
 

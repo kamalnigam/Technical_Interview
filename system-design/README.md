@@ -504,6 +504,15 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Draw wha
 | Preserve a delete while moving live data | [Distributed key-value store](11-interview-problems/key-value-store.md) | [Out-of-order migration](11-interview-problems/range_lab.py) |
 | Lose the owner of an expiring hot key | [Distributed cache](11-interview-problems/distributed-cache.md) | [Database refill limits](11-interview-problems/refill_lab.py) |
 
+## Interview lab 40 · Missing confirmations
+
+Allow 45 minutes per [design problem](11-interview-problems/README.md). Identify who can confirm each outcome and what the customer sees when confirmation is delayed.
+
+| Scenario | Worked answer | Exercise |
+| --- | --- | --- |
+| Revoke access during regional isolation | [Authentication](11-interview-problems/authentication.md) | [Delayed session decisions](11-interview-problems/revocation_lab.py) |
+| Resolve a timeout after beneficiary credit | [UPI-style transfers](11-interview-problems/upi-transfers.md) | [Out-of-order evidence](11-interview-problems/transfer_lab.py) |
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -514,7 +523,7 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Draw wha
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are authentication and UPI-style transfers.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are WhatsApp-style chat and Spotify-style audio.
 
 ## Related guides
 
