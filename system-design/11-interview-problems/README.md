@@ -18,6 +18,10 @@ Pick a prompt, start a 45-minute timer and draw the design before opening the an
 | 10 | Send ₹750 between two banks. | The payer times out after the recipient receives a credit. | [UPI-style transfers](upi-transfers.md) · [Reconciliation exercise](transfer_lab.py) |
 | 11 | Synchronize a week of messages across two devices. | A read receipt arrives before the laptop receives its backlog. | [WhatsApp-style chat](whatsapp-chat.md) · [Sync exercise](chat_lab.py) |
 | 12 | Reconcile offline music playback after a downgrade. | Events arrive twice after the reporting period closes. | [Spotify-style audio](spotify-audio.md) · [Playback exercise](playback_lab.py) |
+| 13 | Withdraw access to a private photo. | A cached thumbnail still loads after the follower is removed. | [Instagram-style photos](instagram-photos.md) · [Privacy exercise](photo_lab.py) |
+| 14 | Send transactional and promotional notifications. | A provider accepts a send but its reply disappears. | [Notifications](notifications.md) · [Delivery exercise](notification_lab.py) |
+
+**Follow-up for problems 13–14.** A customer withdraws permission while work is in flight. Which actions can still be stopped, and which have already crossed a boundary you cannot control?
 
 **Follow-up for problems 11–12.** The device returns with a backup older than the retention window. Which facts can you recover, and how will you make incomplete history visible?
 

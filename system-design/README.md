@@ -522,6 +522,15 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Draw the
 | Recover chat on a phone and laptop | [WhatsApp-style chat](11-interview-problems/whatsapp-chat.md) | [Out-of-order deliveries](11-interview-problems/chat_lab.py) |
 | Classify late listening events after a downgrade | [Spotify-style audio](11-interview-problems/spotify-audio.md) | [Playback reconciliation](11-interview-problems/playback_lab.py) |
 
+## Interview lab 42 · Access withdrawal and uncertain sends
+
+Allow 45 minutes per [design problem](11-interview-problems/README.md). Identify the last point where the service can prevent exposure or duplicate contact.
+
+| Scenario | Worked answer | Exercise |
+| --- | --- | --- |
+| A thumbnail outlives the viewer's permission | [Instagram-style photos](11-interview-problems/instagram-photos.md) | [Inherited authorization deadlines](11-interview-problems/photo_lab.py) |
+| A provider loses the acknowledgment of a send | [Notifications](11-interview-problems/notifications.md) | [Retry and failover outcomes](11-interview-problems/notification_lab.py) |
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -532,7 +541,7 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Draw the
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are Instagram-style photos and notifications.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are a job scheduler and Tinder-style matching.
 
 ## Related guides
 

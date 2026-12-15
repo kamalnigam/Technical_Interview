@@ -2,7 +2,7 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**81 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**83 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading or analysis.
 
@@ -149,8 +149,8 @@ Revisit a previous decision after a change in cost, latency or availability targ
 
 - [x] [WhatsApp-style chat](11-interview-problems/whatsapp-chat.md) · A user reconnects on two devices after a week offline.
 - [x] [Spotify-style audio](11-interview-problems/spotify-audio.md) · Reconcile offline playback events after a subscription change.
-- [ ] Instagram-style photos · Remove a private image from cached feeds and thumbnails.
-- [ ] Notifications · A provider accepts a send but its acknowledgment never arrives.
+- [x] [Instagram-style photos](11-interview-problems/instagram-photos.md) · Remove a private image from cached feeds and thumbnails.
+- [x] [Notifications](11-interview-problems/notifications.md) · A provider accepts a send but its acknowledgment never arrives.
 - [ ] Job scheduler · A worker pauses beyond its lease while another starts the same job.
 - [ ] Tinder-style matching · Two users swipe concurrently. Emit exactly one match record.
 - [ ] Facebook-style feeds · Propagate a privacy change through existing personalized feeds.

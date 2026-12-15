@@ -1,6 +1,6 @@
 # Design Spotify-style audio when a subscription changes offline
 
-[Handbook](../README.md) · [← WhatsApp-style chat](whatsapp-chat.md) · [Problem index](README.md) · [Playback exercise](playback_lab.py)
+[Handbook](../README.md) · [← WhatsApp-style chat](whatsapp-chat.md) · [Problem index](README.md) · [Playback exercise](playback_lab.py) · [Instagram-style photos →](instagram-photos.md)
 
 **Interviewer** — Leena downloads an album on Sunday. Her subscription changes on Tuesday while the phone is offline. On Friday the phone uploads a week of listening history, twice. What can she play now, and which earlier plays should count?
 
