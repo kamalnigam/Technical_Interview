@@ -158,4 +158,4 @@ A fleet percentage can conceal a local failure. At an assumed five attempted ope
 
 For a write-heavy problem, ask which two commands can violate an invariant together. For a read-heavy problem, ask which stale answer causes harm. For an asynchronous workflow, ask who owns unfinished work after acknowledgment. Pick the one uncertainty most likely to reverse the design and spend the deep dive there.
 
-Use the [scorecard](scorecard.md) and repeat the weakest segment aloud. For the next [roadmap problem](../ROADMAP.md), replace the catalog with a short-link destination and ask what a redirect service may return after revocation.
+Use the [scorecard](scorecard.md) and repeat the weakest segment aloud. For the next [design problem](../11-interview-problems/short-links.md), replace the catalog with a short-link destination and ask what a redirect service may return after revocation.

@@ -1,6 +1,6 @@
 # System design for principal architects
 
-[Repository](../README.md) · [Full roadmap and progress](ROADMAP.md) · [45-minute mock interview](10-interview-framework/practice.md)
+[Repository](../README.md) · [Full roadmap and progress](ROADMAP.md) · [45-minute mock interview](10-interview-framework/practice.md) · [Design problems](11-interview-problems/README.md)
 
 **Would you sign off on a flash sale if every dashboard were green except one?** The first two chapters examine the same launch from the perspectives of capacity and correctness. Start with the decision you would make in the room. Then change one assumption and defend the revised design.
 
@@ -468,6 +468,15 @@ Design a release for 400 stores. A buyer’s basket crosses a price change, a st
 
 **Practice files** · [Timed prompts](10-interview-framework/rehearse.py) · [Scorecard](10-interview-framework/scorecard.md) · [Worked answer](10-interview-framework/README.md) · [SQLite release exercise](10-interview-framework/release_lab.py)
 
+## Interview lab 36 · Two global removal deadlines
+
+Choose one of the [design problems](11-interview-problems/README.md) per 45-minute session. Use the [scorecard](10-interview-framework/scorecard.md) to compare both designs after the second session.
+
+| Scenario | Worked answer | Exercise |
+| --- | --- | --- |
+| Stop issuing redirects for a revoked campaign | [URL shortener](11-interview-problems/short-links.md) | [Code collision and stale redirect](11-interview-problems/short_links_lab.py) |
+| Remove a suggestion without rebuilding every index | [Search autocomplete](11-interview-problems/autocomplete.md) | [Unicode variants and policy expiry](11-interview-problems/autocomplete_lab.py) |
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -478,7 +487,7 @@ Design a release for 400 stores. A buyer’s basket crosses a price change, a st
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems, beginning with short links and search suggestions.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are load balancing and content delivery networks.
 
 ## Related guides
 

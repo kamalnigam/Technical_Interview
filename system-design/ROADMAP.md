@@ -2,7 +2,7 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**69 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**71 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading or analysis.
 
@@ -129,13 +129,13 @@ Revisit a previous decision after a change in cost, latency or availability targ
 
 ## 11 · System Design Interview Problems
 
-Each prompt gets its own original design, capacity model, diagram, critical failure, follow-up and decision review. Product names describe interview scenarios.
+[Practice the published problems](11-interview-problems/README.md). Each prompt gets its own original design, capacity model, diagram, critical failure, follow-up and decision review. Product names describe interview scenarios.
 
 
 ### Easy
 
-- [ ] Short links · A redirect goes viral minutes after its owner revokes it. Bound stale redirects.
-- [ ] Search suggestions · Remove a prohibited suggestion globally while serving keystrokes from local memory.
+- [x] [Short links](11-interview-problems/short-links.md) · A redirect goes viral minutes after its owner revokes it. Bound stale redirects.
+- [x] [Search suggestions](11-interview-problems/autocomplete.md) · Remove a prohibited suggestion globally while serving keystrokes from local memory.
 - [ ] Load balancer · Drain a host carrying long-lived connections without interrupting new requests.
 - [ ] CDN · Protect the origin when a trending video expires across edge locations.
 - [ ] Parking garage · Two offline entrances each believe the last space is free.
