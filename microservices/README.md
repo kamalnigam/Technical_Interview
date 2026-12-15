@@ -2,7 +2,16 @@
 
 [Interview preparation](../README.md) · [Complete handbook](Complete-Handbook.md)
 
-These 19 chapters cover architecture decisions, worked examples, diagrams and interview questions for principal architect interviews.
+Use these 19 chapters to prepare for a design review. Choose a failure, explain which service owns the decision and identify the evidence you would need before changing the architecture.
+
+## Choose a design decision
+
+| Interview scenario | Read together |
+| --- | --- |
+| A refund succeeds but the order update fails | [Database per service](02-Database-Per-Service.md) · [Saga](07-Saga.md) · [Idempotency](../system-design/03-api-fundamentals/idempotency.md) |
+| A slow dependency consumes the worker pool | [Circuit breaker](03-Circuit-Breaker.md) · [Bulkhead](09-Bulkhead.md) |
+| A release needs a reversible migration | [Strangler fig](08-Strangler-Fig.md) · [Blue-green deployment](15-Blue-Green-Deployment.md) |
+| Extra replicas shift the bottleneck to the database | [Horizontal scaling](16-Horizontal-Scaling.md) · [Autoscaling](18-Auto-Scaling.md) · [Database scaling](../system-design/04-database-fundamentals/scaling.md) |
 
 ## Contents
 
@@ -30,8 +39,9 @@ These 19 chapters cover architecture decisions, worked examples, diagrams and in
 
 ## Studying offline
 
-Open this folder as a vault in Obsidian or use a Markdown editor with Mermaid support. All text, code, tables and Mermaid source are local. Rendering the diagrams offline requires a locally available Mermaid renderer (Obsidian includes one). Reference URLs require internet to open but are not required to read the guide.
+Open the [complete handbook](Complete-Handbook.md) in a Markdown editor with local Mermaid support, or open this directory as an Obsidian vault. The diagrams, tables and examples are stored in the repository. External references require a connection.
 
-**Important:** Code snippets are instructional, not a compiled, tested application. Imports, domain definitions, full security/transaction configuration, dependency versions, deployment configuration, serialization and integration tests may be omitted. Validate compatibility and requirements before production use. Numerical examples, dashboard data, service names and security-platform architectures are illustrative. Do not treat them as measured performance or actual proprietary implementation details.
+> **About the examples**
+> The snippets illustrate individual decisions and may omit dependencies, configuration and tests. The workloads and operational figures are illustrative. Validate them against your environment before deployment.
 
-Original reading: [GeeksforGeeks — Microservices Design Patterns](https://www.geeksforgeeks.org/system-design/microservices-design-patterns/).
+[Reference collection on GeeksforGeeks](https://www.geeksforgeeks.org/system-design/microservices-design-patterns/) · [Back to contents](#contents) · [System design handbook](../system-design/README.md)

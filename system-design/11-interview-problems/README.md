@@ -2,7 +2,11 @@
 
 [Handbook](../README.md) · [All 45 planned problems](../ROADMAP.md) · [45-minute framework](../10-interview-framework/README.md) · [Scoring rubric](../10-interview-framework/scorecard.md)
 
+**16 of 45 problems published** · [Easy](#easy) · [Medium](#medium) · [Follow-up questions](#follow-up-questions)
+
 Pick a prompt, start a 45-minute timer and draw the design before opening the answer. At minute 25 introduce the failure. At minute 33 change one constraint. Use the last two minutes to state your recommendation and its cost.
+
+## Easy
 
 | Problem | Opening prompt | Failure to introduce | Worked solution and exercise |
 | --- | --- | --- | --- |
@@ -16,6 +20,11 @@ Pick a prompt, start a 45-minute timer and draw the design before opening the an
 | 08 | Protect checkout during a traffic surge. | The owner fails as the hottest key expires. | [Distributed cache](distributed-cache.md) · [Refill exercise](refill_lab.py) |
 | 09 | Sign out a lost phone across regions within 60 seconds. | One gateway misses every revocation event. | [Authentication](authentication.md) · [Revocation exercise](revocation_lab.py) |
 | 10 | Send ₹750 between two banks. | The payer times out after the recipient receives a credit. | [UPI-style transfers](upi-transfers.md) · [Reconciliation exercise](transfer_lab.py) |
+
+## Medium
+
+| Problem | Opening prompt | Failure to introduce | Worked solution and exercise |
+| --- | --- | --- | --- |
 | 11 | Synchronize a week of messages across two devices. | A read receipt arrives before the laptop receives its backlog. | [WhatsApp-style chat](whatsapp-chat.md) · [Sync exercise](chat_lab.py) |
 | 12 | Reconcile offline music playback after a downgrade. | Events arrive twice after the reporting period closes. | [Spotify-style audio](spotify-audio.md) · [Playback exercise](playback_lab.py) |
 | 13 | Withdraw access to a private photo. | A cached thumbnail still loads after the follower is removed. | [Instagram-style photos](instagram-photos.md) · [Privacy exercise](photo_lab.py) |
@@ -23,18 +32,20 @@ Pick a prompt, start a 45-minute timer and draw the design before opening the an
 | 15 | Publish a daily report once despite worker failure. | The old worker resumes after another worker takes over. | [Job scheduler](job-scheduler.md) · [Scheduler exercise](scheduler_lab.py) |
 | 16 | Match two people who like each other concurrently. | A block overtakes a delayed match event. | [Tinder-style matching](tinder-matching.md) · [Matching exercise](matching_lab.py) |
 
-**Follow-up for problems 15–16.** A database commit succeeds but its reply disappears. What can a retry recover, and which downstream actions need their own duplicate protection?
+## Follow-up questions
 
-**Follow-up for problems 13–14.** A customer withdraws permission while work is in flight. Which actions can still be stopped, and which have already crossed a boundary you cannot control?
-
-**Follow-up for problems 11–12.** The device returns with a backup older than the retention window. Which facts can you recover, and how will you make incomplete history visible?
-
-**Follow-up for problems 09–10.** A regional service cannot reach the authority. Which decisions expire locally, and which outcomes must remain unresolved until new evidence arrives?
-
-**Follow-up for problems 07–08.** Half the clients retain an obsolete routing map. Where must the old owner refuse work, and when can duplicate work be tolerated?
-
-**Follow-up for problems 05–06.** A physical action may have succeeded just before a crash. Which evidence allows you to release capacity, return money or retry the action?
+**Follow-up for problems 01–02.** The product owner changes the removal deadline from seconds to immediate enforcement. Identify which previously local decision now needs coordination, which clients can still use stale data and what availability the business would give up.
 
 **Follow-up for problems 03–04.** A control-plane partition lasts ten minutes. Which local decisions remain safe, which require a deadline and how would you measure the customer impact?
 
-**Follow-up for problems 01–02.** The product owner changes the removal deadline from seconds to immediate enforcement. Identify which previously local decision now needs coordination, which clients can still use stale data and what availability the business would give up.
+**Follow-up for problems 05–06.** A physical action may have succeeded just before a crash. Which evidence allows you to release capacity, return money or retry the action?
+
+**Follow-up for problems 07–08.** Half the clients retain an obsolete routing map. Where must the old owner refuse work, and when can duplicate work be tolerated?
+
+**Follow-up for problems 09–10.** A regional service cannot reach the authority. Which decisions expire locally, and which outcomes must remain unresolved until new evidence arrives?
+
+**Follow-up for problems 11–12.** The device returns with a backup older than the retention window. Which facts can you recover, and how will you make incomplete history visible?
+
+**Follow-up for problems 13–14.** A customer withdraws permission while work is in flight. Which actions can still be stopped, and which have already crossed a boundary you cannot control?
+
+**Follow-up for problems 15–16.** A database commit succeeds but its reply disappears. What can a retry recover, and which downstream actions need their own duplicate protection?

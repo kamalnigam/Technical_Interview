@@ -2,7 +2,65 @@
 
 [Repository](../README.md) · [Full roadmap and progress](ROADMAP.md) · [45-minute mock interview](10-interview-framework/practice.md) · [Design problems](11-interview-problems/README.md)
 
-**Would you sign off on a flash sale if every dashboard were green except one?** The first two chapters examine the same launch from the perspectives of capacity and correctness. Start with the decision you would make in the room. Then change one assumption and defend the revised design.
+Start with a decision you can defend under pressure. The first set of labs follows a retailer through a flash sale, checkout failures and refunds. The later interviews cover independent systems from URL shorteners to distributed schedulers.
+
+| Goal | Starting point |
+| --- | --- |
+| Practice under time pressure | [Candidate brief](10-interview-framework/practice.md) · [Worked solution](10-interview-framework/README.md) · [Scorecard](10-interview-framework/scorecard.md) |
+| Choose a design problem | [Easy and medium walkthroughs](11-interview-problems/README.md) with diagrams, follow-up questions and runnable exercises |
+| Browse by failure | [Scenario index](#scenario-index) · [Learning sequence](#learning-sequence) · [Publication status](ROADMAP.md) |
+
+## Technical sections
+
+| Foundation | Data and delivery | Architecture |
+| --- | --- | --- |
+| [01 · Core concepts](01-core-concepts/README.md) | [04 · Databases](04-database-fundamentals/README.md) | [07 · Distributed systems](07-distributed-systems-and-microservices/README.md) |
+| [02 · Networking](02-networking-fundamentals/README.md) | [05 · Caching](05-caching-fundamentals/README.md) | [08 · Architectural patterns](08-architectural-patterns/README.md) |
+| [03 · APIs](03-api-fundamentals/README.md) | [06 · Asynchronous communication](06-asynchronous-communication/README.md) | [09 · Design trade-offs](09-system-design-trade-offs/README.md) |
+
+## Scenario index
+
+<details>
+<summary>Browse the 34 paired scenarios from the technical labs</summary>
+
+| Interview scenario | First discussion | Follow-up |
+| --- | --- | --- |
+| Two buyers compete for the last unit | [Scalability](01-core-concepts/README.md) | [Database selection](04-database-fundamentals/README.md) |
+| The writer fails for 45 seconds | [Availability](01-core-concepts/availability.md) | [ACID transactions](04-database-fundamentals/acid.md) |
+| Confirmed orders go missing | [Reliability](01-core-concepts/reliability.md) | [Single points of failure](01-core-concepts/spof.md) |
+| A richer product card slows browsing | [Latency and throughput](01-core-concepts/latency.md) | [Consistent hashing](01-core-concepts/consistent-hashing.md) |
+| Two regions lose contact | [CAP and PACELC](01-core-concepts/cap-pacelc.md) | [Failover](01-core-concepts/failover.md) |
+| A slow widget blocks checkout | [Fault tolerance](01-core-concepts/fault-tolerance.md) | [OSI model](02-networking-fundamentals/README.md) |
+| A zone fails during deployment | [IP addressing and NAT](02-networking-fundamentals/ip-addressing.md) | [DNS cutover](02-networking-fundamentals/dns.md) |
+| A buyer gets a 504 after checkout | [Forward and reverse proxies](02-networking-fundamentals/proxies.md) | [HTTP and TLS](02-networking-fundamentals/http-tls.md) |
+| A courier map freezes and backend queues diverge | [TCP versus UDP](02-networking-fundamentals/tcp-udp.md) | [Load balancing](02-networking-fundamentals/load-balancing.md) |
+| A courier retries proof of delivery after losing the reply | [Checksums and integrity](02-networking-fundamentals/checksums.md) | [API fundamentals](03-api-fundamentals/README.md) |
+| Status polling surges and delivery dashboards slow down | [API gateway](03-api-fundamentals/api-gateway.md) | [REST vs GraphQL](03-api-fundamentals/rest-graphql.md) |
+| A dashboard disconnects and the warehouse receives a duplicate event | [WebSockets](03-api-fundamentals/websockets.md) | [Webhooks](03-api-fundamentals/webhooks.md) |
+| A payment reply disappears and retries consume the partner quota | [Idempotency](03-api-fundamentals/idempotency.md) | [Rate limiting](03-api-fundamentals/rate-limiting.md) |
+| A buyer and an agent submit conflicting returns | [API design](03-api-fundamentals/api-design.md) | [SQL vs NoSQL](04-database-fundamentals/sql-vs-nosql.md) |
+| A slow support dashboard competes with checkout | [Database scaling](04-database-fundamentals/scaling.md) | [Database indexes](04-database-fundamentals/indexes.md) |
+| Retire old history and move a busy merchant safely | [Database partitioning](04-database-fundamentals/partitioning.md) | [Database sharding](04-database-fundamentals/sharding.md) |
+| A confirmed return disappears after a retry | [Database replication](04-database-fundamentals/replication.md) | [Bloom filters](04-database-fundamentals/bloom-filters.md) |
+| A cached draft reappears after approval | [Caching 101](05-caching-fundamentals/README.md) | [Caching strategies](05-caching-fundamentals/strategies.md) |
+| A report displaces hot orders before a cache node fails | [Cache eviction policies](05-caching-fundamentals/eviction.md) | [Distributed caching](05-caching-fundamentals/distributed.md) |
+| A policy changes worldwide while a subscriber restarts | [CDN design](05-caching-fundamentals/cdn.md) | [Pub/Sub](06-asynchronous-communication/README.md) |
+| Refunds back up and publisher confirmations exceed settlements | [Message queues](06-asynchronous-communication/queues.md) | [Message brokers](06-asynchronous-communication/brokers.md) |
+| A dashboard rebuild stalls and the old worker returns | [Change data capture](06-asynchronous-communication/cdc.md) | [Heartbeats](07-distributed-systems-and-microservices/README.md) |
+| Retired workers still receive traffic during a network split | [Service discovery](07-distributed-systems-and-microservices/discovery.md) | [Consensus algorithms](07-distributed-systems-and-microservices/consensus.md) |
+| A refund lease expires while half the fleet loses connectivity | [Distributed locking](07-distributed-systems-and-microservices/locking.md) | [Gossip protocol](07-distributed-systems-and-microservices/gossip.md) |
+| Refund calls stall and a region fails during settlement | [Circuit breaker](07-distributed-systems-and-microservices/circuit-breaker.md) | [Disaster recovery](07-distributed-systems-and-microservices/disaster-recovery.md) |
+| A client retries after a successful commit and a lost response | [Distributed tracing](07-distributed-systems-and-microservices/tracing.md) | [Client-server architecture](08-architectural-patterns/README.md) |
+| Refund dispatch needs independent releases and bounded scaling | [Microservices architecture](08-architectural-patterns/microservices.md) | [Serverless architecture](08-architectural-patterns/serverless.md) |
+| Prove a replay or file distribution is complete | [Event-driven architecture](08-architectural-patterns/event-driven.md) | [Peer-to-peer architecture](08-architectural-patterns/peer-to-peer.md) |
+| Defend a fleet purchase after a zone failure | [Fifteen architecture decisions](09-system-design-trade-offs/README.md) | [Vertical vs horizontal scaling](09-system-design-trade-offs/scaling.md) |
+| Workers wait on I/O while buyers wait for status updates | [Concurrency vs parallelism](09-system-design-trade-offs/concurrency.md) | [Long polling vs WebSockets](09-system-design-trade-offs/transports.md) |
+| Yesterday’s refund changes after a late correction and a restart | [Batch vs stream processing](09-system-design-trade-offs/processing.md) | [Stateful vs stateless design](09-system-design-trade-offs/state.md) |
+| A settled refund appears to move backward | [Strong vs eventual consistency](09-system-design-trade-offs/consistency.md) | [Read-through vs write-through cache](09-system-design-trade-offs/cache-policies.md) |
+| A merchant falls behind and retries through a second interface | [Push vs pull architecture](09-system-design-trade-offs/push-pull.md) | [REST vs RPC](09-system-design-trade-offs/rest-rpc.md) |
+| A fast refund acknowledgment hides a slow ledger | [Synchronous vs asynchronous communication](09-system-design-trade-offs/communication.md) | [Latency vs throughput](09-system-design-trade-offs/throughput.md) |
+
+</details>
 
 ## Interview lab 01 · Flash sale
 
@@ -547,8 +605,8 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Show whi
 | 1 | Core concepts, networking and APIs | Trace a request from DNS through deadlines, retries and failure handling |
 | 2 | Databases, caching and asynchronous communication | Establish ownership, replay rules and staleness budgets |
 | 3 | Distributed systems, architectural patterns and trade-offs | Defend a deployment boundary under a regional outage |
-| 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
-| 5 | Courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
+| 4 | Interview framework and [published walkthroughs](11-interview-problems/README.md) | Produce a timed design and revise it under new constraints |
+| 5 | Planned courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
 The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are Facebook-style feeds and Twitter-style timelines.
 

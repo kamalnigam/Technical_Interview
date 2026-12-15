@@ -2,7 +2,14 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**85 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**85 of 133 entries published** across 15 sections. Checkmarks link to published material. Open items are planned.
+
+| Track | Published | Start here |
+| --- | ---: | --- |
+| Technical topics | 68 / 68 | [Nine technical sections](README.md#technical-sections) |
+| Interview framework | 1 / 1 | [45-minute mock interview](10-interview-framework/practice.md) |
+| Design problems | 16 / 45 | [Worked solutions and exercises](11-interview-problems/README.md) |
+| Courses, books, articles and papers | 0 / 19 | Planned reading guides |
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading or analysis.
 
