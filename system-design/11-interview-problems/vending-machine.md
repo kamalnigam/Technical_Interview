@@ -1,6 +1,6 @@
 # Design a vending machine that loses power after payment
 
-[Handbook](../README.md) · [← Parking garage](parking-garage.md) · [Problem index](README.md) · [Recovery exercise](vending_lab.py)
+[Handbook](../README.md) · [← Parking garage](parking-garage.md) · [Problem index](README.md) · [Recovery exercise](vending_lab.py) · [Key-value store →](key-value-store.md)
 
 **Interviewer** — A customer pays ₹80. Power fails before the drink drops. The machine restarts ten minutes later. Should it dispense the drink now?
 

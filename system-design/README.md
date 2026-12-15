@@ -495,6 +495,15 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Mark the
 | Two offline entrances see one remaining space | [Parking garage](11-interview-problems/parking-garage.md) | [Concurrent admissions](11-interview-problems/parking_lab.py) |
 | Power fails after the customer pays | [Vending machine](11-interview-problems/vending-machine.md) | [Payment and delivery recovery](11-interview-problems/vending_lab.py) |
 
+## Interview lab 39 · Ownership changes under load
+
+Allow 45 minutes per [design problem](11-interview-problems/README.md). Draw what happens when a delayed response arrives after the new owner takes over.
+
+| Scenario | Worked answer | Exercise |
+| --- | --- | --- |
+| Preserve a delete while moving live data | [Distributed key-value store](11-interview-problems/key-value-store.md) | [Out-of-order migration](11-interview-problems/range_lab.py) |
+| Lose the owner of an expiring hot key | [Distributed cache](11-interview-problems/distributed-cache.md) | [Database refill limits](11-interview-problems/refill_lab.py) |
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -505,7 +514,7 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Mark the
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are a distributed key-value store and a distributed cache.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are authentication and UPI-style transfers.
 
 ## Related guides
 
