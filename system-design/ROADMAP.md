@@ -2,13 +2,13 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**85 of 133 entries published** across 15 sections. Checkmarks link to published material. Open items are planned.
+**87 of 133 entries published** across 15 sections. Checkmarks link to published material. Open items are planned.
 
 | Track | Published | Start here |
 | --- | ---: | --- |
 | Technical topics | 68 / 68 | [Nine technical sections](README.md#technical-sections) |
 | Interview framework | 1 / 1 | [45-minute mock interview](10-interview-framework/practice.md) |
-| Design problems | 16 / 45 | [Worked solutions and exercises](11-interview-problems/README.md) |
+| Design problems | 18 / 45 | [Worked solutions and exercises](11-interview-problems/README.md) |
 | Courses, books, articles and papers | 0 / 19 | Planned reading guides |
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading or analysis.
@@ -160,8 +160,8 @@ Revisit a previous decision after a change in cost, latency or availability targ
 - [x] [Notifications](11-interview-problems/notifications.md) · A provider accepts a send but its acknowledgment never arrives.
 - [x] [Job scheduler](11-interview-problems/job-scheduler.md) · A worker pauses beyond its lease while another starts the same job.
 - [x] [Tinder-style matching](11-interview-problems/tinder-matching.md) · Two users swipe concurrently. Emit exactly one match record.
-- [ ] Facebook-style feeds · Propagate a privacy change through existing personalized feeds.
-- [ ] Twitter-style timelines · A celebrity post overwhelms fan-out workers.
+- [x] [Facebook-style feeds](11-interview-problems/facebook-feed.md) · Propagate a privacy change through existing personalized feeds.
+- [x] [Twitter-style timelines](11-interview-problems/twitter-timeline.md) · A celebrity post overwhelms fan-out workers.
 - [ ] Reddit-style communities · Keep voting responsive while rankings lag on a breaking story.
 - [ ] Netflix-style streaming · A regional release exceeds expected playback starts by ten times.
 - [ ] YouTube-style video · Resume a failed transcode without publishing partial renditions.

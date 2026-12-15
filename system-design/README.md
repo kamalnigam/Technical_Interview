@@ -598,6 +598,15 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Show whi
 | Two attempts finish the same scheduled report | [Job scheduler](11-interview-problems/job-scheduler.md) | [Lease takeover and cancellation](11-interview-problems/scheduler_lab.py) |
 | Concurrent likes race with a block | [Tinder-style matching](11-interview-problems/tinder-matching.md) | [Match creation and replay](11-interview-problems/matching_lab.py) |
 
+## Interview lab 44 · Privacy and freshness in social feeds
+
+Allow 45 minutes per [design problem](11-interview-problems/README.md). Trace one post from publication to page two, then change its audience or distribution path.
+
+| Scenario | Worked answer | Exercise |
+| --- | --- | --- |
+| A private post remains visible through a reshare | [Facebook-style feed](11-interview-problems/facebook-feed.md) | [Visibility across pages](11-interview-problems/feed_lab.py) |
+| A celebrity post delays ordinary updates | [Twitter-style timeline](11-interview-problems/twitter-timeline.md) | [Queue isolation and merging](11-interview-problems/timeline_lab.py) |
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -608,7 +617,7 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Show whi
 | 4 | Interview framework and [published walkthroughs](11-interview-problems/README.md) | Produce a timed design and revise it under new constraints |
 | 5 | Planned courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are Facebook-style feeds and Twitter-style timelines.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are Reddit-style communities and Netflix-style streaming.
 
 ## Related guides
 

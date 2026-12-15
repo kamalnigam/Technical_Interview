@@ -1,6 +1,6 @@
 # Design Tinder-style matching when two people swipe at the same time
 
-[Handbook](../README.md) · [← Job scheduler](job-scheduler.md) · [Problem index](README.md) · [Matching exercise](matching_lab.py)
+[Handbook](../README.md) · [← Job scheduler](job-scheduler.md) · [Problem index](README.md) · [Matching exercise](matching_lab.py) · [Facebook-style feed →](facebook-feed.md)
 
 **Interviewer** — Asha and Dev like each other at almost the same instant. Each request reaches a different region. In one incident the service created two conversations. In another it created none. Would a unique constraint fix both?
 

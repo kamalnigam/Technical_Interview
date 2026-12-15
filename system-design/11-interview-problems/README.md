@@ -2,7 +2,7 @@
 
 [Handbook](../README.md) · [All 45 planned problems](../ROADMAP.md) · [45-minute framework](../10-interview-framework/README.md) · [Scoring rubric](../10-interview-framework/scorecard.md)
 
-**16 of 45 problems published** · [Easy](#easy) · [Medium](#medium) · [Follow-up questions](#follow-up-questions)
+**18 of 45 problems published** · [Easy](#easy) · [Medium](#medium) · [Follow-up questions](#follow-up-questions)
 
 Pick a prompt, start a 45-minute timer and draw the design before opening the answer. At minute 25 introduce the failure. At minute 33 change one constraint. Use the last two minutes to state your recommendation and its cost.
 
@@ -31,6 +31,8 @@ Pick a prompt, start a 45-minute timer and draw the design before opening the an
 | 14 | Send transactional and promotional notifications. | A provider accepts a send but its reply disappears. | [Notifications](notifications.md) · [Delivery exercise](notification_lab.py) |
 | 15 | Publish a daily report once despite worker failure. | The old worker resumes after another worker takes over. | [Job scheduler](job-scheduler.md) · [Scheduler exercise](scheduler_lab.py) |
 | 16 | Match two people who like each other concurrently. | A block overtakes a delayed match event. | [Tinder-style matching](tinder-matching.md) · [Matching exercise](matching_lab.py) |
+| 17 | Apply an audience change to a personalized feed. | A reshare still exposes the original post on page two. | [Facebook-style feed](facebook-feed.md) · [Visibility exercise](feed_lab.py) |
+| 18 | Keep a following timeline fresh during a broadcast. | A celebrity post overwhelms the distribution queue. | [Twitter-style timeline](twitter-timeline.md) · [Fanout exercise](timeline_lab.py) |
 
 ## Follow-up questions
 
@@ -49,3 +51,5 @@ Pick a prompt, start a 45-minute timer and draw the design before opening the an
 **Follow-up for problems 13–14.** A customer withdraws permission while work is in flight. Which actions can still be stopped, and which have already crossed a boundary you cannot control?
 
 **Follow-up for problems 15–16.** A database commit succeeds but its reply disappears. What can a retry recover, and which downstream actions need their own duplicate protection?
+
+**Follow-up for problems 17–18.** A reader opens an old cursor after a privacy change and a switch from push to pull. Which parts of the original page plan can the service still honor?
