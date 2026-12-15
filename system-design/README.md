@@ -486,6 +486,15 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Calculat
 | Retire a host while clients are connected | [Load balancer](11-interview-problems/load-balancer.md) | [Late admissions and forced disconnects](11-interview-problems/drain_lab.py) |
 | Lose a shield during a viral video launch | [CDN](11-interview-problems/cdn.md) | [Origin requests and byte budgets](11-interview-problems/origin_lab.py) |
 
+## Interview lab 38 · Physical actions and incomplete records
+
+Allow 45 minutes per [design problem](11-interview-problems/README.md). Mark the last durable record before each failure and explain what the operator can safely do next.
+
+| Scenario | Worked answer | Exercise |
+| --- | --- | --- |
+| Two offline entrances see one remaining space | [Parking garage](11-interview-problems/parking-garage.md) | [Concurrent admissions](11-interview-problems/parking_lab.py) |
+| Power fails after the customer pays | [Vending machine](11-interview-problems/vending-machine.md) | [Payment and delivery recovery](11-interview-problems/vending_lab.py) |
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -496,7 +505,7 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Calculat
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are a parking garage and a vending machine.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are a distributed key-value store and a distributed cache.
 
 ## Related guides
 

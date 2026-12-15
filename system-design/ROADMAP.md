@@ -2,7 +2,7 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**73 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**75 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading or analysis.
 
@@ -138,8 +138,8 @@ Revisit a previous decision after a change in cost, latency or availability targ
 - [x] [Search suggestions](11-interview-problems/autocomplete.md) · Remove a prohibited suggestion globally while serving keystrokes from local memory.
 - [x] [Load balancer](11-interview-problems/load-balancer.md) · Drain a host carrying long-lived connections without interrupting new requests.
 - [x] [CDN](11-interview-problems/cdn.md) · Protect the origin when a trending video expires across edge locations.
-- [ ] Parking garage · Two offline entrances each believe the last space is free.
-- [ ] Vending machine · Power fails after charging a customer but before the product drops.
+- [x] [Parking garage](11-interview-problems/parking-garage.md) · Two offline entrances each believe the last space is free.
+- [x] [Vending machine](11-interview-problems/vending-machine.md) · Power fails after charging a customer but before the product drops.
 - [ ] Distributed key-value store · Move a range during sustained writes without losing deletes.
 - [ ] Distributed cache · One node disappears just as a popular key expires.
 - [ ] Authentication · Bound session revocation delay during a regional outage.

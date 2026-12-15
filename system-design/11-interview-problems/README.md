@@ -10,6 +10,10 @@ Pick a prompt, start a 45-minute timer and draw the design before opening the an
 | 02 | Design product suggestions for a multilingual search bar. | A global removal arrives between hourly ranking builds. | [Search autocomplete](autocomplete.md) · [Prefix exercise](autocomplete_lab.py) |
 | 03 | Retire a host with open streams in five minutes. | A proxy sends new work through an old connection. | [Load balancer](load-balancer.md) · [Drain exercise](drain_lab.py) |
 | 04 | Deliver a viral video through 120 edge locations. | A regional shield fails during synchronized expiry. | [CDN](cdn.md) · [Origin exercise](origin_lab.py) |
+| 05 | Allocate the last parking space across two entrances. | Both lanes lose contact with the garage controller. | [Parking garage](parking-garage.md) · [Admission exercise](parking_lab.py) |
+| 06 | Sell a drink through an unattended machine. | Power fails between payment and proof of delivery. | [Vending machine](vending-machine.md) · [Recovery exercise](vending_lab.py) |
+
+**Follow-up for problems 05–06.** A physical action may have succeeded just before a crash. Which evidence allows you to release capacity, return money or retry the action?
 
 **Follow-up for problems 03–04.** A control-plane partition lasts ten minutes. Which local decisions remain safe, which require a deadline and how would you measure the customer impact?
 

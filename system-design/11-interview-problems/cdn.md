@@ -1,6 +1,6 @@
 # Design a CDN for the minute a viral video expires
 
-[Handbook](../README.md) · [← Load balancer](load-balancer.md) · [Problem index](README.md) · [Origin exercise](origin_lab.py)
+[Handbook](../README.md) · [← Load balancer](load-balancer.md) · [Problem index](README.md) · [Origin exercise](origin_lab.py) · [Parking garage →](parking-garage.md)
 
 **Interviewer** — A video is trending worldwide. Every edge cached it after the same launch event. At noon the entries expire together. The dashboard shows a 99.9% daily hit ratio, yet our origin falls over. How would you redesign delivery?
 
