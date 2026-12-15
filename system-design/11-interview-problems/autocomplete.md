@@ -1,6 +1,6 @@
 # Design search autocomplete when a suggestion must disappear worldwide
 
-[Handbook](../README.md) · [← URL shortener](short-links.md) · [Problem index](README.md) · [Prefix exercise](autocomplete_lab.py)
+[Handbook](../README.md) · [← URL shortener](short-links.md) · [Problem index](README.md) · [Prefix exercise](autocomplete_lab.py) · [Load balancer →](load-balancer.md)
 
 **Interviewer** — A retailer returns suggestions from memory on every keystroke. Ranking indexes rebuild hourly. A catalog term must disappear globally within 30 seconds. One region loses its update stream. Can you preserve a 50 ms response target without serving the removed term?
 

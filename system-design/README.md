@@ -477,6 +477,15 @@ Choose one of the [design problems](11-interview-problems/README.md) per 45-minu
 | Stop issuing redirects for a revoked campaign | [URL shortener](11-interview-problems/short-links.md) | [Code collision and stale redirect](11-interview-problems/short_links_lab.py) |
 | Remove a suggestion without rebuilding every index | [Search autocomplete](11-interview-problems/autocomplete.md) | [Unicode variants and policy expiry](11-interview-problems/autocomplete_lab.py) |
 
+## Interview lab 37 · Traffic during maintenance and failure
+
+Allow 45 minutes per [design problem](11-interview-problems/README.md). Calculate the surviving capacity before running each exercise.
+
+| Scenario | Worked answer | Exercise |
+| --- | --- | --- |
+| Retire a host while clients are connected | [Load balancer](11-interview-problems/load-balancer.md) | [Late admissions and forced disconnects](11-interview-problems/drain_lab.py) |
+| Lose a shield during a viral video launch | [CDN](11-interview-problems/cdn.md) | [Origin requests and byte budgets](11-interview-problems/origin_lab.py) |
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -487,7 +496,7 @@ Choose one of the [design problems](11-interview-problems/README.md) per 45-minu
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are load balancing and content delivery networks.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are a parking garage and a vending machine.
 
 ## Related guides
 

@@ -2,7 +2,7 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**71 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
+**73 of 133 entries published** across 15 sections. The inventory comprises 68 technical entries, one interview framework, 45 design exercises and 19 resources. Checkmarks link to finished handbook material. Open items are planned work, even when a related guide exists elsewhere in the repository.
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading or analysis.
 
@@ -136,8 +136,8 @@ Revisit a previous decision after a change in cost, latency or availability targ
 
 - [x] [Short links](11-interview-problems/short-links.md) · A redirect goes viral minutes after its owner revokes it. Bound stale redirects.
 - [x] [Search suggestions](11-interview-problems/autocomplete.md) · Remove a prohibited suggestion globally while serving keystrokes from local memory.
-- [ ] Load balancer · Drain a host carrying long-lived connections without interrupting new requests.
-- [ ] CDN · Protect the origin when a trending video expires across edge locations.
+- [x] [Load balancer](11-interview-problems/load-balancer.md) · Drain a host carrying long-lived connections without interrupting new requests.
+- [x] [CDN](11-interview-problems/cdn.md) · Protect the origin when a trending video expires across edge locations.
 - [ ] Parking garage · Two offline entrances each believe the last space is free.
 - [ ] Vending machine · Power fails after charging a customer but before the product drops.
 - [ ] Distributed key-value store · Move a range during sustained writes without losing deletes.
