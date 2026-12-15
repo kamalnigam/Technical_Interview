@@ -1,6 +1,6 @@
 # Design notifications when the provider accepts a send and the reply disappears
 
-[Handbook](../README.md) · [← Instagram-style photos](instagram-photos.md) · [Problem index](README.md) · [Delivery exercise](notification_lab.py)
+[Handbook](../README.md) · [← Instagram-style photos](instagram-photos.md) · [Problem index](README.md) · [Delivery exercise](notification_lab.py) · [Job scheduler →](job-scheduler.md)
 
 **Interviewer** — We emailed a customer that their order shipped. Our worker timed out, another worker retried through a second provider and the customer got two emails. The queue contains exactly one event. Where did duplication enter?
 

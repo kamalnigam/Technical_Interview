@@ -20,6 +20,10 @@ Pick a prompt, start a 45-minute timer and draw the design before opening the an
 | 12 | Reconcile offline music playback after a downgrade. | Events arrive twice after the reporting period closes. | [Spotify-style audio](spotify-audio.md) · [Playback exercise](playback_lab.py) |
 | 13 | Withdraw access to a private photo. | A cached thumbnail still loads after the follower is removed. | [Instagram-style photos](instagram-photos.md) · [Privacy exercise](photo_lab.py) |
 | 14 | Send transactional and promotional notifications. | A provider accepts a send but its reply disappears. | [Notifications](notifications.md) · [Delivery exercise](notification_lab.py) |
+| 15 | Publish a daily report once despite worker failure. | The old worker resumes after another worker takes over. | [Job scheduler](job-scheduler.md) · [Scheduler exercise](scheduler_lab.py) |
+| 16 | Match two people who like each other concurrently. | A block overtakes a delayed match event. | [Tinder-style matching](tinder-matching.md) · [Matching exercise](matching_lab.py) |
+
+**Follow-up for problems 15–16.** A database commit succeeds but its reply disappears. What can a retry recover, and which downstream actions need their own duplicate protection?
 
 **Follow-up for problems 13–14.** A customer withdraws permission while work is in flight. Which actions can still be stopped, and which have already crossed a boundary you cannot control?
 
