@@ -513,6 +513,15 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Identify
 | Revoke access during regional isolation | [Authentication](11-interview-problems/authentication.md) | [Delayed session decisions](11-interview-problems/revocation_lab.py) |
 | Resolve a timeout after beneficiary credit | [UPI-style transfers](11-interview-problems/upi-transfers.md) | [Out-of-order evidence](11-interview-problems/transfer_lab.py) |
 
+## Interview lab 41 · A week offline
+
+Allow 45 minutes per [design problem](11-interview-problems/README.md). Draw the device and server timelines separately before reconciling them.
+
+| Scenario | Worked answer | Exercise |
+| --- | --- | --- |
+| Recover chat on a phone and laptop | [WhatsApp-style chat](11-interview-problems/whatsapp-chat.md) | [Out-of-order deliveries](11-interview-problems/chat_lab.py) |
+| Classify late listening events after a downgrade | [Spotify-style audio](11-interview-problems/spotify-audio.md) | [Playback reconciliation](11-interview-problems/playback_lab.py) |
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -523,7 +532,7 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Identify
 | 4 | Interview framework and 45 system design problems | Produce a timed design and revise it under new constraints |
 | 5 | Courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are WhatsApp-style chat and Spotify-style audio.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are Instagram-style photos and notifications.
 
 ## Related guides
 

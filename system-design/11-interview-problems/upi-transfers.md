@@ -1,6 +1,6 @@
 # Design a UPI-style transfer when the payer times out after credit
 
-[Handbook](../README.md) · [← Authentication](authentication.md) · [Problem index](README.md) · [Reconciliation exercise](transfer_lab.py)
+[Handbook](../README.md) · [← Authentication](authentication.md) · [Problem index](README.md) · [Reconciliation exercise](transfer_lab.py) · [WhatsApp-style chat →](whatsapp-chat.md)
 
 **Interviewer** — Priya sends ₹750 to Arun. Her app spins for ten seconds and shows a timeout. Arun says his account has already been credited. Priya taps Retry. What exactly happens next?
 

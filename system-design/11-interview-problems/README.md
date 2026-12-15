@@ -16,6 +16,10 @@ Pick a prompt, start a 45-minute timer and draw the design before opening the an
 | 08 | Protect checkout during a traffic surge. | The owner fails as the hottest key expires. | [Distributed cache](distributed-cache.md) · [Refill exercise](refill_lab.py) |
 | 09 | Sign out a lost phone across regions within 60 seconds. | One gateway misses every revocation event. | [Authentication](authentication.md) · [Revocation exercise](revocation_lab.py) |
 | 10 | Send ₹750 between two banks. | The payer times out after the recipient receives a credit. | [UPI-style transfers](upi-transfers.md) · [Reconciliation exercise](transfer_lab.py) |
+| 11 | Synchronize a week of messages across two devices. | A read receipt arrives before the laptop receives its backlog. | [WhatsApp-style chat](whatsapp-chat.md) · [Sync exercise](chat_lab.py) |
+| 12 | Reconcile offline music playback after a downgrade. | Events arrive twice after the reporting period closes. | [Spotify-style audio](spotify-audio.md) · [Playback exercise](playback_lab.py) |
+
+**Follow-up for problems 11–12.** The device returns with a backup older than the retention window. Which facts can you recover, and how will you make incomplete history visible?
 
 **Follow-up for problems 09–10.** A regional service cannot reach the authority. Which decisions expire locally, and which outcomes must remain unresolved until new evidence arrives?
 
