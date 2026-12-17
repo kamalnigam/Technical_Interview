@@ -2,7 +2,7 @@
 
 [Handbook](../README.md) · [All 45 planned problems](../ROADMAP.md) · [45-minute framework](../10-interview-framework/README.md) · [Scoring rubric](../10-interview-framework/scorecard.md)
 
-**20 of 45 problems published** · [Easy](#easy) · [Medium](#medium) · [Follow-up questions](#follow-up-questions)
+**22 of 45 problems published** · [Easy](#easy) · [Medium](#medium) · [Follow-up questions](#follow-up-questions)
 
 Pick a prompt, start a 45-minute timer and draw the design before opening the answer. At minute 25 introduce the failure. At minute 33 change one constraint. Use the last two minutes to state your recommendation and its cost.
 
@@ -35,6 +35,8 @@ Pick a prompt, start a 45-minute timer and draw the design before opening the an
 | 18 | Keep a following timeline fresh during a broadcast. | A celebrity post overwhelms the distribution queue. | [Twitter-style timeline](twitter-timeline.md) · [Fanout exercise](timeline_lab.py) |
 | 19 | Keep voting responsive during a breaking story. | The score processor falls behind and replays votes out of order. | [Reddit-style communities](reddit-communities.md) · [Vote exercise](vote_lab.py) |
 | 20 | Launch a regional video premiere. | Ten times the forecast audience presses Play. | [Netflix-style streaming](netflix-streaming.md) · [Premiere exercise](premiere_lab.py) |
+| 21 | Resume a failed video transcode. | The worker disappears after writing the final segment. | [YouTube-style video](youtube-video.md) · [Transcode exercise](transcode_lab.py) |
+| 22 | Remove a page from distributed search results. | A restored shard still serves an old snippet. | [Web search](web-search.md) · [Removal exercise](search_lab.py) |
 
 ## Follow-up questions
 
@@ -57,3 +59,5 @@ Pick a prompt, start a 45-minute timer and draw the design before opening the an
 **Follow-up for problems 17–18.** A reader opens an old cursor after a privacy change and a switch from push to pull. Which parts of the original page plan can the service still honor?
 
 **Follow-up for problems 19–20.** A queue drains after a capacity increase. Which customer-visible metric would prove recovery, and where could the next bottleneck appear?
+
+**Follow-up for problems 21–22.** A delayed worker finishes after the source has changed. Which version checks prevent it from republishing obsolete content?

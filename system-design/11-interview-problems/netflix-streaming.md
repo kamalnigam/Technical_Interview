@@ -1,6 +1,6 @@
 # Design Netflix-style streaming when a regional premiere draws ten times the forecast
 
-[Handbook](../README.md) · [← Reddit-style communities](reddit-communities.md) · [Problem index](README.md) · [Premiere exercise](premiere_lab.py)
+[Handbook](../README.md) · [← Reddit-style communities](reddit-communities.md) · [Problem index](README.md) · [Premiere exercise](premiere_lab.py) · [YouTube-style video →](youtube-video.md)
 
 **Interviewer** — A regional release was forecast at 2,000 playback starts per second. We see 20,000. The CDN reports a 99% hit ratio, yet viewers stare at a spinner. Which system do you scale first?
 

@@ -616,6 +616,15 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Calculat
 | Votes arrive faster than scores can update | [Reddit-style communities](11-interview-problems/reddit-communities.md) | [Reordered votes](11-interview-problems/vote_lab.py) |
 | Playback starts exceed the forecast tenfold | [Netflix-style streaming](11-interview-problems/netflix-streaming.md) | [License queues and video capacity](11-interview-problems/premiere_lab.py) |
 
+## Interview lab 46 · Publication and withdrawal
+
+Allow 45 minutes per [design problem](11-interview-problems/README.md). Identify the decision that makes content visible and prove an old worker cannot reverse it.
+
+| Scenario | Worked answer | Exercise |
+| --- | --- | --- |
+| An encoder crashes just before reporting success | [YouTube-style video](11-interview-problems/youtube-video.md) | [Partial recovery and publication](11-interview-problems/transcode_lab.py) |
+| A deleted page reappears after a rebuild | [Web search](11-interview-problems/web-search.md) | [Reordered removal events](11-interview-problems/search_lab.py) |
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -626,7 +635,7 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Calculat
 | 4 | Interview framework and [published walkthroughs](11-interview-problems/README.md) | Produce a timed design and revise it under new constraints |
 | 5 | Planned courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are YouTube-style video and web search.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are Amazon-style commerce and TikTok-style video.
 
 ## Related guides
 
