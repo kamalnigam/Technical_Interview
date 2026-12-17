@@ -607,6 +607,15 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Trace on
 | A private post remains visible through a reshare | [Facebook-style feed](11-interview-problems/facebook-feed.md) | [Visibility across pages](11-interview-problems/feed_lab.py) |
 | A celebrity post delays ordinary updates | [Twitter-style timeline](11-interview-problems/twitter-timeline.md) | [Queue isolation and merging](11-interview-problems/timeline_lab.py) |
 
+## Interview lab 45 · Breaking news and a regional premiere
+
+Allow 45 minutes per [design problem](11-interview-problems/README.md). Calculate how quickly the backlog grows and explain what a user experiences while it clears.
+
+| Scenario | Worked answer | Exercise |
+| --- | --- | --- |
+| Votes arrive faster than scores can update | [Reddit-style communities](11-interview-problems/reddit-communities.md) | [Reordered votes](11-interview-problems/vote_lab.py) |
+| Playback starts exceed the forecast tenfold | [Netflix-style streaming](11-interview-problems/netflix-streaming.md) | [License queues and video capacity](11-interview-problems/premiere_lab.py) |
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -617,7 +626,7 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Trace on
 | 4 | Interview framework and [published walkthroughs](11-interview-problems/README.md) | Produce a timed design and revise it under new constraints |
 | 5 | Planned courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are Reddit-style communities and Netflix-style streaming.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are YouTube-style video and web search.
 
 ## Related guides
 

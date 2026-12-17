@@ -1,6 +1,6 @@
 # Design a Twitter-style timeline when one post floods the fanout queue
 
-[Handbook](../README.md) · [← Facebook-style feed](facebook-feed.md) · [Problem index](README.md) · [Fanout exercise](timeline_lab.py)
+[Handbook](../README.md) · [← Facebook-style feed](facebook-feed.md) · [Problem index](README.md) · [Fanout exercise](timeline_lab.py) · [Reddit-style communities →](reddit-communities.md)
 
 **Interviewer** — A sports star posts the winning goal to 60 million followers. A minute later, people cannot see posts from their friends. The post API is healthy. What do you inspect first?
 
