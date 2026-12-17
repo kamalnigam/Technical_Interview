@@ -625,6 +625,15 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Identify
 | An encoder crashes just before reporting success | [YouTube-style video](11-interview-problems/youtube-video.md) | [Partial recovery and publication](11-interview-problems/transcode_lab.py) |
 | A deleted page reappears after a rebuild | [Web search](11-interview-problems/web-search.md) | [Reordered removal events](11-interview-problems/search_lab.py) |
 
+## Interview lab 47 · Checkout and short video
+
+Allow 45 minutes per [design problem](11-interview-problems/README.md). Trace the user's decision, then change the underlying price or feed order while work is still in progress.
+
+| Scenario | Worked answer | Exercise |
+| --- | --- | --- |
+| A promotion expires during checkout | [Amazon-style commerce](11-interview-problems/amazon-commerce.md) | [Quote expiry and retries](11-interview-problems/checkout_lab.py) |
+| A swipe races a recommendation change | [TikTok-style video](11-interview-problems/tiktok-video.md) | [Prefetch budgets](11-interview-problems/prefetch_lab.py) |
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -635,7 +644,7 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Identify
 | 4 | Interview framework and [published walkthroughs](11-interview-problems/README.md) | Produce a timed design and revise it under new constraints |
 | 5 | Planned courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are Amazon-style commerce and TikTok-style video.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are Shopify-style commerce and Airbnb-style rentals.
 
 ## Related guides
 

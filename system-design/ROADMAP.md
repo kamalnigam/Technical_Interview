@@ -2,13 +2,13 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**91 of 133 entries published** across 15 sections. Checkmarks link to published material. Open items are planned.
+**93 of 133 entries published** across 15 sections. Checkmarks link to published material. Open items are planned.
 
 | Track | Published | Start here |
 | --- | ---: | --- |
 | Technical topics | 68 / 68 | [Nine technical sections](README.md#technical-sections) |
 | Interview framework | 1 / 1 | [45-minute mock interview](10-interview-framework/practice.md) |
-| Design problems | 22 / 45 | [Worked solutions and exercises](11-interview-problems/README.md) |
+| Design problems | 24 / 45 | [Worked solutions and exercises](11-interview-problems/README.md) |
 | Courses, books, articles and papers | 0 / 19 | Planned reading guides |
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading or analysis.
@@ -166,8 +166,8 @@ Revisit a previous decision after a change in cost, latency or availability targ
 - [x] [Netflix-style streaming](11-interview-problems/netflix-streaming.md) · A regional release exceeds expected playback starts by ten times.
 - [x] [YouTube-style video](11-interview-problems/youtube-video.md) · Resume a failed transcode without publishing partial renditions.
 - [x] [Web search](11-interview-problems/web-search.md) · Remove a deleted page from independently refreshed search shards.
-- [ ] Amazon-style commerce · Preserve the promised basket price during a promotion change.
-- [ ] TikTok-style video · Limit wasted prefetch while keeping the next swipe smooth.
+- [x] [Amazon-style commerce](11-interview-problems/amazon-commerce.md) · Preserve the promised basket price during a promotion change.
+- [x] [TikTok-style video](11-interview-problems/tiktok-video.md) · Limit wasted prefetch while keeping the next swipe smooth.
 - [ ] Shopify-style commerce · Keep a major tenant’s launch from starving smaller stores.
 - [ ] Airbnb-style rentals · Prevent overlapping stays across date boundaries and cancellations.
 - [ ] Rate limiter · Enforce a global quota when regions lose contact.

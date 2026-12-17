@@ -1,6 +1,6 @@
 # Design web search when a deleted page survives an index refresh
 
-[Handbook](../README.md) · [← YouTube-style video](youtube-video.md) · [Problem index](README.md) · [Removal exercise](search_lab.py)
+[Handbook](../README.md) · [← YouTube-style video](youtube-video.md) · [Problem index](README.md) · [Removal exercise](search_lab.py) · [Amazon-style commerce →](amazon-commerce.md)
 
 **Interviewer** — A publisher removed a page. Search stopped returning it in one region, but another still shows the title and snippet. An index rebuild brings the page back everywhere. Can you guarantee removal within one minute?
 
