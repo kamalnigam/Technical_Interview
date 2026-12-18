@@ -16,7 +16,7 @@ Prepare for senior engineering and principal architect interviews with worked an
 
 ## Principal architect handbook
 
-The [system design roadmap](system-design/ROADMAP.md) has **93 of 133 entries published**. All 68 technical topics and the interview framework are available, along with 24 of 45 worked design problems.
+The [system design roadmap](system-design/ROADMAP.md) has **95 of 133 entries published**. All 68 technical topics and the interview framework are available, along with 26 of 45 worked design problems.
 
 | Practice mode | What to open |
 | --- | --- |

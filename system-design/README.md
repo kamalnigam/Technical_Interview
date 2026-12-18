@@ -634,6 +634,15 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Trace th
 | A promotion expires during checkout | [Amazon-style commerce](11-interview-problems/amazon-commerce.md) | [Quote expiry and retries](11-interview-problems/checkout_lab.py) |
 | A swipe races a recommendation change | [TikTok-style video](11-interview-problems/tiktok-video.md) | [Prefetch budgets](11-interview-problems/prefetch_lab.py) |
 
+## Interview lab 48 · Shared capacity and rental inventory
+
+Allow 45 minutes per [design problem](11-interview-problems/README.md). Identify the resource being allocated and explain when another customer can safely use it.
+
+| Scenario | Worked answer | Exercise |
+| --- | --- | --- |
+| A product launch crowds out smaller merchants | [Shopify-style commerce](11-interview-problems/shopify-commerce.md) | [Database capacity allocation](11-interview-problems/tenant_lab.py) |
+| A duplicate cancellation races a new stay | [Airbnb-style rentals](11-interview-problems/airbnb-rentals.md) | [Overlapping reservations](11-interview-problems/calendar_lab.py) |
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -644,7 +653,7 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Trace th
 | 4 | Interview framework and [published walkthroughs](11-interview-problems/README.md) | Produce a timed design and revise it under new constraints |
 | 5 | Planned courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are Shopify-style commerce and Airbnb-style rentals.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are a rate limiter and Kafka-style messaging.
 
 ## Related guides
 

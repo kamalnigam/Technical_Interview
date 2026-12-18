@@ -1,6 +1,6 @@
 # Design TikTok-style video when the next swipe wastes bandwidth
 
-[Handbook](../README.md) · [← Amazon-style commerce](amazon-commerce.md) · [Problem index](README.md) · [Prefetch exercise](prefetch_lab.py)
+[Handbook](../README.md) · [← Amazon-style commerce](amazon-commerce.md) · [Problem index](README.md) · [Prefetch exercise](prefetch_lab.py) · [Shopify-style commerce →](shopify-commerce.md)
 
 **Interviewer** — A team preloads the next three short videos. Median swipe latency improves, but mobile data usage jumps and viewers on slow connections see more stalls. Would you roll it back?
 

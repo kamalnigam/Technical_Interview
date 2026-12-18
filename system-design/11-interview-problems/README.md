@@ -2,7 +2,7 @@
 
 [Handbook](../README.md) · [All 45 planned problems](../ROADMAP.md) · [45-minute framework](../10-interview-framework/README.md) · [Scoring rubric](../10-interview-framework/scorecard.md)
 
-**24 of 45 problems published** · [Easy](#easy) · [Medium](#medium) · [Follow-up questions](#follow-up-questions)
+**26 of 45 problems published** · [Easy](#easy) · [Medium](#medium) · [Follow-up questions](#follow-up-questions)
 
 Pick a prompt, start a 45-minute timer and draw the design before opening the answer. At minute 25 introduce the failure. At minute 33 change one constraint. Use the last two minutes to state your recommendation and its cost.
 
@@ -39,6 +39,8 @@ Pick a prompt, start a 45-minute timer and draw the design before opening the an
 | 22 | Remove a page from distributed search results. | A restored shard still serves an old snippet. | [Web search](web-search.md) · [Removal exercise](search_lab.py) |
 | 23 | Preserve a basket price across a promotion change. | The shopper submits twice and the payment response disappears. | [Amazon-style commerce](amazon-commerce.md) · [Checkout exercise](checkout_lab.py) |
 | 24 | Start the next short video quickly on a constrained connection. | The feed changes during a speculative download. | [TikTok-style video](tiktok-video.md) · [Prefetch exercise](prefetch_lab.py) |
+| 25 | Keep smaller stores selling during a major launch. | The largest store doubles its database connection time. | [Shopify-style commerce](shopify-commerce.md) · [Isolation exercise](tenant_lab.py) |
+| 26 | Book a rental across local date boundaries. | An old cancellation arrives after another guest books the same nights. | [Airbnb-style rentals](airbnb-rentals.md) · [Calendar exercise](calendar_lab.py) |
 
 ## Follow-up questions
 
@@ -65,3 +67,5 @@ Pick a prompt, start a 45-minute timer and draw the design before opening the an
 **Follow-up for problems 21–22.** A delayed worker finishes after the source has changed. Which version checks prevent it from republishing obsolete content?
 
 **Follow-up for problems 23–24.** The server changes its recommendation or price while a customer acts. What must remain stable, and which work can the system discard?
+
+**Follow-up for problems 25–26.** A delayed operation targets a resource reassigned to a new owner. Where should the system check ownership before making a change?
