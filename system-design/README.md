@@ -652,6 +652,15 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Identify
 | An isolated region retains unused API capacity | [Distributed rate limiter](11-interview-problems/rate-limiter.md) | [Quota transfer and replay](11-interview-problems/quota_lab.py) |
 | A customer's events arrive from two partitions | [Kafka-style messaging](11-interview-problems/kafka-messaging.md) | [Ordered recovery](11-interview-problems/partition_lab.py) |
 
+## Interview lab 50 · Late approvals and lost acknowledgments
+
+Allow 45 minutes per [design problem](11-interview-problems/README.md). Identify the durable record that resolves each uncertain outcome and trace a retry after ownership changes.
+
+| Scenario | Worked answer | Exercise |
+| --- | --- | --- |
+| A bank approves payment after seat expiry | [Flight reservations](11-interview-problems/flight-reservations.md) | [Competing seat holds](11-interview-problems/flight_lab.py) |
+| A code runner restarts after an uncertain save | [Online code editor](11-interview-problems/online-editor.md) | [Revision and receipt recovery](11-interview-problems/editor_lab.py) |
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -662,7 +671,7 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Identify
 | 4 | Interview framework and [published walkthroughs](11-interview-problems/README.md) | Produce a timed design and revise it under new constraints |
 | 5 | Planned courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are flight reservations and an online editor.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are metrics and logs, followed by payments.
 
 ## Related guides
 

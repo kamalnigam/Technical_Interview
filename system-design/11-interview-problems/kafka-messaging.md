@@ -1,6 +1,6 @@
 # Design Kafka-style messaging when a customer moves between partitions
 
-[Handbook](../README.md) · [← Rate limiter](rate-limiter.md) · [Problem index](README.md) · [Ordering exercise](partition_lab.py)
+[Handbook](../README.md) · [← Rate limiter](rate-limiter.md) · [Problem index](README.md) · [Ordering exercise](partition_lab.py) · [Flight reservations →](flight-reservations.md)
 
 **Interviewer** — We expanded a topic from 12 to 24 partitions. A customer's order cancellation reached the warehouse before the order creation. Both messages used the customer ID as their key. Did the broker break ordering?
 

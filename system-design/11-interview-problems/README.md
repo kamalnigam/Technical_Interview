@@ -2,7 +2,7 @@
 
 [Handbook](../README.md) · [All 45 planned problems](../ROADMAP.md) · [45-minute framework](../10-interview-framework/README.md) · [Scoring rubric](../10-interview-framework/scorecard.md)
 
-**28 of 45 problems published** · [Easy](#easy) · [Medium](#medium) · [Follow-up questions](#follow-up-questions)
+**30 of 45 problems published** · [Easy](#easy) · [Medium](#medium) · [Follow-up questions](#follow-up-questions)
 
 Pick a prompt, start a 45-minute timer and draw the design before opening the answer. At minute 25 introduce the failure. At minute 33 change one constraint. Use the last two minutes to state your recommendation and its cost.
 
@@ -43,6 +43,8 @@ Pick a prompt, start a 45-minute timer and draw the design before opening the an
 | 26 | Book a rental across local date boundaries. | An old cancellation arrives after another guest books the same nights. | [Airbnb-style rentals](airbnb-rentals.md) · [Calendar exercise](calendar_lab.py) |
 | 27 | Enforce a global API quota across three regions. | An isolated region still owns unused capacity. | [Distributed rate limiter](rate-limiter.md) · [Quota exercise](quota_lab.py) |
 | 28 | Expand a partitioned log while preserving customer order. | A new partition delivers a cancellation before the original order. | [Kafka-style messaging](kafka-messaging.md) · [Ordering exercise](partition_lab.py) |
+| 29 | Sell the last seat on a flight. | Bank authorization arrives after the hold expires. | [Flight reservations](flight-reservations.md) · [Seat exercise](flight_lab.py) |
+| 30 | Preserve a candidate's draft through a runtime restart. | The workspace commits an edit but the reply disappears. | [Online code editor](online-editor.md) · [Draft recovery exercise](editor_lab.py) |
 
 ## Follow-up questions
 
@@ -73,3 +75,5 @@ Pick a prompt, start a 45-minute timer and draw the design before opening the an
 **Follow-up for problems 25–26.** A delayed operation targets a resource reassigned to a new owner. Where should the system check ownership before making a change?
 
 **Follow-up for problems 27–28.** A former owner resumes after a network split. What evidence lets the replacement safely spend capacity or publish the next event?
+
+**Follow-up for problems 29–30.** A delayed response arrives after the resource has changed hands. Which receipt can recover the original decision without overwriting newer work?

@@ -2,13 +2,13 @@
 
 [Handbook](README.md) · [Repository](../README.md)
 
-**97 of 133 entries published** across 15 sections. Checkmarks link to published material. Open items are planned.
+**99 of 133 entries published** across 15 sections. Checkmarks link to published material. Open items are planned.
 
 | Track | Published | Start here |
 | --- | ---: | --- |
 | Technical topics | 68 / 68 | [Nine technical sections](README.md#technical-sections) |
 | Interview framework | 1 / 1 | [45-minute mock interview](10-interview-framework/practice.md) |
-| Design problems | 28 / 45 | [Worked solutions and exercises](11-interview-problems/README.md) |
+| Design problems | 30 / 45 | [Worked solutions and exercises](11-interview-problems/README.md) |
 | Courses, books, articles and papers | 0 / 19 | Planned reading guides |
 
 The [reference collection](https://github.com/ashishps1/awesome-system-design-resources) supplies the topic inventory. The exercises below are original interview prompts. Named products illustrate requirements and imply no knowledge of private implementations. Resource names identify proposed reading or analysis.
@@ -172,8 +172,8 @@ Revisit a previous decision after a change in cost, latency or availability targ
 - [x] [Airbnb-style rentals](11-interview-problems/airbnb-rentals.md) · Prevent overlapping stays across date boundaries and cancellations.
 - [x] [Rate limiter](11-interview-problems/rate-limiter.md) · Enforce a global quota when regions lose contact.
 - [x] [Kafka-style messaging](11-interview-problems/kafka-messaging.md) · Change partition count while preserving ordering for a customer.
-- [ ] Flight reservations · A seat hold expires while authorization is in progress.
-- [ ] Online editor · Recover unsaved work after the execution environment restarts.
+- [x] [Flight reservations](11-interview-problems/flight-reservations.md) · A seat hold expires while authorization is in progress.
+- [x] [Online editor](11-interview-problems/online-editor.md) · Recover unsaved work after the execution environment restarts.
 - [ ] Metrics and logs · A new high-cardinality label consumes the ingestion budget.
 - [ ] Payments · Reconcile an ambiguous processor outcome before retrying.
 - [ ] Wallet · Prove balances after a transfer reversal and a duplicate callback.
