@@ -1,6 +1,6 @@
 # Design Airbnb-style rentals when cancellation races a new booking
 
-[Handbook](../README.md) · [← Shopify-style commerce](shopify-commerce.md) · [Problem index](README.md) · [Calendar exercise](calendar_lab.py)
+[Handbook](../README.md) · [← Shopify-style commerce](shopify-commerce.md) · [Problem index](README.md) · [Calendar exercise](calendar_lab.py) · [Rate limiter →](rate-limiter.md)
 
 **Interviewer** — One guest checks out on 12 November. Another requests 12–15 November. Meanwhile a cancellation arrives twice for a previous reservation covering the same weekend. Can the second guest book? Can the duplicate cancellation free the nights again?
 

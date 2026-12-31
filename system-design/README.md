@@ -643,6 +643,15 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Identify
 | A product launch crowds out smaller merchants | [Shopify-style commerce](11-interview-problems/shopify-commerce.md) | [Database capacity allocation](11-interview-problems/tenant_lab.py) |
 | A duplicate cancellation races a new stay | [Airbnb-style rentals](11-interview-problems/airbnb-rentals.md) | [Overlapping reservations](11-interview-problems/calendar_lab.py) |
 
+## Interview lab 49 · Regional quotas and partition changes
+
+Allow 45 minutes per [design problem](11-interview-problems/README.md). Identify what each participant can decide locally and where it must wait for coordination.
+
+| Scenario | Worked answer | Exercise |
+| --- | --- | --- |
+| An isolated region retains unused API capacity | [Distributed rate limiter](11-interview-problems/rate-limiter.md) | [Quota transfer and replay](11-interview-problems/quota_lab.py) |
+| A customer's events arrive from two partitions | [Kafka-style messaging](11-interview-problems/kafka-messaging.md) | [Ordered recovery](11-interview-problems/partition_lab.py) |
+
 ## Learning sequence
 
 | Stage | Scope | Design review |
@@ -653,7 +662,7 @@ Allow 45 minutes per [design problem](11-interview-problems/README.md). Identify
 | 4 | Interview framework and [published walkthroughs](11-interview-problems/README.md) | Produce a timed design and revise it under new constraints |
 | 5 | Planned courses, books, engineering cases and papers | Compare public evidence with the assumptions in your design |
 
-The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are a rate limiter and Kafka-style messaging.
+The [coverage checklist](ROADMAP.md) tracks the selected topics and resources. The first nine sections cover all 68 technical topics. The [interview framework](10-interview-framework/README.md) prepares you for 45 design problems. The next problems are flight reservations and an online editor.
 
 ## Related guides
 
